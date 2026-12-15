@@ -48,4 +48,4 @@ Original release notes may link to render files in the local `video/output/` tre
 The preservation manifest records both local and checked-out files.
 
 Agent docs, commercial fonts, selected research evidence, and team-only Wrapped media stay in the local workspace.
-Confirm what Yearn approves for sharing. Record the approved code license and asset permissions before public release.
+The [asset catalog](../assets/catalog.json) records the source and license terms for each asset.

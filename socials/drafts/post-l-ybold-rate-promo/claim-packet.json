@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "topic_id": "post-l-ybold-rate-promo",
+  "audience": "BOLD holders",
+  "lesson": "Show the annualized rate from seven days of actual share-price growth.",
+  "status": "checked_for_render",
+  "identity": {
+    "product": "Staked yBOLD (ysyBOLD)",
+    "chain_id": 1,
+    "contract_address": "0x23346B04a7f55b8760E5860AA5A77383D63491cD",
+    "api_version": "3.0.4"
+  },
+  "claims": [
+    {
+      "id": "seven-day-apy",
+      "wording": "50%+ APY \u00b7 Past 7 days \u00b7 annualized",
+      "evidence_status": "api_observation",
+      "raw_value": 0.5678316805824519,
+      "display_value": "50%+ APY",
+      "units": "decimal annualized rate",
+      "metric_field": "performance.historical.weeklyNet",
+      "observation_time_utc": "2026-11-26T05:31:11.000Z",
+      "retrieved_at_utc": "2026-11-26T06:05:44.205Z",
+      "block_number": 26497292,
+      "canonical_url": "https://kong.yearn.fi/api/rest/snapshot/1/0x23346b04a7f55b8760e5860aa5a77383d63491cd",
+      "local_evidence_path": "evidence/ysybold-kong.json",
+      "evidence_sha256": "f3a2599671bc6879b2b980546aac95fb8d24d22b5bb6aed6f37140d06974aade",
+      "formula": "(ending share value / starting share value) ** (365.2425 / 7) - 1",
+      "inputs": [
+        {
+          "starting_pps": "1104187631606172416",
+          "ending_pps": "1113745237618007040"
+        }
+      ],
+      "rounding": "Show 50%+ only if the checked seven-day APY exceeds 50%.",
+      "verification_artifact": "evidence/rate-evidence.json",
+      "limitations": [
+        "The calculation uses historical share prices in yBOLD units. The vault page labels the matching figure Est. APY."
+      ],
+      "refresh_due_utc": "2026-11-26T06:31:11+00:00"
+    },
+    {
+      "id": "seven-day-share-return",
+      "wording": "0.87% more yBOLD per share over seven days.",
+      "evidence_status": "api_observation",
+      "raw_value": 0.008655780719017736,
+      "display_value": "0.87%",
+      "formula": "ending share value / starting share value - 1",
+      "units": "decimal period return in yBOLD per share",
+      "retrieved_at_utc": "2026-11-26T06:05:44.205Z",
+      "observation_time_utc": "2026-11-26T05:31:11.000Z",
+      "canonical_url": "https://kong.yearn.fi/api/rest/snapshot/1/0x23346b04a7f55b8760e5860aa5a77383d63491cd",
+      "local_evidence_path": "evidence/ysybold-kong.json",
+      "evidence_sha256": "f3a2599671bc6879b2b980546aac95fb8d24d22b5bb6aed6f37140d06974aade",
+      "verification_artifact": "evidence/rate-evidence.json"
+    }
+  ],
+  "visuals": [
+    {
+      "surface": "video",
+      "claims": [
+        "seven-day-apy"
+      ],
+      "icon": {
+        "url": "https://token-assets-one.vercel.app/api/tokens/1/0x9f4330700a36b29952869fac9b33f45eedd8a3d8/logo-128.png",
+        "assetAddress": "0x9F4330700a36B29952869fac9b33f45EEdd8A3d8",
+        "width": 128,
+        "sha256": "fd97868ef8625b20dd63f8bff0ba54c751d01727a89e799d0d0ca388cacfcb49"
+      }
+    }
+  ],
+  "final_checked_at_utc": "2026-11-26T06:05:47.526Z",
+  "publication_status": "posted"
+}

@@ -1,0 +1,106 @@
+{
+  "result": "PASS",
+  "engine": "Remotion 4.0.539",
+  "composition": {
+    "id": "LockedYvUsdStables",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 120
+  },
+  "samplesOnly": false,
+  "capture": {
+    "sharedMemory": false,
+    "multiProcess": true,
+    "concurrency": 1
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "seconds": 0,
+      "file": "frame-000.png"
+    },
+    {
+      "frame": 3,
+      "seconds": 0.1,
+      "file": "frame-003.png"
+    },
+    {
+      "frame": 7,
+      "seconds": 0.23333333333333334,
+      "file": "frame-007.png"
+    },
+    {
+      "frame": 10,
+      "seconds": 0.3333333333333333,
+      "file": "frame-010.png"
+    },
+    {
+      "frame": 14,
+      "seconds": 0.4666666666666667,
+      "file": "frame-014.png"
+    },
+    {
+      "frame": 16,
+      "seconds": 0.5333333333333333,
+      "file": "frame-016.png"
+    },
+    {
+      "frame": 20,
+      "seconds": 0.6666666666666666,
+      "file": "frame-020.png"
+    },
+    {
+      "frame": 29,
+      "seconds": 0.9666666666666667,
+      "file": "frame-029.png"
+    },
+    {
+      "frame": 38,
+      "seconds": 1.2666666666666666,
+      "file": "frame-038.png"
+    },
+    {
+      "frame": 54,
+      "seconds": 1.8,
+      "file": "frame-054.png"
+    },
+    {
+      "frame": 73,
+      "seconds": 2.433333333333333,
+      "file": "frame-073.png"
+    },
+    {
+      "frame": 105,
+      "seconds": 3.5,
+      "file": "frame-105.png"
+    },
+    {
+      "frame": 119,
+      "seconds": 3.966666666666667,
+      "file": "frame-119.png"
+    }
+  ],
+  "warnings": [],
+  "video": {
+    "file": "yearn-locked-yvusd-stables-v3.mp4",
+    "bytes": 752482,
+    "sha256": "e620aeb07e4d9ef246b67ac5de956d0ed665785b49062a0794c2a108936d57e4",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 120,
+    "duration": 4,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "completeDecode": true,
+    "fastStart": true,
+    "motionCheck": {
+      "seconds": 2.5,
+      "fps": 12,
+      "minimumUniqueFrames": 22,
+      "uniqueFrames": 30
+    }
+  },
+  "completedAt": "2026-12-05T07:25:52.171Z"
+}

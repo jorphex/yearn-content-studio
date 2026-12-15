@@ -1,0 +1,58 @@
+{
+  "result": "PASS",
+  "engine": "Remotion 4.0.539",
+  "composition": {
+    "id": "StyFI",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 240
+  },
+  "samplesOnly": true,
+  "capture": {
+    "sharedMemory": false,
+    "multiProcess": true,
+    "concurrency": 1
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "seconds": 0,
+      "file": "frame-000.png"
+    },
+    {
+      "frame": 44,
+      "seconds": 1.4666666666666666,
+      "file": "frame-044.png"
+    },
+    {
+      "frame": 120,
+      "seconds": 4,
+      "file": "frame-120.png"
+    },
+    {
+      "frame": 174,
+      "seconds": 5.8,
+      "file": "frame-174.png"
+    },
+    {
+      "frame": 210,
+      "seconds": 7,
+      "file": "frame-210.png"
+    },
+    {
+      "frame": 239,
+      "seconds": 7.966666666666667,
+      "file": "frame-239.png"
+    }
+  ],
+  "warnings": [
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "[]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.",
+    "[.WebGL-0x245c0041d200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x2f6c0041ea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x2f6c00423e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x65400420800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "completedAt": "2026-11-07T14:57:24.812Z"
+}

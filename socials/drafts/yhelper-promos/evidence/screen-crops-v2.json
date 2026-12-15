@@ -1,0 +1,73 @@
+{
+  "screens": [
+    {
+      "clip": "harvest",
+      "page": "https://yhelper.app/reports",
+      "sourceCapture": "assets/references/yhelper-2026-11-28/05-vault-reports.png",
+      "sourceSha256": "033e3795394342c7f6e18d4e275f300127f3b0a031c603b24f35ae0526e34924",
+      "screenAsset": "assets/public/yhelper/harvest-feed.jpg",
+      "assetSha256": "3503b447bec91881e9fdd612b5d8cb66e0584c1b3e06b27158888b7e9846bd9f",
+      "assetSize": [
+        1624,
+        770
+      ],
+      "assetCrop": {
+        "left": 0,
+        "top": 43,
+        "right": 1624,
+        "bottom": 639
+      },
+      "shownRows": [
+        "yvUSD",
+        "chimiCBBTC"
+      ]
+    },
+    {
+      "clip": "flex",
+      "page": "https://yhelper.app/flex",
+      "sourceCapture": "socials/drafts/yhelper-promos/evidence/flex-v4-market-table.png",
+      "sourceSha256": "c13579212696654a817a486a9aca6f6b99de20d6babb19c8439cff8e04051693",
+      "screenAsset": "assets/public/yhelper/flex-research-table.jpg",
+      "assetSha256": "9ce8132c2f6b7b5d5069eb6024584298aae1f7c03302d06165629ac1ac638299",
+      "assetSize": [
+        1624,
+        1004
+      ],
+      "assetCrop": {
+        "left": 0,
+        "top": 0,
+        "right": 1624,
+        "bottom": 627
+      },
+      "shownRows": [
+        "yvWETH-2/WETH",
+        "yvUSD/USDC",
+        "siUSD/USDC",
+        "wstETH/WETH"
+      ]
+    },
+    {
+      "clip": "styfi",
+      "page": "https://yhelper.app/styfi",
+      "sourceCapture": "assets/references/yhelper-2026-11-28/09-styfi-activity.png",
+      "sourceSha256": "392ed21ce59e3b89b72329c269f433098cf33f9f0cba627871f3075b4e7a121c",
+      "screenAsset": "assets/public/yhelper/styfi-activity.jpg",
+      "assetSha256": "73cfd0c857ac541dcbb5ce0327fd93ffba3ab6f83a8f3cc12baad4d5b204152d",
+      "assetSize": [
+        1458,
+        972
+      ],
+      "assetCrop": {
+        "left": 0,
+        "top": 50,
+        "right": 1458,
+        "bottom": 656
+      },
+      "shownRows": [
+        "Claim",
+        "Stake",
+        "Withdraw"
+      ]
+    }
+  ]
+}

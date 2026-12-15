@@ -1,0 +1,8 @@
+query VaultPage($chainId: Int!, $limit: Int!, $offset: Int!) {
+  vaults(chainId: $chainId, origin: "yearn", limit: $limit, offset: $offset) {
+    chainId address name symbol apiVersion origin yearn v3
+    asset { address symbol decimals }
+    totalAssets totalSupply pricePerShare
+    apy { net weeklyNet monthlyNet }
+  }
+}

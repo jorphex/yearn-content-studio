@@ -1,0 +1,27 @@
+{
+  "source": "alchemy_rpc read_contract, eth-mainnet",
+  "reads": [
+    {
+      "what": "yBOLD.asset() (wrapper's asset identity)",
+      "contract": "0x9F4330700a36B29952869fac9b33f45EEdd8A3d8",
+      "block": 26383663,
+      "result": "0x6440f144b7e50d6a8439336510312d2f54beb01d (= BOLD per Kong)"
+    },
+    {
+      "what": "yBOLD.convertToAssets(1e18 raw shares)",
+      "contract": "0x9F4330700a36B29952869fac9b33f45EEdd8A3d8",
+      "block": 26383665,
+      "raw_result": "1000000000000000000",
+      "scaled": "1.000000000000000000 BOLD per 1 yBOLD (PPS 1.0 by design, matches docs)"
+    },
+    {
+      "what": "ysyBOLD.convertToAssets(1e18 raw shares)",
+      "contract": "0x23346B04a7f55b8760E5860AA5A77383D63491cD",
+      "block": 26383663,
+      "raw_result": "1103017400151392134",
+      "scaled": "1.103017400151392134 yBOLD per 1 ysyBOLD (auto-compounder share value has grown 10.3017% above 1.0)"
+    }
+  ],
+  "fetched_at": "2026-11-10T09:38Z",
+  "decimals": "Both yBOLD and ysyBOLD are 18-decimal vaults per Kong catalog; raw results scale 1:1."
+}

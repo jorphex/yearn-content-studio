@@ -1,0 +1,79 @@
+Ecosystem
+Resources
+Checking services
+Vaults
+Portfolio
+Connect wallet
+Home
+>
+Vaults
+>
+Staked yBOLD
+Staked yBOLD
+Ethereum
+Volatile
+Single Asset
+Strategy
+EST. APY
+56.8%
+30 DAY APY
+15.6%
+TVL
+$7.11M
+Performance
+Vault Info
+Risk
+More Info
+YOUR DEPOSITS
+$0.00
+Deposit
+Withdraw
+My Info
+Deposit
+Vault Info
+Sorry, we don't have a description for this vault right now. To learn more about how Yearn Vaults work, check out our docs, or if you want to learn more about this vault, head to our discord or telegram and ask.
+Addresses:
+Addresses
+Chain:
+Ethereum
+Asset Type:
+Volatile
+Vault Type:
+Single Asset | Strategy
+Fees:
+0% Management Fee | 10% Performance Fee
+Risk
+No risk data available for this vault.
+More Info
+
+Vault Contract Address
+
+0x2334...91cD
+
+Token Contract Address
+
+0x9F43...A3d8
+
+Current Price Per Share
+
+1.113745237618007
+
+Deployed on
+
+May 26, 2025
+
+User Documentation
+
+View Documentation
+
+Developer Documentation
+
+View Documentation
+
+Powerglove Analytics Page
+
+View Page
+
+Vault Snapshot Data
+
+View API Data

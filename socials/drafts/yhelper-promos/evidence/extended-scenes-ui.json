@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-11-28T11:42:58.501Z",
+  "flex": {
+    "url": "https://yhelper.app/flex?market=0x8ee72c388aa73096338ee18cd46a39d98b8983c9&days=7",
+    "period": "7 days",
+    "matchedApr": "5.13%",
+    "screenshot": "flex-rate-history-v10.png",
+    "sha256": "f21837f7886e1c989d702c8a6f9df9384bbdc04a143a04ecc0504246f5d7e315"
+  },
+  "styfi": {
+    "url": "https://yhelper.app/styfi",
+    "matchedShare": "7.97%",
+    "trackedParticipationPresent": true
+  }
+}

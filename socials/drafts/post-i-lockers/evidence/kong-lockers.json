@@ -1,0 +1,78 @@
+{
+  "source": "ysupport MCP search_vaults (Kong catalog https://kong.yearn.fi/api/rest/list/vaults), retrieved_at 2026-11-11T04:18:03Z (render basis); earlier pull 2026-11-11T02:47:55Z kept in previous_pull",
+  "chain": "ethereum (chain_id 1)",
+  "units": {"apy": "decimal_fraction", "tvl_usd": "USD"},
+  "ui_apy_observation": "API estimates and realised rates do not observe the current UI label",
+  "rows": [
+    {
+      "symbol": "yvyCRV",
+      "name": "yCRV yVault (auto-compounder)",
+      "vault_address": "0x27B5739e22ad9033bcBf192059122d163b60349D",
+      "api_version": "0.4.3",
+      "kind": "Legacy",
+      "asset_symbol": "yCRV",
+      "yearn_url": "https://yearn.fi/vaults/1/0x27B5739e22ad9033bcBf192059122d163b60349D",
+      "tvl_usd": 5247102.23,
+      "estimated_apy": null,
+      "estimated_apy_source": null,
+      "realized_apy_7d": 0.24331233367159832,
+      "realized_apy_30d": 0.16006968927102916,
+      "realized_apy_inception": 0.271281888611121,
+      "snapshot_block": "26389089",
+      "strategy": "StrategyYBSFarmer 0xe3974E44bc08f435da2c6DB7D01e1758496dA119 (active)",
+      "is_retired": false,
+      "is_highlighted": true
+    },
+    {
+      "symbol": "yvyYB",
+      "name": "yYB yVault (auto-compounder)",
+      "vault_address": "0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+      "api_version": "3.0.4",
+      "kind": "Multi Strategy",
+      "asset_symbol": "yYB",
+      "yearn_url": "https://yearn.fi/vaults/1/0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+      "tvl_usd": 121414.18,
+      "estimated_apy": 0.6175506941349742,
+      "estimated_apy_source": "performance.oracle.netAPY",
+      "realized_apy_7d": 0.44830176867738625,
+      "realized_apy_30d": 0.14267579481895254,
+      "realized_apy_inception": 0.4746649309072182,
+      "snapshot_block": "26389015",
+      "strategy": "YBS YYB Staker 0x206CeFd7820d907f9d2c1332349001F7294bf802 (active, realized 0.15761)",
+      "catalog_fees": "performance_fee_bps 0, management_fee_bps 0 for this vault",
+      "is_retired": false,
+      "is_highlighted": true
+    },
+    {
+      "symbol": "lp-yCRVv2",
+      "name": "LP Yearn CRV Vault v2",
+      "vault_address": "0x6E9455D109202b426169F0d8f01A3332DAE160f3",
+      "tvl_usd": 898334.95,
+      "estimated_apy": 0.16821545232211477,
+      "estimated_apy_source": "performance.estimated.apy",
+      "realized_apy_30d": 0.1479097413627588,
+      "note": "LP exposure (yCRV-f pool), not the locker auto-compounder; excluded from the film"
+    },
+    {
+      "symbol": "yvCurve-yYB-f",
+      "name": "Curve yYB Factory yVault",
+      "vault_address": "0x0844C227b892be5d7c837000C096f64bFc316c2d",
+      "tvl_usd": 29551.29,
+      "estimated_apy": 0.5132566980222747,
+      "realized_apy_30d": 0.5028354479424704,
+      "note": "LP exposure (YB/yYB pool), excluded from the film"
+    }
+  ],
+  "notes": [
+    "yvyCRV exposes no estimated APY in this catalog; only realized share-price rates are quotable for it.",
+    "Realized rates are asset-denominated share-price growth (more yCRV / more yYB), not USD returns.",
+    "yvyYB estimated 61.76% comes from performance.oracle.netAPY on $121k TVL and is an estimate, not a promise.",
+    "Catalog vault fees for yvyYB read 0 bps; the 10% performance fee in the docs applies to the yLocker staking revenue, not to this vault's own fee fields."
+  ],
+  "previous_pull": {
+    "retrieved_at": "2026-11-11T02:47:55Z",
+    "yvyCRV": {"tvl_usd": 5244987.04, "realized_apy_7d": 0.24274525599426822, "realized_apy_30d": 0.15974435472739934},
+    "yvyYB": {"tvl_usd": 121414.18, "estimated_apy": 0.618724544941794, "realized_apy_7d": 0.4433382186632677, "realized_apy_30d": 0.14171660992601431},
+    "drift_note": "In 90 minutes yvyCRV 30d moved +2.7 bps and 7d +6 bps; yvyYB estimate moved -12 bps and 30d +10 bps. Percentages printed in the film change at the second decimal."
+  }
+}

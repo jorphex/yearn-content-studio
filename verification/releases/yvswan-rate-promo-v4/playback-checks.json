@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "composition": "YvSwanRatePromo",
+  "checks": [
+    {
+      "name": "Render report PASS with sample stills",
+      "result": "PASS"
+    },
+    {
+      "name": "Frame-driven sources, single brand symbol, unmodified presskit mark",
+      "result": "PASS"
+    },
+    {
+      "name": "Native MP4 playback and seeking",
+      "result": "PASS",
+      "metadata": {
+        "width": 1080,
+        "height": 1080,
+        "duration": 4.011
+      },
+      "played": {
+        "time": 0.754321,
+        "frames": 28,
+        "error": null
+      }
+    },
+    {
+      "name": "Dark canvas, official blue elements, cream text and white symbol present",
+      "result": "PASS",
+      "pixels": {
+        "background": 826314,
+        "blue": 46737,
+        "cream": 7622,
+        "white": 3551
+      }
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "completedAt": "2026-11-27T15:09:47.435Z"
+}

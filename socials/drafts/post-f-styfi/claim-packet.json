@@ -1,0 +1,80 @@
+{
+  "topic": "T06/T08 intro",
+  "post": "F",
+  "slug": "post-f-styfi",
+  "title": "stYFI: Yearn's revenue flows to YFI stakers",
+  "captured_at": "2026-11-07T14:40Z",
+  "film": {
+    "composition": "styfi",
+    "mp4": "yearn-styfi-v1.mp4",
+    "frames": 240,
+    "fps": 30,
+    "duration_s": 8,
+    "stills": [0, 44, 120, 174, 210, 239],
+    "palette_frame": "frame-210.png"
+  },
+  "claims": [
+    {
+      "id": 1,
+      "statement": "stYFI routes Yearn's protocol revenue to YFI stakers and secures governance without four-year locks.",
+      "source": "Yearn docs: YFI > The evolution of YFI > stYFI (docs.yearn.fi/contributing/governance/yfi)",
+      "quote": "stYFI is a simplified token model that routes protocol revenue to aligned YFI stakers and secures governance without four-year locks.",
+      "evidence": ["docs quote (last modified 2026-07-21)"]
+    },
+    {
+      "id": 2,
+      "statement": "stYFIx Estimated APR is 32.52% with voting delegated to YBC (Yearn contributors); its displayed headline APR is 31.94% at the fresh capture.",
+      "raw_values": {
+        "estimated_apr": "32.52%",
+        "headline_apr": "31.94%",
+        "pool_backing": "2,823 YFI (7.7%) of active supply"
+      },
+      "source": "stYFI dashboard (styfi.yearn.fi): user live site check 2026-11-07T14:38Z, corroborated by the feed snapshot 2026-11-07T14:40Z; headless capture 2026-11-07T14:46Z for the displayed headline",
+      "evidence": ["styfi-site-capture-2026-11-07T1446Z.json", "styfi-site-styfix-2026-11-07T1446Z.png", "styfi-feed-2026-11-07T1440Z.json (aprBps 1301; 13.01% x 2.5 = 32.52%)"]
+    },
+    {
+      "id": 3,
+      "statement": "stYFI Estimated APR range is 13.01%–32.52%; the top requires voting on every counted proposal in the rolling window.",
+      "raw_values": {
+        "base_apr_bps": 1301,
+        "base_apr": "13.01%",
+        "max_estimate": "32.52%",
+        "max_multiplier": 2.5
+      },
+      "source": "stYFI dashboard (stYFI tab) + styfi feed + fresh onchain component scales",
+      "evidence": [
+        "styfi-site-styfi-2026-11-07T1446Z.png",
+        "styfi-feed-2026-11-07T1440Z.json (epoch 19, block 26363635, aprBps 1301)",
+        "styfi-scales-onchain-2026-11-07T1443Z.json (latest 2026-11-07T14:43Z: staking 4/1, boost 6/1, M=2.5)"
+      ],
+      "math": "max = base x M = 13.01% x 2.5 = 32.525% ≈ the site's 32.52% full-participation estimate"
+    },
+    {
+      "id": 4,
+      "statement": "stYFI/stYFIx rewards are paid in yvUSDC, which is itself a Yearn USDC vault token that earns its vault's APY (estimated APY 5.49% at capture).",
+      "raw_values": {
+        "reward_token": "yvUSDC 0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+        "reward_asset": "USDC (asset() onchain, block 26360883)",
+        "vault_name": "USDC-1 yVault",
+        "estimated_apy": 0.05492866645593941,
+        "site_headline": "Est. APY 5.49%"
+      },
+      "source": "Yearn docs stYFI > Rewards (claim yvUSDC) + Kong vault snapshot 2026-11-07T14:41Z",
+      "evidence": ["yvusdc-vault-snapshot-2026-11-07T1441Z.json (estimated_apy 0.0549287, source performance.oracle.netAPY, block 26363508)"]
+    },
+    {
+      "id": 5,
+      "statement": "stYFI and stYFIx are ERC4626 vaults, 1:1 to underlying YFI.",
+      "source": "yearn/stYFI contracts StakedYFI.vy / DelegatedStakedYFI.vy docstrings (captured 2026-11-01)",
+      "quote": "ERC4626 vault that is 1:1 to the underlying, intended to be the YFI token."
+    }
+  ],
+  "limitations": [
+    "All rates are estimates: the site's reader annualizes the current reward stream at unchanged balances and prices; no guarantee or upper bound on existing streams.",
+    "The stYFI top of range requires voting on every counted proposal in the rolling six-epoch window; partial voting gives proportionally less.",
+    "stYFIx's displayed headline at the fresh capture is 31.94% (32.66% at the 09:23Z capture), below the 32.52% full-participation estimate because the delegated pool's backing is 7.7% of active share supply; the film shows the estimate, matching the site's own stYFIx card.",
+    "Measurement sources differ: the film's stYFI/stYFIx rates come from the site's client-side reader (user check + feed snapshot 2026-11-07T14:40Z; a headless capture five minutes later showed the same tab at 12.88%–32.19%, stYFIx est 32.19%, STYFIX APR 31.94%: live rates drift with staking flow); yvUSDC's 5.49% is the dashboard's estimated APY (performance.oracle.netAPY) from the vault snapshot, not the same metric.",
+    "Claim mechanics omitted from film: rewards accrue separately and must be claimed from the dashboard; stYFIx does not auto-compound.",
+    "Exit mechanics deferred to the T07 film: unstaking burns shares immediately and releases YFI in a 14-day linear stream; the intro film makes no liquidity promise."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "file": "video/output/ybold-rate-promo/yearn-ybold-rate-promo-v1.mp4",
+  "sha256": "97f2d23744022bc5a81ca3134f7a5869543f2fa48b3f5ca9a399c947edef6b40",
+  "region": {
+    "x": 80,
+    "y": 72,
+    "width": 82,
+    "height": 96
+  },
+  "checkedFrames": 120,
+  "requiredPixelsPerFrame": 1500,
+  "minObservedPixels": 3656,
+  "settledFrame": "frame-043.png",
+  "regressionControl": {
+    "file": "video/output/locked-yvusd-promo-v2/yearn-locked-yvusd-promo-v2.mp4",
+    "frame0Pixels": 3656,
+    "frame119Pixels": 0
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "topic_id": "post-m-usds-rate-promo",
+  "audience": "USDS holders",
+  "lesson": "Show the current USDS-1 estimate and its two funded strategies.",
+  "status": "checked_for_render",
+  "identity": {
+    "product": "USDS-1 yVault",
+    "chain_id": 1,
+    "contract_address": "0x182863131F9a4630fF9E27830d945B1413e347E8",
+    "api_version": "3.0.3"
+  },
+  "claims": [
+    {
+      "id": "estimated-apy",
+      "wording": "7.8% est APY",
+      "evidence_status": "api_observation",
+      "raw_value": 0.07815076817323252,
+      "display_value": "7.8%",
+      "units": "decimal annual estimate",
+      "metric_field": "performance.oracle.netAPY",
+      "retrieved_at_utc": "2026-11-27T07:02:49.672000+00:00",
+      "block_number": 26504842,
+      "canonical_url": "https://kong.yearn.fi/api/rest/snapshot/1/0x182863131f9a4630ff9e27830d945b1413e347e8?capture=1795762969257",
+      "local_evidence_path": "evidence/v4/kong-fresh.json",
+      "evidence_sha256": "17a4d44d2f46fc09fad6f3ebc6334195b32526ecdf0677efd16f402d663047de",
+      "inputs": [
+        {
+          "source": "https://yearn.fi/vaults/1/0x182863131F9a4630fF9E27830d945B1413e347E8",
+          "display_percent": 7.77,
+          "retrieved_at_utc": "2026-11-27T07:02:24.443Z",
+          "evidence": "evidence/v4/yearn.txt"
+        }
+      ],
+      "rounding": "Use one decimal place if the official UI and Kong agree at that precision.",
+      "verification_artifact": "evidence/v4/verification.json",
+      "limitations": [
+        "Rates vary with strategy returns. Kong does not expose an independent observation time for the oracle field."
+      ],
+      "refresh_due_utc": "2026-11-27T07:46:35+00:00"
+    },
+    {
+      "id": "funded-strategies",
+      "wording": "The vault allocates USDS across Spark and Grove.",
+      "evidence_status": "api_observation",
+      "metric_field": "debts[].currentDebt",
+      "retrieved_at_utc": "2026-11-27T06:36:57.701Z",
+      "observation_time_utc": "2026-11-27T06:01:35.000Z",
+      "block_number": 26504617,
+      "canonical_url": "https://kong.yearn.fi/api/rest/snapshot/1/0x182863131f9a4630ff9e27830d945b1413e347e8",
+      "local_evidence_path": "evidence/kong-vault.json",
+      "evidence_sha256": "ab3edba7d8a2f0ffe03154478053fb867c3a231c6543749998846f58f0361fd5",
+      "inputs": [
+        {
+          "strategy": "Spark USDS Compounder",
+          "address": "0xc9f01b5c6048B064E6d925d1c2d7206d4fEeF8a3",
+          "current_debt_raw": "18962123987432876100868949",
+          "source": "https://kong.yearn.fi/api/rest/snapshot/1/0xc9f01b5c6048b064e6d925d1c2d7206d4feef8a3",
+          "evidence": "evidence/strategy-0xc9f01b5c6048b064e6d925d1c2d7206d4feef8a3.json"
+        },
+        {
+          "strategy": "Grove USDS Compounder",
+          "address": "0xe060B80438771f13078048c3b0d930efECA6E622",
+          "current_debt_raw": "8649105955381300942663353",
+          "source": "https://kong.yearn.fi/api/rest/snapshot/1/0xe060b80438771f13078048c3b0d930efeca6e622",
+          "evidence": "evidence/strategy-0xe060b80438771f13078048c3b0d930efeca6e622.json"
+        }
+      ],
+      "verification_artifact": "evidence/verification.json",
+      "limitations": [
+        "The names identify funded strategies. No allocation weights are shown."
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "surface": "video",
+      "claims": [
+        "estimated-apy",
+        "funded-strategies"
+      ],
+      "icon": {
+        "url": "https://token-assets-one.vercel.app/api/tokens/1/0xdc035d45d973e3ec169d2276ddab16f1e407384f/logo.svg",
+        "projectPath": "assets/public/tokens/usds-token-official.svg",
+        "sha256": "3691bc789b8b2f1addab7be486f6fc82c11a07e4b318b9bc1f87bd4c51f21d5f"
+      }
+    }
+  ],
+  "final_checked_at_utc": "2026-11-27T07:02:49.672000+00:00",
+  "publication_status": "posted",
+  "preview_refresh_evidence": "evidence/v4/verification.json"
+}

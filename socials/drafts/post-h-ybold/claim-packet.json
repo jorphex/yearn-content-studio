@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "post": "H",
+  "topic": "T12",
+  "composition": "ybold",
+  "collected": "2026-11-10T09:37-09:39Z",
+  "identity": {
+    "yBOLD": {"address": "0x9F4330700a36B29952869fac9b33f45EEdd8A3d8", "kind": "BOLD wrapper / tokenized Stability Pool", "asset": "0x6440f144b7e50D6a8439336510312d2F54beB01D (BOLD, 18 dec)"},
+    "ysyBOLD": {"address": "0x23346B04a7f55b8760E5860AA5A77383D63491cD", "kind": "yBOLD Auto-Compounder vault", "asset": "0x9F4330700a36B29952869fac9b33f45EEdd8A3d8 (yBOLD, 18 dec)"}
+  },
+  "claims": [
+    {
+      "id": "backing",
+      "claim": "BOLD is Liquity V2's USD-pegged stablecoin, over-collateralized and backed only by ETH-family collateral (ETH/WETH, wstETH, rETH), redeemable for $1-worth of protocol collateral.",
+      "values": ["backed only by ETH/WETH, wstETH, rETH"],
+      "time": "site copy, undated; blog quote dated 2024-10-30",
+      "source": "liquity.org + liquity.org/bold + liquity.org/blog (evidence/liquity-bold.md); Yearn docs route yBOLD to the same wstETH/rETH/WETH branches",
+      "verification": "fetched official site text 2026-11-10",
+      "limits": "Backing is protocol collateral, not a per-token reserve; redemption pays $1-worth, not a $1 guarantee."
+    },
+    {
+      "id": "wrapper",
+      "claim": "1 yBOLD represents 1 BOLD in Liquity V2's Stability Pools; redeemable 1:1 anytime, no withdrawal fees or waiting period.",
+      "values": ["1 yBOLD = 1.000000 BOLD"],
+      "time": "block 26383665, 2026-11-10T09:38Z",
+      "source": "docs.yearn.fi yBOLD page (evidence/docs-ybold.md)",
+      "integrity": {"convertToAssets(1e18)": "1000000000000000000 raw -> exactly 1.000000 BOLD (18 dec), block 26383665 (evidence/onchain-reads.json)"},
+      "calculation": "raw 1e18 / 1e18 = 1.000000",
+      "verification": "onchain read matches docs claim PPS stays 1.0 by design"
+    },
+    {
+      "id": "yield-sources",
+      "claim": "Stability Pool revenue = liquidation gains (collateral seized at ~5% discount) + 75% of Liquity V2 borrower interest; Yearn rebalances across wstETH/rETH/WETH pools every 30 minutes and sells seized collateral via Dutch auction.",
+      "values": ["~5% discount", "75% of borrower interest", "30-minute rebalance"],
+      "time": "docs page last_modified 2026-07-23",
+      "source": "docs.yearn.fi yBOLD page (evidence/docs-ybold.md)",
+      "limits": "Yield varies with liquidations and borrower demand; these are mechanism facts, not a rate promise."
+    },
+    {
+      "id": "compounder",
+      "claim": "Bare yBOLD does not accrue yield on its own; only staked yBOLD (ysyBOLD) earns. Onchain, 1 ysyBOLD already redeems 1.103017 yBOLD.",
+      "values": ["1 ysyBOLD = 1.103017 yBOLD"],
+      "time": "block 26383663, 2026-11-10T09:38Z",
+      "source": "docs.yearn.fi 'Bare yBOLD does not accrue yield on its own'; alchemy read_contract convertToAssets (evidence/onchain-reads.json)",
+      "integrity": {"convertToAssets(1e18)": "1103017400151392134 raw -> 1.103017400151392134 yBOLD (18 dec), block 26383663"},
+      "calculation": "raw 1103017400151392134 / 1e18 = 1.103017400151392134",
+      "verification": "onchain read; APY context: ysyBOLD est 5.59%, realized 7d 5.59%, realized 30d 5.05% (Kong 2026-11-10T09:37Z, evidence/kong-ybold.json)",
+      "limits": "Share value growth is historical compounding since launch, not a forward rate; APYs are catalog figures and vary."
+    }
+  ],
+  "film": {
+    "duration_s": 10,
+    "frames": 300,
+    "fps": 30,
+    "resolution": "1080x1080",
+    "stills": [0, 60, 120, 180, 240, 299],
+    "palette_frame": "frame-299.png",
+    "sha256": "12ec988451970b44d6bb5125da19e78e9671618d469c9742e76021751aca4775"
+  },
+  "refresh": "Kong APY/TVL figures drift; re-pull before any final re-render. convertToAssets share value moves only on harvest; re-read if re-rendered days later."
+}

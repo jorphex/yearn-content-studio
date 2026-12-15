@@ -1,0 +1,94 @@
+{
+  "topic": "T10",
+  "post": "e",
+  "title": "Locked yvUSD withdrawal timeline",
+  "film": {
+    "composition": "cooldown",
+    "mp4": "yearn-cooldown-v1.mp4",
+    "frames": 300,
+    "duration_seconds": 10,
+    "palette_frame": 240
+  },
+  "evidence_dir": "socials/drafts/post-e-cooldown/evidence",
+  "claims": [
+    {
+      "id": "claim-1",
+      "wording": "Locked yvUSD (0xAaaFEa48472f77563961Cdb53291DEDfB46F9040) enforces a 14-day cooldown before withdrawal; onchain cooldownDuration() returned 1209600 seconds at block 26347417.",
+      "evidence_status": "verified",
+      "raw_value": "1209600",
+      "display_value": "14 days",
+      "units": "seconds",
+      "metric_field": "eth_call cooldownDuration() on 0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+      "observation_time_utc": "2026-11-05T08:24:28.343849+00:00",
+      "block_number": 26347417,
+      "local_evidence_path": "socials/drafts/post-e-cooldown/evidence/locked-yvusd-timing-2026-11-05T0824Z.json",
+      "limitations": [
+        "The parameter is a management-configurable value and can change; the figure is the value at the recorded block."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-2",
+      "wording": "After the cooldown expires a 5-day withdrawal window opens; onchain withdrawalWindow() returned 432000 seconds at the same block, matching the developer docs' statement that the window is currently 5 days. If the window expires before withdrawal, the cooldown must be restarted.",
+      "evidence_status": "verified",
+      "raw_value": "432000",
+      "display_value": "5 days",
+      "units": "seconds",
+      "metric_field": "eth_call withdrawalWindow() on 0xAaaFEa48472f77563961Cdb53291DEDfB46F9040; docs.yearn.fi developers/yvusd/locked-yvusd",
+      "observation_time_utc": "2026-11-05T08:24:28.343849+00:00",
+      "block_number": 26347417,
+      "local_evidence_path": "socials/drafts/post-e-cooldown/evidence/locked-yvusd-timing-2026-11-05T0824Z.json",
+      "limitations": [
+        "Management-configurable; figure is the value at the recorded block."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-3",
+      "wording": "Shares locked in an active cooldown cannot be transferred, and starting a new cooldown overwrites the previous cooldown state for that owner; withdrawing is a two-step process (start cooldown, then withdraw inside the window).",
+      "evidence_status": "verified",
+      "raw_value": null,
+      "display_value": "two-step withdrawal",
+      "metric_field": "docs.yearn.fi products/yvaults/yvusd (Locked yvUSD withdrawal process); developers/yvusd/locked-yvusd (key behaviors)",
+      "observation_time_utc": "2026-11-05T08:20:40.210980+00:00",
+      "local_evidence_path": "socials/drafts/post-e-cooldown/evidence/locked-yvusd-timing-2026-11-05T0824Z.json",
+      "limitations": [
+        "Docs last_modified 2026-03-13; behavior claims come from documentation, not new transaction evidence."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-4",
+      "wording": "The lock is paid: at the same dashboard snapshot, Locked yvUSD estimated APY was 0.09229249975505827 (9.23 percent) versus base yvUSD 0.06646506538443431 (6.65 percent); the docs describe the bonus yield as sourced from the vault's fee mechanics and the cooldown as enabling deployment into longer-duration and cross-chain strategies.",
+      "evidence_status": "verified",
+      "raw_value": "0.09229249975505827 / 0.06646506538443431",
+      "display_value": "9.23% vs 6.65%",
+      "units": "estimated APY, decimal fraction",
+      "metric_field": "kong catalog rows[].estimated_apy (same snapshot as T09 claim-5); docs.yearn.fi products/yvaults/yvusd (Locked yvUSD rationale)",
+      "observation_time_utc": "2026-11-05T06:51:50.376065+00:00",
+      "block_number": 26346776,
+      "local_evidence_path": "socials/drafts/post-d-chainmap/evidence/yvusd-dashboard-2026-11-05T0651Z.json",
+      "limitations": [
+        "Estimated APY is a projection, not a realized return; realized APY at the same snapshot was 8.14 percent for Locked yvUSD.",
+        "The film's close caption reads 'Earn 9.2% APY on your USDC.' — the est APY figure 0.09229249975505827 rounded down to 9.2, with the 'est APY, same snapshot' label visible in the same frame throughout.",
+        "Dashboard snapshot metrics are analytics coverage, not direct onchain verification."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-5",
+      "wording": "The film distinguishes the Locked yvUSD cooldown from the stYFI unstake stream: stYFI's 14-day cooldown unlocks funds linearly and the currently unlocked amount can be withdrawn at any point, while Locked yvUSD gates withdrawals fully for 14 days and then opens a 5-day window.",
+      "evidence_status": "verified",
+      "raw_value": null,
+      "display_value": "linear stream vs gated window",
+      "metric_field": "docs.yearn.fi contributing/governance/styfi (14-day linear cooldown); developers/yvusd/locked-yvusd (gated window)",
+      "observation_time_utc": "2026-11-05T08:20:40.210980+00:00",
+      "local_evidence_path": "socials/drafts/post-e-cooldown/evidence/locked-yvusd-timing-2026-11-05T0824Z.json",
+      "limitations": [
+        "Comparison uses documented mechanics, not paired onchain observations."
+      ],
+      "unresolved_conflicts": []
+    }
+  ],
+  "final_checked_at_utc": "2026-11-05T09:20:00.000000+00:00"
+}

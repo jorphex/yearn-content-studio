@@ -1,0 +1,14 @@
+query VaultEvidence($chainId: Int!, $address: String!) {
+  latestBlocks(chainId: $chainId) { chainId blockNumber blockTime }
+  vault(chainId: $chainId, address: $address) {
+    chainId address name symbol apiVersion decimals origin yearn v3
+    asset { address symbol decimals }
+    totalAssets totalDebt totalIdle totalSupply pricePerShare isShutdown
+    apy { net weeklyNet monthlyNet }
+  }
+  vaultReports(chainId: $chainId, address: $address) {
+    chainId address eventName strategy gain loss currentDebt
+    protocolFees totalFees totalRefunds gainUsd lossUsd priceUsd priceSource
+    blockNumber blockTime logIndex transactionHash
+  }
+}

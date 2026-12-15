@@ -1,0 +1,37 @@
+{
+  "analyzer_sha256": "53b6d67bbf3e4f291a73adeb578cad18260b9dd49b7f9394b97756457aa41a5f",
+  "checks": {
+    "aborted_collection": true,
+    "archived_replay_unchanged": true,
+    "complete_collection": true,
+    "corrected_analyzer_provenance_matches": true,
+    "direct_underlying_decimals_verified": true,
+    "estimated_fields_preserved": {
+      "estimated_only_candidates": 22,
+      "rows": 953
+    },
+    "future": true,
+    "historical_files_unchanged": "249c38518ce20eca51704e97938ee817551946b8f9bea67dcfab5ffcd74e8067",
+    "malformed_graphql_data": true,
+    "malformed_graphql_root": true,
+    "malformed_rpc_root": true,
+    "reference_overwrite_rejected": true,
+    "report_identity_and_legacy_scale_verified": true,
+    "sparse_return_windows_unavailable": true,
+    "stale": true,
+    "thresholds": true,
+    "unexpected_transport": true,
+    "unknown": true,
+    "version2_replay_unchanged": true,
+    "weekly_tvl_bucket_is_not_observation_time": true,
+    "wrong_decimals": true,
+    "wrong_report_chain": true,
+    "wrong_report_event": true,
+    "wrong_report_vault": true,
+    "wrong_rest_report": true
+  },
+  "collector_sha256": "b964b0f3e901c459ba711eaa205521741e2f2eba37e6dbbe06a72da6824f0eee",
+  "e2e_runner_sha256": "91bea226b25a23aebcc4fd9c96697f3bc59cdc6ded6ef297e7fb547b2cef3cd5",
+  "ok": true,
+  "snapshot_manifest_sha256": "f2ea1a5ecc736b5a7484c4be7ee28cb8071c59e7a8689869b9fdc986c923e22b"
+}

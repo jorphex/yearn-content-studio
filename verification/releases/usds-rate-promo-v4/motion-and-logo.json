@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "movie": "video/output/usds-rate-promo-v4/yearn-usds-rate-promo-v4.mp4",
+  "sha256": "ad8667c8c5dc3b87652e65bf9da7729f923ad041559378d861b4d18d0fd249bb",
+  "brandMarkVisibleFrames": 120,
+  "minimumBrightLogoPixels": 3656,
+  "movingTransitions": 93,
+  "lastMovingFrame": 95,
+  "settledFrame": 100,
+  "closingHoldSeconds": 0.6666666666666666,
+  "threshold": "16 or more pixels change by 12 grayscale levels at 270 × 270",
+  "releaseHashesVerified": 121
+}

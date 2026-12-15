@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "captionFlip": {
+    "from": "Auto-compound SWAN",
+    "to": "Only on Yearn",
+    "settledBeforeFrame": 72,
+    "flipStartFrame": 86,
+    "edgeOnFrame": 93,
+    "finalFromFrame": 100
+  },
+  "movie": "video/output/yvswan-rate-promo-v4/yearn-yvswan-rate-promo-v4.mp4",
+  "sha256": "a8120985241ca42010ce9f9be654d78be96e318eaa635477ee11437ba31fe942",
+  "rateLabelVisibleFrames": 120,
+  "brandMarkVisibleFrames": 120,
+  "minimumBrightLogoPixels": 3656,
+  "minimumBrightRateLabelPixels": 1250,
+  "closingMarkBrightPixels": 10636,
+  "motionThreshold": "16 or more pixels change by 12 grayscale levels in the lower 504 pixels scaled to 270 × 126",
+  "closingHoldSeconds": 0.6666666666666666,
+  "releaseHashesVerified": 152,
+  "movingTransitions": 97,
+  "lastDetectedMotionFrame": 97
+}

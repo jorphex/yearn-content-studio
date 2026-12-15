@@ -1,0 +1,50 @@
+{
+  "description": "Onchain reads of the Locked yvUSD cooldown vault (T10 timing parameters). Fetched through Alchemy eth_call with ABI-encoded selectors.",
+  "source": {
+    "provider": "alchemy",
+    "chain_id": 1,
+    "method": "eth_call",
+    "contract": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "block_number": 26347417,
+    "block_hex": "0x1920799",
+    "fetched_at_utc": "2026-11-05T08:24:28.343849+00:00"
+  },
+  "reads": [
+    {
+      "selector": "0x06fdde03",
+      "function": "name()",
+      "raw_result": "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000c4c6f636b65642079765553440000000000000000000000000000000000000000",
+      "decoded": "Locked yvUSD"
+    },
+    {
+      "selector": "0x35269315",
+      "function": "cooldownDuration()",
+      "raw_result": "0x0000000000000000000000000000000000000000000000000000000000127500",
+      "decoded": 1209600,
+      "decoded_units": "seconds (exactly 14 days)"
+    },
+    {
+      "selector": "0xd19bd0a7",
+      "function": "withdrawalWindow()",
+      "raw_result": "0x0000000000000000000000000000000000000000000000000000000000069780",
+      "decoded": 432000,
+      "decoded_units": "seconds (exactly 5 days)"
+    }
+  ],
+  "docs_grounding": {
+    "sources": [
+      "https://docs.yearn.fi/getting-started/products/yvaults/yvusd (Locked yvUSD, withdrawal process)",
+      "https://docs.yearn.fi/developers/yvusd/locked-yvusd (Cooldown Vault: contract methods, onchain parameters)"
+    ],
+    "last_modified": "2026-03-13",
+    "excerpts": [
+      "Withdrawing from Locked yvUSD is a two-step process: start cooldown locks the shares; once the cooldown expires, withdraw within the withdrawal window. If the withdrawal window expires before the user withdraws, the cooldown must be restarted. Shares locked in an active cooldown cannot be transferred.",
+      "Locked yvUSD is a companion vault that wraps yvUSD shares and enforces a withdrawal cooldown, in exchange for an additional yield component (a locker bonus) sourced from the vault's fee mechanics. yvUSD can more effectively deploy capital into longer duration or cross-chain strategies with liquidity guarantees enforced by the cooldown mechanics, earning higher yield than fully liquid counterparts.",
+      "Developer docs onchain parameters state the withdrawal window is currently 5 days; both values are configurable by management and can change."
+    ]
+  },
+  "notes": [
+    "Selector encoding and decoding computed with eth_utils keccak in code (uv run); selectors 0x35269315 (cooldownDuration()) and 0xd19bd0a7 (withdrawalWindow()) returned nonzero uint256 values consistent with the docs' 14-day/5-day design; the name() read confirms contract identity at the queried address.",
+    "stYFI distinction: stYFI unstaking starts a 14-day linear cooldown where the unlocked amount can be withdrawn anytime during the stream; Locked yvUSD gates withdrawals fully for the 14-day cooldown and then opens a 5-day window with restart on expiry."
+  ]
+}

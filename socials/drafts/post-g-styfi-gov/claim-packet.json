@@ -1,0 +1,91 @@
+{
+  "topic": "T06 governance follow-up",
+  "post": "G",
+  "slug": "post-g-styfi-gov",
+  "title": "stYFI governance: stake, vote, earn",
+  "captured_at": "2026-11-08T13:57Z",
+  "film": {
+    "composition": "styfigov",
+    "mp4": "yearn-styfi-gov-v1.mp4",
+    "frames": 300,
+    "fps": 30,
+    "duration_s": 10,
+    "stills": [0, 60, 120, 180, 240, 299],
+    "palette_frame": "frame-299.png"
+  },
+  "claims": [
+    {
+      "id": 1,
+      "statement": "90% of Yearn's protocol revenue is set aside for YFI stakers; governance sets the split. (YIP-88's governance default.)",
+      "raw_values": {
+        "default_split": "90% stYFI stakers / 10% DAO treasury",
+        "temporary_active_split": "80% stYFI / 10% treasury / 10% yETH recovery (YIP-90)",
+        "realized_onchain_at_block_26369940": "stYFI bucket 619,698.378738 yvUSDC = exactly 80.0% of all revenue received (774,622.973426); treasury 77,462.297342 = exactly 10.0%; recovery 0"
+      },
+      "source": "YIP-88 Part 2 (stYFI Tokenomics & Migration), spec 5.2.4 item 13: 'Revenue will be split with a default of 90% to stYFI Stakers and 10% to the DAO Treasury. This split is a DAO-configurable parameter.' (docs.yearn.fi/contributing/governance/yips/yip-88, status Passed)",
+      "evidence": [
+        "docs quote (YIP-88, last modified 2026-07-18)",
+        "styfi-feed-2026-11-08T1357Z.json (rates source; the split claim is docs+onchain)"
+      ],
+      "onchain": "RevenueRecipient 0x5B5AB518F532Ce260A5d2795E1eEc544FC159587 used[0]=0x9048e6d7f2 (stYFI), used[1]=0x12091cdafe (treasury), used[2]=0 (recovery), sum_balance=0xb45b208df2; read at latest 2026-11-08T12:25Z"
+    },
+    {
+      "id": 2,
+      "statement": "stYFI is Yearn's sole governance token: stYFI holders submit and vote on offchain proposals; majority support (>50%) is implemented by a 9-member multisig requiring 6 of 9 signatures.",
+      "source": "Yearn docs: Yearn DAO > Governance (docs.yearn.fi/contributing/introduction, last modified 2026-07-21)",
+      "quote": "The Yearn ecosystem is controlled by stYFI token holders who submit and vote on offchain proposals that govern the ecosystem. Proposals that generate majority support (>50% of the vote) are implemented by a 9-member multi-signature wallet. Changes must be signed by 6 out of the 9 wallet signers."
+    },
+    {
+      "id": 3,
+      "statement": "Voting participation boosts stYFI rewards up to 2.5x est APR at full participation.",
+      "raw_values": {
+        "staking_scale": "4/1",
+        "vote_boost_scale": "6/1",
+        "max_multiplier": 2.5,
+        "base_apr_bps": 1314,
+        "base_apr": "13.14%",
+        "max_estimate": "32.84%"
+      },
+      "source": "stYFI dashboard (stYFI tab) + styfi feed + fresh onchain component scales",
+      "evidence": [
+        "styfi-site-styfi-2026-11-08T1401Z.png (site displays 'Estimated APR 13.14%-32.84%')",
+        "styfi-feed-2026-11-08T1357Z.json (epoch 19, block 26370599, aprBps 1314)",
+        "styfi-scales-onchain-2026-11-08T1359Z.json (latest 2026-11-08T13:59Z: staking 4/1, boost 6/1, M=2.5)"
+      ],
+      "math": "max = base x M = 1314 x 2.5 = 3285 bps; the site's reader displays 32.84% (1 bp below naive base x 2.5, same-day capture)"
+    },
+    {
+      "id": 4,
+      "statement": "Rewards are paid in yvUSDC, a Yearn USDC vault token that earns its vault's estimated APY (4.61% at capture).",
+      "raw_values": {
+        "reward_token": "yvUSDC 0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+        "vault_name": "USDC-1 yVault",
+        "estimated_apy": 0.0460698905846586,
+        "estimated_apy_source": "performance.oracle.netAPY"
+      },
+      "source": "Yearn docs stYFI > Rewards (claim yvUSDC) + Kong vault snapshot 2026-11-08T13:58Z",
+      "evidence": ["yvusdc-vault-snapshot-2026-11-08T1358Z.json (block 26370389)"]
+    },
+    {
+      "id": 5,
+      "statement": "Staking is 1:1: users stake YFI on a 1:1 basis to receive stYFI.",
+      "source": "YIP-88 Part 2 spec 5.2.1 item 2 + yearn/stYFI StakedYFI.vy docstring (captured 2026-11-01)",
+      "quote": "Staking: Users stake YFI on a 1:1 basis to receive the stYFI token."
+    },
+    {
+      "id": 6,
+      "statement": "Voting runs in epochs of at least 14 days; a staker's voting power scales from 0 to 100% over four phases of continuous staking.",
+      "source": "YIP-88 Part 2 spec 5.2.2 items 7-8 (voting power phases table, epoch minimum)",
+      "note": "packet detail only; not shown in film"
+    }
+  ],
+  "limitations": [
+    "The 90% split is the governance default per YIP-88; YIP-90 (yETH recovery plan) temporarily set 80/10/10 (stYFI/treasury/recovery) until yETH users are made whole (SharePrice = 1.0), at which point the 10% reverts to stYFI. YIP-90 also treats the redirected 10% as revenue distributed to stYFI for yield-backstop purposes. On-chain at 2026-11-08T12:25Z: the RevenueRecipient's realized routing matches 80/10 with zero to recovery so far.",
+    "The film's headline says 'goes to YFI stakers' per the user's accepted phrasing; the packet keeps 'set aside for' as the safe verb alongside the on-chain detail.",
+    "All rates are estimates: the site's reader annualizes the current reward stream at unchanged balances and prices; no guarantee or upper bound on existing streams.",
+    "The stYFI top of range (32.84%) requires voting on every counted proposal in the rolling six-epoch window; partial voting gives proportionally less. No-votes accounts earn the 13.14% base.",
+    "Rates drift with staking flow and epoch accounting: the film's figures come from the same-hour capture set (feed 2026-11-08T13:57Z block 26370599, scales latest 13:59Z, site 14:00Z, yvUSDC snapshot 13:58Z). The morning set (12.99%-32.47% at 12:54Z, aprBps 1299) had already drifted by the afternoon; Post F's 2026-11-07 set (13.01%-32.52%) drifted within a day as well.",
+    "The proposal card in beat 3 is a generic depiction, not a specific live proposal; the site banner the same day showed 'Voting is open. 1 proposal awaits your vote.'",
+    "stYFIx delegation angle and unstaking mechanics (14-day cooldown, linear stream, reset on new unstake) are deferred: stYFIx got Post F, unstaking is the queued T07 film."
+  ]
+}

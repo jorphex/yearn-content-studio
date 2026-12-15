@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "topic_id": "T05",
+  "audience": "Readers learning Yearn vault accounting",
+  "lesson": "A report records strategy accounting in the vault underlying asset",
+  "status": "historical_evidence_example",
+  "identity": {
+    "product": "USDC-1 yVault",
+    "chain_id": 1,
+    "contract_address": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+    "api_version": "3.0.2 (indexed metadata)"
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "wording": "The vault emitted a StrategyReported event with a gain of 3253.600952 USDC on 2026-11-01.",
+      "evidence_status": "verified",
+      "raw_value": "3253600952",
+      "display_value": "3253.600952",
+      "units": "USDC accounting gain",
+      "metric_field": "StrategyReported.gain",
+      "observation_time_utc": "2026-11-01T03:04:47+00:00",
+      "retrieved_at_utc": "2026-11-01T06:15:38.120733+00:00",
+      "period_start_utc": null,
+      "period_end_utc": null,
+      "canonical_url": "https://etherscan.io/tx/0xfde0f2b559ee55ef20d9f0fd0df67e3f2f535b4d8e71532df7581f875a5493b2",
+      "source_commit": "4738975b80dd6a2ed73258c86aab280dfa9d9d0c",
+      "local_evidence_path": "research/foundation/snapshots/2026-11-01-complete/evidence/usdc-graphql.json",
+      "snapshot_manifest_path": "research/foundation/snapshots/2026-11-01-complete/snapshot-manifest.json",
+      "evidence_sha256": "b0ff409f8b420b0a6d2783aa02fd7a931031ef9fca620ae13e968c82c08bf6ef",
+      "json_pointer_or_lines": "/data/vaultReports/0/gain",
+      "formula": "3253600952 / 10**6",
+      "inputs": [
+        {
+          "gain_raw": "3253600952",
+          "underlying_decimals": 6
+        }
+      ],
+      "annualization_convention": null,
+      "rounding": "None; exact underlying units",
+      "comparison_universe": "One event emitted by one Ethereum vault",
+      "excluded_rows": [],
+      "block_number": 26317111,
+      "block_hash": "0x31ecd78cd90747fc0c553e75c259340f72b76ed4b179af8be9fc7a2992af2395",
+      "transaction_hash": "0xfde0f2b559ee55ef20d9f0fd0df67e3f2f535b4d8e71532df7581f875a5493b2",
+      "log_index": 130,
+      "verification_artifact": "research/foundation/data/2026-11-01-complete-v3/verification.json",
+      "limitations": [
+        "Reported accounting gain is not treasury revenue or personal realized profit.",
+        "One receipt does not establish complete report history."
+      ],
+      "unresolved_conflicts": [],
+      "refresh_due_utc": null,
+      "receipt_evidence_path": "research/foundation/snapshots/2026-11-01-complete/evidence/rpc/report-receipt.json",
+      "receipt_sha256": "27020255b3c8c9d2656b3bcee7511e4bc70e548c80cdc3e1c9d180487160bd8d"
+    }
+  ],
+  "visuals": [],
+  "final_checked_at_utc": "2026-11-01T06:15:41.983694+00:00",
+  "publication_status": "research_only"
+}

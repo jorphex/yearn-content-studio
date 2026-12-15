@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "topic_id": "post-o-yyb-rate-promo",
+  "audience": "yYB holders",
+  "lesson": "Show the estimated APY for the yYB Auto-Compounder.",
+  "status": "checked_for_render",
+  "identity": {
+    "product": "yYB Auto-Compounder",
+    "symbol": "yvyYB",
+    "chain_id": 1,
+    "contract_address": "0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+    "api_version": "3.0.4",
+    "asset": {
+      "name": "Yearn YB Token",
+      "symbol": "yYB",
+      "address": "0x22222222aEA0076fCA927a3f44dc0B4FdF9479D6",
+      "chainId": 1,
+      "decimals": "18"
+    }
+  },
+  "claims": [
+    {
+      "id": "estimated-apy",
+      "wording": "46.7% est. APY",
+      "evidence_status": "api_observation",
+      "raw_value": 0.46733726628413685,
+      "display_value": "46.7%",
+      "units": "decimal annual estimate in yYB",
+      "metric_field": "performance.oracle.netAPY",
+      "retrieved_at_utc": "2026-11-28T07:37:24.816Z",
+      "observation_time_utc": "2026-11-28T07:01:47.000Z",
+      "block_number": 26512097,
+      "canonical_url": "https://kong.yearn.fi/api/rest/snapshot/1/0x1f6f16945e395593d8050d6cc33e4328a515b648?capture=1795851444438",
+      "local_evidence_path": "evidence/kong.json",
+      "evidence_sha256": "695f37a1f011ecd0cea1ce62fa05f033713ceaccad6c829e015ef435a92f80a8",
+      "inputs": [
+        {
+          "source": "https://yearn.fi/vaults/1/0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+          "display_percent": 46.7,
+          "retrieved_at_utc": "2026-11-28T07:37:26.467Z",
+          "evidence": "evidence/yearn.txt"
+        }
+      ],
+      "rounding": "Round to one decimal place to match Yearn.",
+      "verification_artifact": "evidence/verification.json",
+      "limitations": [
+        "The estimate can change. It describes growth in yYB units."
+      ],
+      "refresh_due_utc": "2026-11-28T08:01:47+00:00"
+    },
+    {
+      "id": "compounder",
+      "wording": "Auto-compound yYB on Yearn. The vault reinvests rewards into more yYB.",
+      "evidence_status": "official_docs",
+      "canonical_url": "https://docs.yearn.fi/getting-started/products/ylockers/yyb/overview/",
+      "retrieved_at_utc": "2026-11-28T07:41:49+00:00",
+      "inputs": [
+        {
+          "source": "https://yearn.fi/vaults/1/0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+          "evidence": "evidence/yearn.txt"
+        }
+      ],
+      "verification_artifact": "evidence/verification.json"
+    }
+  ],
+  "visuals": [
+    {
+      "surface": "video",
+      "claims": [
+        "estimated-apy",
+        "compounder"
+      ],
+      "icon": {
+        "url": "https://token-assets-one.vercel.app/api/tokens/1/0x22222222aea0076fca927a3f44dc0b4fdf9479d6/logo.svg",
+        "uiIcon": "https://token-assets-one.vercel.app/api/tokens/1/0x22222222aea0076fca927a3f44dc0b4fdf9479d6/logo-128.png",
+        "projectPath": "assets/public/tokens/yyb-token-official.svg",
+        "sha256": "579d612dafe88eada7564b4f25beaf50e58e907e64b7a539a83a832278e3927b"
+      },
+      "animation": "Turn a lit three-dimensional coin with the official yYB mark on each face.",
+      "closing_line": {
+        "transition_from": "Auto-compound yYB",
+        "wording": "Only on Yearn",
+        "refers_to": "The featured yvyYB vault",
+        "canonical_url": "https://docs.yearn.fi/getting-started/products/ylockers/yyb/overview/#earn-yield-on-yyb"
+      }
+    }
+  ],
+  "final_checked_at_utc": "2026-11-28T07:37:27.179Z",
+  "publication_status": "posted"
+}

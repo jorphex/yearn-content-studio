@@ -1,0 +1,116 @@
+{
+  "analyzer_sha256": "c62d54784c05358dbd794d40f3b60bf25c1f5855a8e0f67d35e6c53a849a799f",
+  "freshness_scope": "At capture time; fresh cache metadata does not establish metric observation freshness or present-day readiness",
+  "hashed_files": 78,
+  "manifest_sha256": "f2ea1a5ecc736b5a7484c4be7ee28cb8071c59e7a8689869b9fdc986c923e22b",
+  "metric_freshness": {
+    "styfi-global.snapshot": {
+      "age_seconds": 18,
+      "max_age_seconds": 3600,
+      "observed_at": 1793513723,
+      "status": "fresh"
+    },
+    "styfi-global.yfi-price": {
+      "age_seconds": 1146,
+      "max_age_seconds": 3600,
+      "observed_at": 1793512595,
+      "status": "fresh"
+    },
+    "usdc-pps-rest": {
+      "age_seconds": 22541,
+      "max_age_seconds": 129600,
+      "observed_at": 1793491200,
+      "status": "fresh"
+    },
+    "usdc-snapshot.accounting": {
+      "age_seconds": 1770,
+      "max_age_seconds": 3600,
+      "observed_at": 1793511971,
+      "status": "fresh"
+    },
+    "usdc-snapshot.apy": {
+      "age_seconds": 2682,
+      "max_age_seconds": 3600,
+      "observed_at": 1793511059,
+      "status": "fresh"
+    },
+    "usdc-snapshot.tvl": {
+      "age_seconds": null,
+      "bucket_start": 1792972800,
+      "max_age_seconds": 3600,
+      "observed_at": null,
+      "reason": "tvl.blockTime is a seven-day bucket start; the close observation time is not exposed",
+      "status": "unknown"
+    },
+    "yvusd-aprs.0x696d02db93291651ed510704c9b286841d506987": {
+      "age_seconds": 1106,
+      "max_age_seconds": 3600,
+      "observed_at": 1793512635,
+      "status": "fresh"
+    },
+    "yvusd-aprs.0xaaafea48472f77563961cdb53291dedfb46f9040": {
+      "age_seconds": 1106,
+      "max_age_seconds": 3600,
+      "observed_at": 1793512635,
+      "status": "fresh"
+    }
+  },
+  "ok": true,
+  "onchain": {
+    "accounting_matches": {
+      "asset": true,
+      "decimals": true,
+      "pricePerShare": true,
+      "totalAssets": true,
+      "totalSupply": true
+    },
+    "block_hash": "0x18824634afa2dc3dbdf8840286b2ce89907e7564a2e46032419082573e1c479a",
+    "block_number": 26317916,
+    "performed": true,
+    "report_receipt_matches": true,
+    "report_topic": "0x7f2ad1d3ba35276f35ef140f83e3e0f17b23064fd710113d3f7a5ab30d267811",
+    "report_transaction": "0xfde0f2b559ee55ef20d9f0fd0df67e3f2f535b4d8e71532df7581f875a5493b2"
+  },
+  "source_freshness": {
+    "kong-list": {
+      "age_seconds": 923,
+      "last_refresh": "2026-11-01T06:00:18.264Z",
+      "max_age_seconds": 3600,
+      "observed_at": 1793512818,
+      "status": "fresh"
+    },
+    "kong-tvl": {
+      "age_seconds": 890,
+      "last_refresh": "2026-11-01T06:00:51.159Z",
+      "max_age_seconds": 3600,
+      "observed_at": 1793512851,
+      "status": "fresh"
+    },
+    "usdc-apy-rest": {
+      "age_seconds": 845,
+      "last_refresh": "2026-11-01T06:01:36.503Z",
+      "max_age_seconds": 3600,
+      "observed_at": 1793512896,
+      "status": "fresh"
+    },
+    "usdc-pps-rest": {
+      "age_seconds": 845,
+      "last_refresh": "2026-11-01T06:01:36.503Z",
+      "max_age_seconds": 3600,
+      "observed_at": 1793512896,
+      "status": "fresh"
+    },
+    "usdc-snapshot": {
+      "age_seconds": 923,
+      "last_refresh": "2026-11-01T06:00:18.264Z",
+      "max_age_seconds": 3600,
+      "observed_at": 1793512818,
+      "status": "fresh"
+    }
+  },
+  "warnings": [
+    "usdc-snapshot.tvl: observation time is missing or malformed",
+    "USDC report endpoints disagree on newest event; use GraphQL plus receipt verification",
+    "stYFI global aprBps fields are legacy previews; they do not establish current Vote Boost APR"
+  ]
+}

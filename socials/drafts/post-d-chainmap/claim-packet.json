@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "topic_id": "T09",
+  "audience": "Readers learning what backs yvUSD",
+  "lesson": "yvUSD is backed by funded strategies with positive debt; the APR service prices them by debt weight",
+  "status": "historical_evidence_example",
+  "identity": {
+    "product": "yvUSD",
+    "chain_id": 1,
+    "contract_address": "0x696d02Db93291651ED510704c9b286841d506987",
+    "underlying_asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "underlying_symbol": "USDC",
+    "underlying_decimals": 6,
+    "api_version": "yvusd-api.yearn.fi (specialized APR service)"
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "wording": "The yvUSD APR service roster lists 17 strategies on the yvUSD vault; 6 of them are funded with positive debt at the observation time.",
+      "evidence_status": "verified",
+      "raw_value": "15010227641888",
+      "display_value": "15010227.641888",
+      "units": "USDC strategy debt, funded total",
+      "metric_field": "yvusd-api /api/aprs strategies[].debt",
+      "observation_time_utc": "2026-11-03T13:27:16.218Z",
+      "retrieved_at_utc": "2026-11-03T13:42:18.439Z",
+      "canonical_url": "https://yvusd-api.yearn.fi/api/aprs",
+      "local_evidence_path": "socials/drafts/post-d-chainmap/evidence/yvusd-aprs-2026-11-03T134217Z.json",
+      "health_evidence_path": "socials/drafts/post-d-chainmap/evidence/yvusd-health-2026-11-03T134217Z.json",
+      "formula": "sum(debt) / 10**6 over strategies with debt > 0",
+      "inputs": [
+        {
+          "strategy": "Morpho Yearn OG USDC Compounder",
+          "address": "0x0e297dE4005883C757c9F09fdF7cF1363C20e626",
+          "debt_raw": "7095070094120",
+          "debt_display": "7095070.094120",
+          "weight": 0.47268237786882594,
+          "apr_source": "offchain morpho-api"
+        },
+        {
+          "strategy": "USDC to Grove USDS Compounder",
+          "address": "0xcaDf62b59406a05754581c31C04f8f7B54AF1e6e",
+          "debt_raw": "5092037263105",
+          "debt_display": "5092037.263105",
+          "weight": 0.3392378439947843,
+          "apr_source": "onchain"
+        },
+        {
+          "strategy": "Katana yvUSDC Compounder",
+          "address": "0xc5b16E7eFe1CA05714477b8edcAb4deE9b93a27C",
+          "debt_raw": "933163361963",
+          "debt_display": "933163.361963",
+          "weight": 0.062168501652758806,
+          "apr_source": "offchain katana-api",
+          "remote_chain_id": 747474,
+          "remote_vault_name": "vbUSDC yVault"
+        },
+        {
+          "strategy": "stcUSD/USDC Pawn Broker Looper",
+          "address": "0xd362efC75Ef1879f37A900823495f402CfdB0986",
+          "debt_raw": "894893342642",
+          "debt_display": "894893.342642",
+          "weight": 0.059618905455150015,
+          "apr_source": "onchain"
+        },
+        {
+          "strategy": "sUSDS Pendle PT Maxi",
+          "address": "0x2dF6c1602528dE8B8A5C72Baf6E70295b3A64142",
+          "debt_raw": "582296081813",
+          "debt_display": "582296.081813",
+          "weight": 0.038793287863804725,
+          "apr_source": "onchain"
+        },
+        {
+          "strategy": "USD3 Pendle PT Maxi",
+          "address": "0x62ebE2ca290DB3B649c390847f8204196771B438",
+          "debt_raw": "412767498245",
+          "debt_display": "412767.498245",
+          "weight": 0.027499083164676225,
+          "apr_source": "onchain"
+        }
+      ],
+      "excluded_rows": [
+        {
+          "note": "Eleven strategies carry debt 0 at the observation time; they are not shown on the chain map.",
+          "examples": ["USDC To Spark USDS Depositor", "Arbitrum syrupUSDC/USDC Morpho Looper", "Base Yearn Morpho OG USDC", "syrupUSDC/USDC Morpho Looper", "wOUSD/USDC Morpho Looper", "sIUSD/USDC Morpho Looper", "USDC To sUSDS Depositor", "USD3 Pendle PT Maxi (0x4C0e)", "Morpho V2 Sentora PYUSD Convertor", "Morpho V2 Sentora RLUSD Convertor", "USDC to ysyBOLD Convertor"]
+        }
+      ],
+      "verification_artifact": "socials/drafts/post-d-chainmap/evidence/yvusd-health-2026-11-03T134217Z.json",
+      "verification_detail": "health status ok at 2026-11-03T13:42:18.439Z; data last computed 15m before the health check",
+      "limitations": [
+        "Cached API observation; the service computes debt-weighted estimates, not a point-in-time balance.",
+        "One observation does not establish persistence; funded set and debts change."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-2",
+      "wording": "The service weights strategies by debt; the six funded weights sum to approximately 1, and the vault net APR at the observation time was about 7.01% with APY about 7.26%.",
+      "evidence_status": "verified",
+      "raw_value": "70112704798893252",
+      "display_value": "7.01",
+      "units": "percent APR (debt-weighted estimate)",
+      "metric_field": "yvusd-api /api/aprs apr",
+      "observation_time_utc": "2026-11-03T13:27:16.218Z",
+      "canonical_url": "https://yvusd-api.yearn.fi/api/aprs",
+      "formula": "apr = 70112704798893252 / 10**18",
+      "inputs": [
+        {
+          "weight_sum": 0.9999999999999998,
+          "apr": 0.07011270479889324,
+          "apy": 0.07259297338983184,
+          "locker_bonus_bps": 1000
+        }
+      ],
+      "limitations": [
+        "Cached debt-weighted estimate; some strategy APR sources are offchain calculators (morpho-api, katana-api).",
+        "Estimated rates are not realized returns; no return guarantee belongs in the film."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-3",
+      "wording": "One funded strategy earns on a remote chain: the Katana yvUSDC Compounder reports remote chain 747474 and remote vault vbUSDC yVault; the product docs qualify cross-chain exposure with bridge, duration and possible leverage risks.",
+      "evidence_status": "verified",
+      "units": "Product structure",
+      "metric_field": "yvusd-api strategies[].meta.remote_chain_id",
+      "observation_time_utc": "2026-11-03T13:27:16.218Z",
+      "canonical_url": "https://docs.yearn.fi/getting-started/products/yvaults/yvusd",
+      "local_evidence_path": "socials/drafts/post-d-chainmap/evidence/yvusd-aprs-2026-11-03T134217Z.json",
+      "inputs": [
+        {
+          "strategy": "Katana yvUSDC Compounder",
+          "remote_chain_id": 747474,
+          "remote_vault": "0x80c34BD3A3569E126e7055831036aa7b212cB159",
+          "remote_vault_name": "vbUSDC yVault"
+        }
+      ],
+      "limitations": [
+        "Unfunded cross-chain rosters exist (Arbitrum 42161, Base 8453) with debt 0 at the observation time; the film shows funded strategies only.",
+        "Bridge risk wording comes from the product docs qualification; the film does not price that risk."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-4",
+      "wording": "The yvUSD vault's underlying asset is Ethereum USDC; the film stamps the asset and the service observation time.",
+      "evidence_status": "verified",
+      "units": "Vault identity",
+      "metric_field": "yvusd-api /api/aprs asset",
+      "observation_time_utc": "2026-11-03T13:27:16.218Z",
+      "inputs": [
+        {
+          "asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "vault": "0x696d02Db93291651ED510704c9b286841d506987",
+          "chain_id": 1
+        }
+      ],
+      "limitations": ["The film does not state aggregate TVL; F09 found aggregate TVL and product coverage can disagree."],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-5",
+      "wording": "The dashboard catalog snapshot at block 26346776 shows Locked yvUSD (0xAaaFEa48472f77563961Cdb53291DEDfB46F9040) with estimated APY 0.09229249975505827 (9.23 percent) and the base yvUSD vault with estimated APY 0.06646506538443431 (6.65 percent); the tweet's locked headline rounds down to 9 percent.",
+      "evidence_status": "verified",
+      "raw_value": "9229249975505827",
+      "display_value": "9.23",
+      "units": "percent estimated APY (Locked yvUSD, dashboard snapshot)",
+      "metric_field": "kong catalog rows[].estimated_apy (performance.estimated.apy)",
+      "observation_time_utc": "2026-11-05T06:51:50.376065+00:00",
+      "retrieved_at_utc": "2026-11-05T06:51:50.893435+00:00",
+      "canonical_url": "https://yearn.fi/vaults/1/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+      "local_evidence_path": "socials/drafts/post-d-chainmap/evidence/yvusd-dashboard-2026-11-05T0651Z.json",
+      "inputs": [
+        {
+          "vault": "Locked yvUSD",
+          "address": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+          "estimated_apy": 0.09229249975505827,
+          "realized_apy": 0.08137663525985195
+        },
+        {
+          "vault": "USD yVault (yvUSD)",
+          "address": "0x696d02Db93291651ED510704c9b286841d506987",
+          "estimated_apy": 0.06646506538443431,
+          "realized_apy": 0.06173338243524662
+        }
+      ],
+      "block_number": 26346776,
+      "block_time": "1793859359",
+      "limitations": [
+        "Estimated APY is a projection, not a realized return; realized APY at the same snapshot was 8.14 percent for Locked yvUSD.",
+        "The tweet's link opens the base yvUSD vault page, which headlines the unlocked estimate (6.65 percent).",
+        "Dashboard snapshot metrics are analytics coverage, not direct onchain verification."
+      ],
+      "unresolved_conflicts": []
+    }
+  ],
+  "visuals": [
+    "Beat 1, about 0 to 2 s: headline 'Where yvUSD earns' fades in; the yvUSD card with the USDC asset stamp slides up beneath it.",
+    "Beat 2, about 2 to 8 s: six spokes draw one at a time from the vault card to funded strategy nodes, thickness by debt weight; each node shows the short strategy name and exact USDC debt.",
+    "Beat 3, about 8 to 10.5 s: the roster shows 17 strategy ticks, eleven zero-debt ghosts fade out, six funded nodes remain.",
+    "Beat 4, about 10.5 to 14 s: the Katana spoke extends to a remote node, chain 747474, remote vault vbUSDC yVault, with a bridge line.",
+    "Beat 5, about 14 to 15 s: funded debt total 15010227.641888 USDC types on the card with the service stamp computed_at 2026-11-03 13:27 UTC."
+  ],
+  "final_checked_at_utc": "2026-11-03T13:42:18.439Z",
+  "publication_status": "research_only"
+}

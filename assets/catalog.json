@@ -1,0 +1,323 @@
+{
+  "publicRoot": "assets/public",
+  "brandGuide": "docs/BRAND.md",
+  "tokens": "assets/public/brand/tokens.json",
+  "capturedAt": "2026-11-01",
+  "presskit": "https://presskit.yearn.fi",
+  "assetsRepo": "https://github.com/yearn/yearn-assets",
+  "privateInputs": "assets/private; excluded from public builds and packages",
+  "items": [
+    {
+      "file": "public/brand/YEARN_LOGO_BLUE_RGB.svg",
+      "role": "Primary landscape logo",
+      "sha256": "ebd86e0fe0e15bef2de7ff36c71a3b060d25e47eead646dd3d0db0cca66440e6",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_LOGO_BLUE_RGB.svg",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Use on white backgrounds only"
+    },
+    {
+      "file": "public/brand/YEARN_LOGO_WHITE_RGB.svg",
+      "role": "White landscape logo",
+      "sha256": "c82392dac2f1c1f90097fd35978f53fe4d8aefc2deedbc6d341e6643ed63a8a8",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_LOGO_WHITE_RGB.svg",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Use on dark backgrounds"
+    },
+    {
+      "file": "public/brand/YEARN_LOGO_BLACK_RGB.svg",
+      "role": "Black landscape logo",
+      "sha256": "aca7649bf9aed2d738b0e157b1680cb1f5e3e973cfc1d918d67e634235cc0405",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_LOGO_BLACK_RGB.svg",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Use when full color cannot print"
+    },
+    {
+      "file": "public/brand/YEARN_LOGO_BLUE_RGB.png",
+      "role": "Primary landscape logo raster",
+      "sha256": "5185ec27de3c87270964ea24281ec691878e7b23a828b9568cf3a110da3956a0",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_LOGO_BLUE_RGB.png",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Screen use when raster is required"
+    },
+    {
+      "file": "public/brand/YEARN_SYMBOL_BLUE_RGB.svg",
+      "role": "Primary symbol",
+      "sha256": "a21a99054ea42963b43f987309f86c8e2363b5bc80c98d5ec5e01bb39fff0aeb",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_SYMBOL_BLUE_RGB.svg",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Use on white backgrounds only"
+    },
+    {
+      "file": "public/brand/YEARN_SYMBOL_WHITE_RGB.svg",
+      "role": "White symbol",
+      "sha256": "f3714c1421908994f492a57600a1dd465acc6fd532113bb65569a3d791c5b1a7",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_SYMBOL_WHITE_RGB.svg",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Use on dark backgrounds"
+    },
+    {
+      "file": "public/brand/vault-safe.svg",
+      "role": "Box-safe object for the flow stage",
+      "sha256": "84ee7224b0b47d21fe1cc06972890fdbda6c5fa125d472838bb596cec1964ee3",
+      "source": "Drawn for this project: steel safe cabinet with dial, hinges and feet",
+      "license": "Project asset",
+      "usage": "Marks the vault node in flow diagrams; not a Yearn brand mark"
+    },
+    {
+      "file": "public/icons/pig-money.svg",
+      "role": "Strategy icon: USDS Depositor",
+      "sha256": "0b40e4174d2ddc68d0f0a2d871cfc162a965d44d3054b0551646e4c55a58b2f7",
+      "source": "Tabler icons pig-money (MIT), stroke recolored to the cream ink",
+      "license": "MIT; tabler-icons",
+      "usage": "Marks the depositor strategy node in flow diagrams"
+    },
+    {
+      "file": "public/icons/heart-handshake.svg",
+      "role": "Strategy icon: sUSDS Lender",
+      "sha256": "f49c2558eda604edca119891828a00b969d4a44c4d0bcb84a4692f0dbe370b3e",
+      "source": "Tabler icons heart-handshake (MIT), stroke recolored to the cream ink",
+      "license": "MIT; tabler-icons",
+      "usage": "Marks the lender strategy node in flow diagrams"
+    },
+    {
+      "file": "public/icons/brain.svg",
+      "role": "Strategy icon: Yearn USDC",
+      "sha256": "fa65fe31d20020551e58ada57454f80d8cc73f04a7369b19b13a68ba801e7b56",
+      "source": "Tabler icons brain (MIT), stroke recolored to the cream ink",
+      "license": "MIT; tabler-icons",
+      "usage": "Marks the automated strategy node in flow diagrams"
+    },
+    {
+      "file": "public/icons/device-laptop.svg",
+      "role": "Strategy icon: stcUSD/USDC Pawn Broker Market",
+      "sha256": "5b7a29ead27650fe2c7a0fff35a1f861e6d563fa2c94d115820366c7f7c5a5eb",
+      "source": "Tabler icons device-laptop (MIT), stroke recolored to the cream ink",
+      "license": "MIT; tabler-icons",
+      "usage": "Marks the market strategy node in flow diagrams"
+    },
+    {
+      "file": "public/icons/robot.svg",
+      "role": "Keeper icon",
+      "sha256": "fe7a222b12d3f0292a53f38dae90edafdb29666f0438a5fac7394e578fc1f372",
+      "source": "Tabler icons robot (MIT), stroke recolored to the cream ink",
+      "license": "MIT; tabler-icons",
+      "usage": "Marks the keeper node in flow diagrams"
+    },
+    {
+      "file": "public/tokens/yyb-token-official.svg",
+      "role": "Official yYB icon from Yearn's vault page token asset service",
+      "sha256": "579d612dafe88eada7564b4f25beaf50e58e907e64b7a539a83a832278e3927b",
+      "source": "https://token-assets-one.vercel.app/api/tokens/1/0x22222222aea0076fca927a3f44dc0b4fdf9479d6/logo.svg",
+      "license": "Yearn token artwork",
+      "usage": "Use the original yYB artwork without recoloring"
+    },
+    {
+      "file": "public/tokens/swan-token-official.svg",
+      "role": "Official SwanDAO governance token icon",
+      "sha256": "cde8ccb325980178dce28e19ce8a2ed75fedbaeb917f222fe69425b34875b785",
+      "source": "https://www.swanusd.com/tokens/swan.svg",
+      "license": "SwanDAO token artwork",
+      "usage": "Use the original SWAN token icon upright and without recoloring"
+    },
+    {
+      "file": "public/tokens/usds-token-official.svg",
+      "role": "Vector USDS token icon from Yearn's token asset service",
+      "sha256": "3691bc789b8b2f1addab7be486f6fc82c11a07e4b318b9bc1f87bd4c51f21d5f",
+      "source": "https://token-assets-one.vercel.app/api/tokens/1/0xdc035d45d973e3ec169d2276ddab16f1e407384f/logo.svg",
+      "license": "USDS token artwork",
+      "usage": "Use the original USDS artwork without recoloring"
+    },
+    {
+      "file": "public/tokens/usds-token-official.png",
+      "role": "Official USDS token icon shown on Yearn",
+      "sha256": "b7ae607007e56de13ab6d14eb7e633d47cbdb395ca94ec42c2a1964735f19202",
+      "source": "https://token-assets-one.vercel.app/api/tokens/1/0xdc035d45d973e3ec169d2276ddab16f1e407384f/logo-128.png",
+      "license": "USDS token artwork",
+      "usage": "Use the original USDS artwork without recoloring"
+    },
+    {
+      "file": "public/tokens/ybold-token-official.png",
+      "role": "Official yBOLD token icon shown on Yearn",
+      "sha256": "fd97868ef8625b20dd63f8bff0ba54c751d01727a89e799d0d0ca388cacfcb49",
+      "source": "https://token-assets-one.vercel.app/api/tokens/1/0x9f4330700a36b29952869fac9b33f45eedd8a3d8/logo-128.png",
+      "license": "Yearn product asset",
+      "usage": "Use the yBOLD artwork without recoloring"
+    },
+    {
+      "file": "public/tokens/yvusd-token-official.png",
+      "role": "Official yvUSD seal",
+      "sha256": "ea746163d75b6215f91cc9d9b8502e5b8b1b1ae63fb5e7be06d4d63b50b86992",
+      "source": "https://yearn.fi/yvusd-full.png",
+      "license": "Yearn product asset",
+      "usage": "Use the original yvUSD artwork without recoloring"
+    },
+    {
+      "file": "public/tokens/usdc-token-official.svg",
+      "role": "Official USDC token mark",
+      "sha256": "fe4f9d5f34ef4ebeb5d80e1f5ff63dcaf5a0d5495f4adf206e4c3011d1f5c57d",
+      "source": "Circle brand kit usdc.zip; copied from the dopepay-marketing asset record",
+      "license": "Circle brand asset; source archive retained",
+      "usage": "Use the actual token mark; do not redraw or recolor"
+    },
+    {
+      "file": "public/brand/YEARN_SYMBOL_BLACK_RGB.svg",
+      "role": "Black symbol",
+      "sha256": "82a563808e30a5c0ff09774bce38f627ebd8b1aca1b621402f7756be414a9900",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_SYMBOL_BLACK_RGB.svg",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Use when full color cannot print"
+    },
+    {
+      "file": "public/brand/YEARN_SYMBOL_BLUE_RGB.png",
+      "role": "Primary symbol raster",
+      "sha256": "246f5049eab32bf04bac3fb14ef7581ae56814e176884ae8ba207c33be341083",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_SYMBOL_BLUE_RGB.png",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Screen use when raster is required"
+    },
+    {
+      "file": "public/brand/YEARN_TOKEN_BLUE_RGB.svg",
+      "role": "Token symbol",
+      "sha256": "19960fe63506e7130a0c5a2b49f81329155afe609b453642428172a9f987de85",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_TOKEN_BLUE_RGB.svg",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Social avatar and token context"
+    },
+    {
+      "file": "public/brand/YEARN_TOKEN_BLUE_RGB.png",
+      "role": "Token symbol raster",
+      "sha256": "839d0786c954a29c12e478b89b1a2b796ab72080d118dfba0d28e94923a5ec07",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_TOKEN_BLUE_RGB.png",
+      "license": "Yearn brand asset; presskit site records no separate license",
+      "usage": "Screen use when raster is required"
+    },
+    {
+      "file": "public/fonts/Aeonik-Regular.ttf",
+      "role": "Aeonik regular weight",
+      "sha256": "558b115db4251fd31de3dfe29c01c7ae8ed352854e59ea388b29ef268f2ea896",
+      "source": "Licensed copy from the original Yearn templates (Aeonik-Regular.ttf)",
+      "license": "Licensed copy; Aeonik is commercial type from CoType Foundry",
+      "usage": "Primary typeface; do not redistribute outside the workspace"
+    },
+    {
+      "file": "public/fonts/Aeonik-Bold.ttf",
+      "role": "Aeonik bold weight",
+      "sha256": "22dcffd0cd0579552f6259d0b7744e1aabca8b033dfa83d2eef57eb6a78494db",
+      "source": "Licensed copy from the original Yearn templates (Aeonik-Bold.ttf)",
+      "license": "Licensed copy; Aeonik is commercial type from CoType Foundry",
+      "usage": "Headlines; do not redistribute outside the workspace"
+    },
+    {
+      "file": "public/fonts/AeonikMono-Regular.woff2",
+      "role": "Aeonik Mono regular weight",
+      "sha256": "273839f5594925c0fa50b60bfbd13c068bf226d800874fbca30268d9cd52a6f5",
+      "source": "Licensed copy from the original Yearn templates (AeonikMono-Regular.woff2)",
+      "license": "Licensed copy; Aeonik Mono is commercial type from CoType Foundry",
+      "usage": "Numerals and aligned text; do not redistribute outside the workspace"
+    },
+    {
+      "file": "public/fonts/AeonikMono-Bold.woff2",
+      "role": "Aeonik Mono bold weight",
+      "sha256": "6e8c0fbab1466ae878e9ddfecaaf9e3a031e246508e222db3796bc7940668a93",
+      "source": "Licensed copy from the original Yearn templates (AeonikMono-Bold.woff2)",
+      "license": "Licensed copy; Aeonik Mono is commercial type from CoType Foundry",
+      "usage": "Numerals and aligned text; do not redistribute outside the workspace"
+    },
+    {
+      "file": "public/fonts/AeonikFono-Regular.otf",
+      "role": "Aeonik Fono regular weight",
+      "sha256": "4d2c4d23e218785cef8362d2acf55c586338d08b6f653dafc56b6fbf52399135",
+      "source": "CoType purchase supplied by the project owner. Matches the font used by yHelper.",
+      "license": "Licensed copy; Aeonik Fono is commercial type from CoType Foundry",
+      "usage": "Sign-offs and numerals; do not publish the font files"
+    },
+    {
+      "file": "public/fonts/AeonikFono-Bold.otf",
+      "role": "Aeonik Fono bold weight",
+      "sha256": "26ca518dafb6ce8bd573cc142106cafa22100ebdba2672648f1f9a29a8424fc3",
+      "source": "User-delivered CoType purchase",
+      "license": "Licensed copy; Aeonik Fono is commercial type from CoType Foundry",
+      "usage": "Sign-offs and numerals; do not publish the font files"
+    },
+    {
+      "file": "public/fonts/AeonikFono-Light.otf",
+      "role": "Aeonik Fono light weight",
+      "sha256": "37296be498e2de140037eb7aa6575b255b16d21aaf8ed4289509399d6f75f7a7",
+      "source": "User-delivered CoType purchase",
+      "license": "Licensed copy; Aeonik Fono is commercial type from CoType Foundry",
+      "usage": "Optional supporting weight"
+    },
+    {
+      "file": "public/fonts/AeonikFono-Medium.otf",
+      "role": "Aeonik Fono medium weight",
+      "sha256": "b49d18de709bae436a874e8499ea40c85c7546cea6aa40faa8a60119a6a44c02",
+      "source": "User-delivered CoType purchase",
+      "license": "Licensed copy; Aeonik Fono is commercial type from CoType Foundry",
+      "usage": "Optional supporting weight"
+    },
+    {
+      "file": "public/fonts/AeonikFono-Thin.otf",
+      "role": "Aeonik Fono thin weight",
+      "sha256": "31c9fde4af9796cdcc3e7488735e1c00a2d854032aac8f18f12081634b4362ac",
+      "source": "User-delivered CoType purchase",
+      "license": "Licensed copy; Aeonik Fono is commercial type from CoType Foundry",
+      "usage": "Optional supporting weight"
+    },
+    {
+      "file": "public/fonts/AeonikFono-Air.otf",
+      "role": "Aeonik Fono air weight",
+      "sha256": "f3aaf282b3923cc98a05b733f9844927b9c2fcfd347ab6e59882f546e0cf075e",
+      "source": "User-delivered CoType purchase",
+      "license": "Licensed copy; Aeonik Fono is commercial type from CoType Foundry",
+      "usage": "Optional supporting weight"
+    },
+    {
+      "file": "public/fonts/AeonikFono-Black.otf",
+      "role": "Aeonik Fono black weight",
+      "sha256": "7c4fdc7c97ba4432c5ada6f18dac1ba9ee6040bfd7039dd0cb9abd5c63e05cea",
+      "source": "User-delivered CoType purchase",
+      "license": "Licensed copy; Aeonik Fono is commercial type from CoType Foundry",
+      "usage": "Optional supporting weight"
+    },
+    {
+      "file": "references/presskit-2026-11-01/YEARN_TONE_OF_VOICE_GUIDE.pdf",
+      "role": "Tone of voice guide",
+      "sha256": "8e594d36c503f0f42184292b06150f12a18842dc6ba8ff06f2b49dfd8b58591c",
+      "source": "https://presskit.yearn.fi/downloads/YEARN_TONE_OF_VOICE_GUIDE.pdf",
+      "license": "Yearn brand document",
+      "usage": "Reference capture; keep byte-identical"
+    },
+    {
+      "file": "references/presskit-2026-11-01/strapline.png",
+      "role": "Strapline reference image",
+      "sha256": "a072f9244fa122c4282c3cbc0abaa4af69c722f0182a6243d191ebe3e86b4c3e",
+      "source": "https://presskit.yearn.fi/straplines-and-signoffs/straline.png",
+      "license": "Yearn brand document",
+      "usage": "Reference capture; keep byte-identical"
+    },
+    {
+      "file": "references/presskit-2026-11-01/sign_off.png",
+      "role": "Sign-off reference image",
+      "sha256": "53b4ac8e443a9b9f0cc0efde5d281ac104d7843fb6969ab7a5d8853ac7d33353",
+      "source": "https://presskit.yearn.fi/straplines-and-signoffs/sign_off.png",
+      "license": "Yearn brand document",
+      "usage": "Reference capture; keep byte-identical"
+    },
+    {
+      "file": "references/presskit-2026-11-01/yearn-assets-presskit-README.md",
+      "role": "Archived press-kit README from yearn/yearn-assets",
+      "sha256": "10229ebcc1877c08145032f8ebe4b9047582a91e0e48b0ef5ec9a2cbe2325ced",
+      "source": "https://raw.githubusercontent.com/yearn/yearn-assets/master/press-kit/README.md",
+      "license": "MIT; yearn/yearn-assets",
+      "usage": "Reference capture; keep byte-identical"
+    },
+    {
+      "file": "references/presskit-2026-11-01/yearn-assets-LICENSE-MIT.txt",
+      "role": "MIT license of yearn/yearn-assets",
+      "sha256": "5796b5340ce61e69bd1ca9868ce4dc1fc45713182bb4b84d4dd182f2084c91db",
+      "source": "https://raw.githubusercontent.com/yearn/yearn-assets/master/LICENSE",
+      "license": "MIT; yearn/yearn-assets",
+      "usage": "Reference capture; keep byte-identical"
+    }
+  ]
+}

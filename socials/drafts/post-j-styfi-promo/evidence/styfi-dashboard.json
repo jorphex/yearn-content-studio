@@ -1,0 +1,22 @@
+{
+  "source": "ysupport MCP support_dashboard_styfi (https://styfi.yearn.fi/api/global-data feed), observed 2026-11-17T13:42:16Z",
+  "apr_block_number": 26435131,
+  "apr_reward_epoch": 19,
+  "epoch": 20,
+  "styfi_base_apr": 0.12888947452316424,
+  "styfi_estimated_max_apr": 0.3222236863079106,
+  "max_vote_boost_multiplier": 2.5,
+  "global_apr": 0.0464,
+  "styfix_current_apr": 0.3236010980310172,
+  "styfix_estimated_apr": 0.32222371685942003,
+  "combined_staked_yfi": 2917.6307154410706,
+  "yfi_total_supply": 36666.0,
+  "reward_epoch": 20,
+  "prior_read": "2026-11-17T11:12Z block 26434385: base 0.13164078255465622, max 0.3291019563866405",
+  "reward_claims": [
+    {"product": "stYFI", "event": "claim", "amount_raw": "72490308", "decimals": 6, "symbol": "yvUSDC-1", "block_time": "2026-11-16T22:16:11Z", "tx": "0x284267c9937e4f66ed0a6a51c68401da4dfd371bde4e5dfa6ced2807916395f4"},
+    {"product": "stYFI", "event": "claim", "amount_raw": "96849232", "decimals": 6, "symbol": "yvUSDC-1", "block_time": "2026-11-16T09:22:47Z", "tx": "0x49c3d425678ba0e0e2804d3409f4fdd33791d20c19160450cd15f6229bc9b283"},
+    {"product": "stYFIx", "event": "claim", "amount_raw": "14326655", "decimals": 6, "symbol": "yvUSDC-1", "block_time": "2026-11-17T08:37:11Z", "tx": "0x88b58c27af879c9c300dfe7dc677dd22406daf10ea2c0975f67198ccd36ff4c5"}
+  ],
+  "claim_note": "Live dashboard claim events name yvUSDC-1 (6 decimals) as the claimed reward token, corroborating Post F claim 4 (rewards paid in yvUSDC)."
+}

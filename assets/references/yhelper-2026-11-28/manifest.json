@@ -1,0 +1,289 @@
+{
+  "origin": "https://yhelper.app",
+  "captureBrowser": "Chromium",
+  "cssViewport": {
+    "width": 1440,
+    "height": 1150
+  },
+  "deviceScaleFactor": 2,
+  "timezone": "UTC",
+  "captureType": "Historical screenshots from the public site. Rates and balances can change.",
+  "captures": [
+    {
+      "file": "01-home.png",
+      "surface": "Home",
+      "summary": "yHelper identity and the staking, Flex, reports and vault research entry points.",
+      "url": "https://yhelper.app/",
+      "capturedAt": "2026-11-28T08:04:18.637Z",
+      "pixelWidth": 2880,
+      "pixelHeight": 2300,
+      "sha256": "4bca5b5581fa6621d2691ab243cb6e52dc79971364afb05b51eeca4a5806da80",
+      "apiResponses": [
+        "/api/flex/markets",
+        "/api/styfi",
+        "/api/ylockers/rewards"
+      ]
+    },
+    {
+      "file": "02-flex-markets.png",
+      "surface": "Flex",
+      "summary": "Active endorsed markets with lending APR, utilization, idle liquidity and borrow rate.",
+      "url": "https://yhelper.app/flex?market=0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c",
+      "capturedAt": "2026-11-28T08:04:21.913Z",
+      "pixelWidth": 2320,
+      "pixelHeight": 1434,
+      "sha256": "5f0254c8a70b569a7e9ceaad96f8ee3db9eadf673a261ac72be0c55959c1aade",
+      "apiResponses": [
+        "/api/flex/activity",
+        "/api/flex/markets",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/history",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/redemption-priority",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/trove-health",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/history",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/redemption-priority",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/trove-health",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/history",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/redemption-priority",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/trove-health",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/history",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/peg",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/redemption-priority",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/trove-health",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/history",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/redemption-priority",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/trove-health",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/history",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/peg",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/redemption-priority",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/trove-health",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/history",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/redemption-priority",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/trove-health",
+        "/api/flex/performance"
+      ],
+      "sectionText": [
+        "Markets",
+        "Active, endorsed lending markets."
+      ]
+    },
+    {
+      "file": "03-flex-trove-health.png",
+      "surface": "Flex · yvUSD/USDC",
+      "summary": "Aggregate trove health, including active positions, median LTV and distance from the maximum LTV.",
+      "url": "https://yhelper.app/flex?market=0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+      "capturedAt": "2026-11-28T08:04:22.289Z",
+      "pixelWidth": 2320,
+      "pixelHeight": 386,
+      "sha256": "5f826be9b4a5aa005ee542521500a0d72fe2e7256f31f855d29268f780490387",
+      "apiResponses": [
+        "/api/flex/activity",
+        "/api/flex/markets",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/history",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/redemption-priority",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/trove-health",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/history",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/redemption-priority",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/trove-health",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/history",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/redemption-priority",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/trove-health",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/history",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/peg",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/redemption-priority",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/trove-health",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/history",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/redemption-priority",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/trove-health",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/history",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/peg",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/redemption-priority",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/trove-health",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/history",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/redemption-priority",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/trove-health",
+        "/api/flex/performance"
+      ],
+      "sectionText": [
+        "Borrowing position health",
+        "A trove is a borrowing position."
+      ]
+    },
+    {
+      "file": "04-flex-borrow-capacity.png",
+      "surface": "Flex · yvUSD/USDC",
+      "summary": "Estimated borrowing capacity by rate with indexed block and date.",
+      "url": "https://yhelper.app/flex?market=0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+      "capturedAt": "2026-11-28T08:04:22.912Z",
+      "pixelWidth": 2320,
+      "pixelHeight": 864,
+      "sha256": "a148ffe9b0fd5ca995ea23cd2715873dbf575afa62da43014c42c68af5451928",
+      "apiResponses": [
+        "/api/flex/activity",
+        "/api/flex/markets",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/history",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/redemption-priority",
+        "/api/flex/markets/0x0d50e97b521d62e1509ca408ade621658c367bed/trove-health",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/history",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/redemption-priority",
+        "/api/flex/markets/0x29e3962cb7a153bfb79c2a5b4466121422154ff9/trove-health",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/history",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/redemption-priority",
+        "/api/flex/markets/0x5ff405cc51705d609f7f2ccc2bb36a66675938fc/trove-health",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/history",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/peg",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/redemption-priority",
+        "/api/flex/markets/0x7582b47486f75f5d675f260d357972cd0dbeea2e/trove-health",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/history",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/redemption-priority",
+        "/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/trove-health",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/history",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/peg",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/redemption-priority",
+        "/api/flex/markets/0xadf4e0226d59aac20272023c04b4dcf5ade7fc6e/trove-health",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/history",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/redemption-priority",
+        "/api/flex/markets/0xee27d81bd4f54ba978e5dc0c335fc25c00e8334c/trove-health",
+        "/api/flex/performance"
+      ],
+      "sectionText": [
+        "Estimated borrowing capacity by rate",
+        "Estimated capacity = idle USDC + lower-rate debt that could be redeemed from existing borrowers."
+      ]
+    },
+    {
+      "file": "05-vault-reports.png",
+      "surface": "Rewards & reports",
+      "summary": "Recent realized strategy results and the gain-minus-loss explanation.",
+      "url": "https://yhelper.app/reports",
+      "capturedAt": "2026-11-28T08:04:26.351Z",
+      "pixelWidth": 2320,
+      "pixelHeight": 1518,
+      "sha256": "033e3795394342c7f6e18d4e275f300127f3b0a031c603b24f35ae0526e34924",
+      "apiResponses": [
+        "/api/discover",
+        "/api/reports"
+      ],
+      "sectionText": [
+        "Reported results",
+        "Newest first · last 90 days"
+      ]
+    },
+    {
+      "file": "06-yvusd-reports.png",
+      "surface": "Rewards & reports · yvUSD",
+      "summary": "Filtered yvUSD reports, with gain, loss, fees, refunds and debt after each report.",
+      "url": "https://yhelper.app/reports?vault_address=0x696d02db93291651ed510704c9b286841d506987",
+      "capturedAt": "2026-11-28T08:04:29.847Z",
+      "pixelWidth": 2320,
+      "pixelHeight": 1486,
+      "sha256": "174934a04a73ea1452653a3c42c4796bb734b58f52b85167c4ba10e5ec1db968",
+      "apiResponses": [
+        "/api/discover",
+        "/api/reports"
+      ],
+      "sectionText": [
+        "FIND A VAULT BY NAME OR ADDRESS",
+        "Find"
+      ]
+    },
+    {
+      "file": "07-yyb-vault-history.png",
+      "surface": "Vault research · yvyYB",
+      "summary": "Distinct estimated APY and dated realized APY, plus price per share and TVL history.",
+      "url": "https://yhelper.app/markets/vault/1/0x1f6f16945e395593d8050d6cc33e4328a515b648",
+      "capturedAt": "2026-11-28T08:04:31.841Z",
+      "pixelWidth": 2880,
+      "pixelHeight": 2300,
+      "sha256": "8924d83ab0e9321dfbd3bf31dff7fe33dca5c166fd612dfc57d127f3137b88e1",
+      "apiResponses": [
+        "/api/vaults/1/0x1f6f16945e395593d8050d6cc33e4328a515b648/history"
+      ]
+    },
+    {
+      "file": "08-styfi-overview.png",
+      "surface": "stYFI",
+      "summary": "Reward period, APR range, tracked participation and settled base reward split.",
+      "url": "https://yhelper.app/styfi",
+      "capturedAt": "2026-11-28T08:04:33.673Z",
+      "pixelWidth": 2880,
+      "pixelHeight": 2300,
+      "sha256": "4d17215fdc2aa42cd3812c4282f870249e95584e917d47649dd455934c8e3b79",
+      "apiResponses": [
+        "/api/styfi"
+      ]
+    },
+    {
+      "file": "09-styfi-activity.png",
+      "surface": "stYFI",
+      "summary": "Recent staking and claim actions with time, product and amount.",
+      "url": "https://yhelper.app/styfi",
+      "capturedAt": "2026-11-28T08:04:34.122Z",
+      "pixelWidth": 1512,
+      "pixelHeight": 1008,
+      "sha256": "392ed21ce59e3b89b72329c269f433098cf33f9f0cba627871f3075b4e7a121c",
+      "apiResponses": [
+        "/api/styfi"
+      ],
+      "sectionText": [
+        "Recent staking activity",
+        "Latest 10 actions."
+      ],
+      "excludes": "Account and Tx columns cropped out."
+    },
+    {
+      "file": "10-styfi-epochs.png",
+      "surface": "stYFI",
+      "summary": "Ongoing and finalized epochs, reward pot and allocation breakdown.",
+      "url": "https://yhelper.app/styfi",
+      "capturedAt": "2026-11-28T08:04:34.687Z",
+      "pixelWidth": 2320,
+      "pixelHeight": 918,
+      "sha256": "c0053db634754117375aec7f66d1a822aaba8a298e6f59d0b86b592da27365ad",
+      "apiResponses": [
+        "/api/styfi"
+      ],
+      "sectionText": [
+        "Epoch allocations and history",
+        "Staking includes stYFIx. Allocations finalize after each epoch."
+      ]
+    },
+    {
+      "file": "11-locker-rewards.png",
+      "surface": "Rewards & reports · Locker rewards",
+      "summary": "Weekly yCRV and yYB reward deposits, valued in crvUSD at deposit.",
+      "url": "https://yhelper.app/reports?view=lockers",
+      "capturedAt": "2026-11-28T08:04:37.618Z",
+      "pixelWidth": 2320,
+      "pixelHeight": 910,
+      "sha256": "26200b21b516d3aaa44f6275b79c4dfe1a1cebfd465d7f04b9f7a6072bd552fe",
+      "apiResponses": [
+        "/api/ylockers/rewards"
+      ],
+      "sectionText": [
+        "Reward deposits by week",
+        "Thursday–Thursday UTC. crvUSD value at deposit."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "harvest": {
+    "gain": "156.39",
+    "loss": "0.00",
+    "fee_assets": "15.64",
+    "block": "26,512,023"
+  },
+  "flex": {
+    "healthDate": "28 Nov 2026 \u00b7 08:53 UTC",
+    "market": "yvUSD/USDC",
+    "activeTroves": "9",
+    "medianLtv": "89.86%",
+    "research": {
+      "wallet": {
+        "addressLabel": "0x9686\u2026e5fd",
+        "pnl": "+$16.61",
+        "covered": 6,
+        "periodLabel": "Nov 21\u201328, 2026 \u00b7 UTC"
+      },
+      "capacity": {
+        "observedAt": "Nov 28, 2026 \u00b7 12:08 UTC",
+        "rows": [
+          {
+            "rate": "5.00%",
+            "amount": "2.8K",
+            "ratio": 0.023620758828189533
+          },
+          {
+            "rate": "5.10%",
+            "amount": "120.2K",
+            "ratio": 1.0
+          }
+        ]
+      },
+      "redemption": {
+        "market": "ysyBOLD/USDC",
+        "troves": 1,
+        "rate": "6.10%",
+        "amount": "18.52K",
+        "date": "Nov 28, 2026 \u00b7 10:45 UTC"
+      }
+    }
+  },
+  "styfi": {
+    "activity": [
+      {
+        "time": "05:27:59",
+        "action": "Claim",
+        "product": "stYFIx"
+      },
+      {
+        "time": "05:27:35",
+        "action": "Stake",
+        "product": "stYFIx"
+      },
+      {
+        "time": "03:01:23",
+        "action": "Withdraw",
+        "product": "stYFIx"
+      }
+    ],
+    "activityDate": "Nov 28, 2026 \u00b7 UTC",
+    "epochs": [
+      {
+        "epoch": 19,
+        "shares": [
+          0.18467750268391037,
+          0.49893031263832033,
+          0.1982693744226574,
+          0.11812281023917887
+        ],
+        "voteBoost": "49.9%"
+      },
+      {
+        "epoch": 20,
+        "shares": [
+          0.18420087237987295,
+          0.5018138628421195,
+          0.19682626651062937,
+          0.11715899823551201
+        ],
+        "voteBoost": "50.2%"
+      }
+    ],
+    "participation": {
+      "tracked": "2,923.66",
+      "share": "7.97%",
+      "shareRatio": 0.07973767416282132,
+      "observedAt": "Nov 28, 2026 \u00b7 11:38 UTC"
+    },
+    "trend": {
+      "net7d": "+3.56",
+      "firstDate": "Nov 21",
+      "lastDate": "Nov 28",
+      "observedAt": "Nov 28, 2026 \u00b7 12:08 UTC",
+      "tracked": "2,923.66",
+      "share": "7.97%",
+      "points": [
+        {
+          "position": 0.0,
+          "value": 2920.1026088307735
+        },
+        {
+          "position": 0.1536646020193279,
+          "value": 2917.2146786662847
+        },
+        {
+          "position": 0.3073199387635867,
+          "value": 2917.697519363669
+        },
+        {
+          "position": 0.4609807464797666,
+          "value": 2918.4666720036694
+        },
+        {
+          "position": 0.6136683111470933,
+          "value": 2918.7885462750733
+        },
+        {
+          "position": 0.7673288007420271,
+          "value": 2920.3368341670507
+        },
+        {
+          "position": 0.9215804329660506,
+          "value": 2921.4591087327585
+        },
+        {
+          "position": 1.0,
+          "value": 2923.6615608540064
+        }
+      ],
+      "components": [
+        {
+          "name": "stYFI stake",
+          "amount": "1,479.81",
+          "ratio": 0.5061484588115566
+        },
+        {
+          "name": "Liquid lockers",
+          "amount": "518.96",
+          "ratio": 0.17750266637502396
+        },
+        {
+          "name": "Migrated veYFI",
+          "amount": "924.90",
+          "ratio": 0.31634887481341956
+        }
+      ],
+      "activityAmounts": [
+        "400.804281 yvUSDC-1",
+        "0.324809\u2026 YFI",
+        "1.061953\u2026 YFI"
+      ]
+    }
+  },
+  "harvestRows": [
+    {
+      "time": "Nov 28 \u00b7 06:46",
+      "reported": "+156.39"
+    },
+    {
+      "time": "Nov 26 \u00b7 19:02",
+      "reported": "+18.13"
+    },
+    {
+      "time": "Nov 26 \u00b7 03:47",
+      "reported": "+1,142.44"
+    }
+  ]
+}

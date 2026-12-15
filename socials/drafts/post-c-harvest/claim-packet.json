@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "topic_id": "T05",
+  "audience": "Readers learning Yearn vault accounting",
+  "lesson": "One verified report receipt: gain, fees, loss, and the profit unlock",
+  "status": "historical_evidence_example",
+  "identity": {
+    "product": "USDC-1 yVault",
+    "chain_id": 1,
+    "contract_address": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+    "api_version": "3.0.2 (indexed metadata)"
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "wording": "The vault emitted a StrategyReported event with a gain of 3253.600952 USDC on 2026-11-01.",
+      "evidence_status": "verified",
+      "raw_value": "3253600952",
+      "display_value": "3253.600952",
+      "units": "USDC accounting gain",
+      "metric_field": "StrategyReported.gain",
+      "observation_time_utc": "2026-11-01T03:04:47+00:00",
+      "retrieved_at_utc": "2026-11-01T06:15:38.120733+00:00",
+      "period_start_utc": null,
+      "period_end_utc": null,
+      "canonical_url": "https://etherscan.io/tx/0xfde0f2b559ee55ef20d9f0fd0df67e3f2f535b4d8e71532df7581f875a5493b2",
+      "source_commit": "4738975b80dd6a2ed73258c86aab280dfa9d9d0c",
+      "local_evidence_path": "research/foundation/snapshots/2026-11-01-complete/evidence/usdc-graphql.json",
+      "snapshot_manifest_path": "research/foundation/snapshots/2026-11-01-complete/snapshot-manifest.json",
+      "evidence_sha256": "b0ff409f8b420b0a6d2783aa02fd7a931031ef9fca620ae13e968c82c08bf6ef",
+      "json_pointer_or_lines": "/data/vaultReports/0/gain",
+      "formula": "3253600952 / 10**6",
+      "inputs": [
+        {
+          "gain_raw": "3253600952",
+          "underlying_decimals": 6
+        }
+      ],
+      "annualization_convention": null,
+      "rounding": "None; exact underlying units",
+      "comparison_universe": "One event emitted by one Ethereum vault",
+      "excluded_rows": [],
+      "block_number": 26317111,
+      "block_hash": "0x31ecd78cd90747fc0c553e75c259340f72b76ed4b179af8be9fc7a2992af2395",
+      "transaction_hash": "0xfde0f2b559ee55ef20d9f0fd0df67e3f2f535b4d8e71532df7581f875a5493b2",
+      "log_index": 130,
+      "verification_artifact": "research/foundation/data/2026-11-01-complete-v3/verification.json",
+      "limitations": [
+        "Reported accounting gain is not treasury revenue or personal realized profit.",
+        "One receipt does not establish complete report history."
+      ],
+      "unresolved_conflicts": [],
+      "refresh_due_utc": null,
+      "receipt_evidence_path": "research/foundation/snapshots/2026-11-01-complete/evidence/rpc/report-receipt.json",
+      "receipt_sha256": "27020255b3c8c9d2656b3bcee7511e4bc70e548c80cdc3e1c9d180487160bd8d"
+    },
+    {
+      "id": "claim-2",
+      "wording": "The receipt's total fees are 325.360095 USDC, ten percent of the realized gain.",
+      "evidence_status": "verified",
+      "raw_value": "325360095",
+      "display_value": "325.360095",
+      "units": "USDC accounting fees",
+      "metric_field": "StrategyReported.totalFees",
+      "observation_time_utc": "2026-11-01T03:04:47+00:00",
+      "retrieved_at_utc": "2026-11-01T06:15:38.120733+00:00",
+      "canonical_url": "https://etherscan.io/tx/0xfde0f2b559ee55ef20d9f0fd0df67e3f2f535b4d8e71532df7581f875a5493b2",
+      "source_commit": "4738975b80dd6a2ed73258c86aab280dfa9d9d0c",
+      "local_evidence_path": "research/foundation/snapshots/2026-11-01-complete/evidence/rpc/report-receipt.json",
+      "json_pointer_or_lines": "/logs/0/events/StrategyReported/totalFees",
+      "formula": "325360095 / 10**6; ratio 325360095 / 3253600952 rounds to 10% (gain/10 truncated to whole raw units)",
+      "inputs": [
+        {
+          "total_fees_raw": "325360095",
+          "gain_raw": "3253600952",
+          "underlying_decimals": 6
+        }
+      ],
+      "annualization_convention": null,
+      "rounding": "Exact raw units; the percentage is a display-level summary",
+      "comparison_universe": "One event emitted by one Ethereum vault",
+      "excluded_rows": [],
+      "block_number": 26317111,
+      "log_index": 130,
+      "limitations": [
+        "Fee destination and accountant configuration were not verified onchain in this study.",
+        "The captured yield_accrual docs say process_report invokes the accountant (if set) to calculate fees or refunds; this receipt does not identify the accountant."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-3",
+      "wording": "The receipt records a loss of 0 USDC for the strategy.",
+      "evidence_status": "verified",
+      "raw_value": "0",
+      "display_value": "0",
+      "units": "USDC accounting loss",
+      "metric_field": "StrategyReported.loss",
+      "observation_time_utc": "2026-11-01T03:04:47+00:00",
+      "retrieved_at_utc": "2026-11-01T06:15:38.120733+00:00",
+      "canonical_url": "https://etherscan.io/tx/0xfde0f2b559ee55ef20d9f0fd0df67e3f2f535b4d8e71532df7581f875a5493b2",
+      "source_commit": "4738975b80dd6a2ed73258c86aab280dfa9d9d0c",
+      "local_evidence_path": "research/foundation/snapshots/2026-11-01-complete/evidence/rpc/report-receipt.json",
+      "json_pointer_or_lines": "/logs/0/events/StrategyReported/loss",
+      "formula": "0 / 10**6",
+      "inputs": [
+        {
+          "loss_raw": "0",
+          "underlying_decimals": 6
+        }
+      ],
+      "annualization_convention": null,
+      "rounding": "Exact raw units",
+      "comparison_universe": "One event emitted by one Ethereum vault",
+      "excluded_rows": [],
+      "block_number": 26317111,
+      "log_index": 130,
+      "limitations": [
+        "One receipt without loss does not establish that strategies never report losses."
+      ],
+      "unresolved_conflicts": []
+    },
+    {
+      "id": "claim-4",
+      "wording": "process_report locks profit at the vault level with profit_max_unlock_time, and profit then unlocks gradually at the profitUnlockingRate until fullProfitUnlockDate.",
+      "evidence_status": "verified",
+      "units": "Vault mechanism",
+      "metric_field": "VaultV3.process_report; VaultV3.profitUnlockingRate; VaultV3.fullProfitUnlockDate",
+      "observation_time_utc": null,
+      "retrieved_at_utc": "2026-11-01T06:15:41.983694+00:00",
+      "canonical_url": "https://docs.yearn.fi/developers/v3/yield_accrual",
+      "source_commit": "4738975b80dd6a2ed73258c86aab280dfa9d9d0c",
+      "local_evidence_path": "research/foundation/snapshots/2026-11-01-complete/evidence/docs-corpus.jsonl",
+      "json_pointer_or_lines": "yield_accrual: Vault accounting (Allocator Vault); VaultV3 functions profitMaxUnlockTime, profitUnlockingRate, fullProfitUnlockDate",
+      "formula": null,
+      "inputs": [],
+      "annualization_convention": null,
+      "rounding": null,
+      "comparison_universe": "Captured V3 developer documentation",
+      "excluded_rows": [],
+      "limitations": [
+        "The sample vault's configured profit_max_unlock_time value was not read onchain in this study.",
+        "Captured docs describe smooth, predictable unlocks and a per-second unlocking rate; the exact curve shape beyond per-second rate and full-unlock date is not stated."
+      ],
+      "unresolved_conflicts": [],
+      "verification_artifact": "research/foundation/data/2026-11-01-complete-v3/verification.json"
+    }
+  ],
+  "visuals": [
+    "Beat 1, about 0 to 2 s: headline 'Harvest day' fades in; the receipt card slides up beneath it.",
+    "Beat 2, about 2 to 8.7 s: receipt card types the verified rows: gain +3,253.600952, fees 325.360095, loss 0, tx 0xfde0...93b2, block 26317111, timestamp 2026-11-01 03:04 UTC.",
+    "Beat 3, about 8.7 to 14 s: the receipt card stays as the anchor; the safe slides in; unlocked profit rises as a filled area from day 0 to full unlock over profitMaxUnlockTime ticks; USDC coins fly from the card to the safe as the blue leading edge advances.",
+    "Beat 4, about 14 to 15 s: safe pulses as profit arrives; hold on the end card."
+  ],
+  "final_checked_at_utc": "2026-11-01T06:15:41.983694+00:00",
+  "publication_status": "research_only"
+}

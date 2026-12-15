@@ -1,0 +1,105 @@
+Ecosystem
+Resources
+Checking services
+Vaults
+Portfolio
+Connect wallet
+Home
+>
+Vaults
+>
+yYB
+yYB
+Ethereum
+Volatile
+Single Asset
+Allocator
+EST. APY
+46.7%
+30 DAY APY
+37.8%
+TVL
+$158K
+Performance
+Vault Info
+Strategies
+Risk
+More Info
+YOUR DEPOSITS
+$0.00
+Deposit
+Withdraw
+My Info
+Deposit
+Vault Info
+
+Deposit your yYB (Yearn's Yield Basis liquid locker token) and start earning the maximum APY immediately. The vault will handle staking, claiming and swapping weekly rewards, and reinvesting your yYB for you. For more details about yYB, check out Yearn's docs
+(opens in new tab)
+ or our yYB app
+(opens in new tab)
+.
+
+Addresses:
+Addresses
+Chain:
+Ethereum
+Asset Type:
+Volatile
+Vault Type:
+Single Asset | Allocator
+Fees:
+0% Management Fee | 0% Performance Fee
+Strategies
+allocation %
+YBS YYB Staker
+
+Strategy
+
+Allocation %
+
+Amount
+
+APY
+
+YBS YYB Staker
+
+100%
+
+$158K
+
+46.7%
+Risk
+No risk data available for this vault.
+More Info
+
+Vault Contract Address
+
+0x1F6f...B648
+
+Token Contract Address
+
+0x2222...79D6
+
+Current Price Per Share
+
+1.4329772006934556
+
+Deployed on
+
+December 18, 2025
+
+User Documentation
+
+View Documentation
+
+Developer Documentation
+
+View Documentation
+
+Powerglove Analytics Page
+
+View Page
+
+Vault Snapshot Data
+
+View API Data

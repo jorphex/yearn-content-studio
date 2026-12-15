@@ -1,0 +1,54 @@
+{
+  "description": "Fresh onchain read of RewardDistributor component scales backing the max boost multiplier claim (T06/T08 intro film). Read via Alchemy eth_call at latest, fetched 2026-11-07T08:44Z.",
+  "hub": {
+    "address": "0xd31911a33a5577Be233Dc096F6F5a7e496fF5934",
+    "role": "RewardDistributor (rewards hub, allocates each epoch across components)",
+    "epoch": 19,
+    "num_components": 4
+  },
+  "method": {
+    "source": "yearn/stYFI contracts/RewardDistributor.vy (raw.githubusercontent.com master)",
+    "accessor": "packed_components(address) selector 0xeb92a19a",
+    "unpack": "next = packed >> 96; epoch = (packed >> 80) & (2**16-1); numerator = (packed >> 40) & (2**40-1); denominator = packed & (2**40-1)",
+    "walk": "linked list from COMPONENTS_SENTINEL 0x1111111111111111111111111111111111111111"
+  },
+  "block_number_decimal": 26361862,
+  "fetched_at": "2026-11-07T08:44:14Z",
+  "components": [
+    {
+      "address": "0xA139250BCb3880A97C75fd4287D5bf2a6CAf98A3",
+      "name": "VOTE_BOOST_REWARD_DISTRIBUTOR (per yearn/stYFI deployment.json)",
+      "numerator": 6,
+      "denominator": 1,
+      "epoch": 19
+    },
+    {
+      "address": "0x7eFc3953Bed2fc20b9f825eBffaB1cC8B072a000",
+      "name": "LIQUID_LOCKER_REWARD_DISTRIBUTOR",
+      "numerator": 4,
+      "denominator": 1,
+      "epoch": 19
+    },
+    {
+      "address": "0x2548BF65916fdABB5A5673fC4225011FF29ee884",
+      "name": "VEYFI_REWARD_DISTRIBUTOR",
+      "numerator": 4,
+      "denominator": 1,
+      "epoch": 19
+    },
+    {
+      "address": "0x95547eDe56cF74B73dd78a37f547127dffDA6113",
+      "name": "STYFI_REWARD_DISTRIBUTOR (staking component)",
+      "numerator": 4,
+      "denominator": 1,
+      "epoch": 19
+    }
+  ],
+  "max_multiplier": {
+    "formula": "M = 1 + B/S with staking scale S and Vote Boost scale B",
+    "S": 4,
+    "B": 6,
+    "M": 2.5,
+    "note": "Matches captured validation records (scales 4/1 and 6/1 at block 26254830, 2026-10-23) and the stYFI site's displayed full-participation estimate 32.88% from base 13.15% (13.15 x 2.5 = 32.875)."
+  }
+}

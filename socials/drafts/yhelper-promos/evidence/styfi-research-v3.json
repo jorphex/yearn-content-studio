@@ -1,0 +1,99 @@
+{
+  "page": "https://yhelper.app/styfi",
+  "publicApi": "https://yhelper.app/api/styfi",
+  "checkedAt": "2026-11-28T11:07:06.807215+00:00",
+  "activity": [
+    {
+      "block_time": "2026-11-28T05:27:59+00:00",
+      "product_label": "stYFIx",
+      "action_label": "Claim",
+      "amount_symbol": "yvUSDC-1",
+      "event_kind": "claim"
+    },
+    {
+      "block_time": "2026-11-28T05:27:35+00:00",
+      "product_label": "stYFIx",
+      "action_label": "Stake",
+      "amount_symbol": "YFI",
+      "event_kind": "deposit"
+    },
+    {
+      "block_time": "2026-11-28T03:01:23+00:00",
+      "product_label": "stYFIx",
+      "action_label": "Withdraw",
+      "amount_symbol": "YFI",
+      "event_kind": "withdraw"
+    }
+  ],
+  "finalizedEpochs": [
+    {
+      "epoch": 19,
+      "epoch_start": "2026-10-29T00:00:00+00:00",
+      "reward_total": 62762.503237,
+      "reward_styfi": 11590.82236,
+      "reward_styfix": null,
+      "reward_vote_boost": 31314.115362,
+      "is_finalized": true,
+      "reward_veyfi": 12443.882254,
+      "reward_liquid_lockers": 7413.68326
+    },
+    {
+      "epoch": 20,
+      "epoch_start": "2026-11-12T00:00:00+00:00",
+      "reward_total": 62762.503237,
+      "reward_styfi": 11560.907849,
+      "reward_styfix": null,
+      "reward_vote_boost": 31495.094191,
+      "is_finalized": true,
+      "reward_veyfi": 12353.309189,
+      "reward_liquid_lockers": 7353.192006
+    }
+  ],
+  "rewardToken": "yvUSDC-1",
+  "calculation": "Allocation segments divide each reward category by the finalized epoch reward total. Staking includes stYFIx.",
+  "display": {
+    "activity": [
+      {
+        "time": "05:27:59",
+        "action": "Claim",
+        "product": "stYFIx"
+      },
+      {
+        "time": "05:27:35",
+        "action": "Stake",
+        "product": "stYFIx"
+      },
+      {
+        "time": "03:01:23",
+        "action": "Withdraw",
+        "product": "stYFIx"
+      }
+    ],
+    "activityDate": "Nov 28, 2026 \u00b7 UTC",
+    "claimTime": "Nov 28 \u00b7 05:27 UTC",
+    "claimProduct": "stYFIx",
+    "claimToken": "yvUSDC-1",
+    "epochs": [
+      {
+        "epoch": 19,
+        "shares": [
+          0.18467750268391037,
+          0.49893031263832033,
+          0.1982693744226574,
+          0.11812281023917887
+        ],
+        "voteBoost": "49.9%"
+      },
+      {
+        "epoch": 20,
+        "shares": [
+          0.18420087237987295,
+          0.5018138628421195,
+          0.19682626651062937,
+          0.11715899823551201
+        ],
+        "voteBoost": "50.2%"
+      }
+    ]
+  }
+}

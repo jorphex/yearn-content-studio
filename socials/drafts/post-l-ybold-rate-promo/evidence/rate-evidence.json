@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-11-26T06:05:47.526Z",
+  "address": "0x23346B04a7f55b8760E5860AA5A77383D63491cD",
+  "ui": {
+    "url": "https://yearn.fi/vaults/1/0x23346B04a7f55b8760E5860AA5A77383D63491cD",
+    "resolvedUrl": "https://yearn.fi/vaults/1/0x23346B04a7f55b8760E5860AA5A77383D63491cD",
+    "value": 56.8,
+    "icons": [
+      "https://token-assets-one.vercel.app/api/tokens/1/0x9f4330700a36b29952869fac9b33f45eedd8a3d8/logo-128.png",
+      "https://token-assets-one.vercel.app/api/tokens/1/0x9f4330700a36b29952869fac9b33f45eedd8a3d8/logo-128.png",
+      "https://token-assets-one.vercel.app/api/tokens/1/0x9f4330700a36b29952869fac9b33f45eedd8a3d8/logo-128.png"
+    ],
+    "retrievedAt": "2026-11-26T06:05:46.223Z"
+  },
+  "kong": {
+    "url": "https://kong.yearn.fi/api/rest/snapshot/1/0x23346b04a7f55b8760e5860aa5a77383d63491cd",
+    "retrievedAt": "2026-11-26T06:05:44.205Z",
+    "weeklyNet": 0.5678316805824519,
+    "monthlyNet": 0.15599237557509094,
+    "netOracleApy": 0.0676946206176472,
+    "block": "26497292",
+    "observedAt": "2026-11-26T05:31:11.000Z",
+    "weeklyPps": "1104187631606172416",
+    "latestPps": "1113745237618007040",
+    "pastWeekReturn": 0.008655780719017736
+  },
+  "icon": {
+    "url": "https://token-assets-one.vercel.app/api/tokens/1/0x9f4330700a36b29952869fac9b33f45eedd8a3d8/logo-128.png",
+    "assetAddress": "0x9F4330700a36B29952869fac9b33f45EEdd8A3d8",
+    "width": 128,
+    "sha256": "fd97868ef8625b20dd63f8bff0ba54c751d01727a89e799d0d0ca388cacfcb49"
+  },
+  "sha256": {
+    "ysybold-kong.json": "f3a2599671bc6879b2b980546aac95fb8d24d22b5bb6aed6f37140d06974aade",
+    "ysybold-ui.txt": "d05eeb32c791612a0a079a6aa9f051aa6efdc6193753736c72156df1a6188a3e",
+    "ysybold-ui.png": "7350106943c92f9598822861f25769cb0a9182f8061d62bf3f34cbe1eccb2f03"
+  }
+}

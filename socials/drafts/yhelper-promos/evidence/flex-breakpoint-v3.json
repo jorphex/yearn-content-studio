@@ -1,0 +1,99 @@
+{
+  "publicPage": "https://yhelper.app/flex?market=0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+  "publicApi": "https://yhelper.app/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/redemption-priority",
+  "protocolDocs": "https://flexmeow.com/docs",
+  "checkedAt": "2026-11-28T08:57:37.422102+00:00",
+  "sourceBlock": 26512657,
+  "observationTimeUtc": "2026-11-28T08:53:59+00:00",
+  "rawSnapshot": {
+    "scope": {
+      "chain_id": 1,
+      "network": "ethereum",
+      "source": "flex_ui_api"
+    },
+    "market_address": "0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+    "borrow_token": {
+      "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    "rate_scale": {
+      "one_pct_raw": "10000",
+      "unit": "annual_decimal_ratio"
+    },
+    "total_debt_raw": "435095731898",
+    "total_debt": 435095.731898,
+    "idle_liquidity_raw": "2839133339",
+    "idle_liquidity": 2839.133339,
+    "points": [
+      {
+        "annual_interest_rate_raw": "32000",
+        "annual_interest_rate": 0.032,
+        "redeemable_before_raw": "0",
+        "redeemable_before": 0.0
+      },
+      {
+        "annual_interest_rate_raw": "50000",
+        "annual_interest_rate": 0.05,
+        "redeemable_before_raw": "0",
+        "redeemable_before": 0.0
+      },
+      {
+        "annual_interest_rate_raw": "51000",
+        "annual_interest_rate": 0.051,
+        "redeemable_before_raw": "117357400551",
+        "redeemable_before": 117357.400551
+      },
+      {
+        "annual_interest_rate_raw": "52000",
+        "annual_interest_rate": 0.052,
+        "redeemable_before_raw": "328054099802",
+        "redeemable_before": 328054.099802
+      },
+      {
+        "annual_interest_rate_raw": "53000",
+        "annual_interest_rate": 0.053,
+        "redeemable_before_raw": "429354999743",
+        "redeemable_before": 429354.999743
+      },
+      {
+        "annual_interest_rate_raw": "54000",
+        "annual_interest_rate": 0.054,
+        "redeemable_before_raw": "432357889726",
+        "redeemable_before": 432357.889726
+      }
+    ],
+    "source_url": "https://api.flexmeow.com/v1/ui/borrow?chain_id=1&trove_manager=0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+    "freshness": {
+      "data_state": "ready",
+      "source_block_number": 26512657,
+      "source_block_time": "2026-11-28T08:53:59+00:00",
+      "source_age_seconds": 218,
+      "fetched_at": "2026-11-28T08:54:00.435964+00:00",
+      "fetched_age_seconds": 216,
+      "stale_after_seconds": 7200,
+      "last_attempted_at": "2026-11-28T08:54:00.435964+00:00",
+      "last_error": null
+    }
+  },
+  "computed": {
+    "lowerAnnualRateRaw": "50000",
+    "higherAnnualRateRaw": "51000",
+    "lowerCapacityRaw": "2839133339",
+    "higherCapacityRaw": "120196533890",
+    "idleUSDC": "2839.133339",
+    "higherRedeemableDebtUSDC": "117357.400551",
+    "ratio": "42.33564244373800437415806768",
+    "formula": "Estimated capacity = idle USDC + lower-rate debt that could be redeemed."
+  },
+  "display": {
+    "market": "yvUSD/USDC",
+    "indexedAt": "Nov 28, 2026 \u00b7 08:53 UTC",
+    "lowRate": "5.00%",
+    "highRate": "5.10%",
+    "lowAmount": "2.8K",
+    "highAmount": "120.2K",
+    "idleRatio": 0.023620758828189533,
+    "multiple": "42\u00d7"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "yearn-content-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "video/remotion"
+  ],
+  "scripts": {
+    "studio": "npm run studio --workspace video/remotion",
+    "check": "npm run check --workspace video/remotion",
+    "samples": "npm run samples --workspace video/remotion",
+    "render": "npm run render --workspace video/remotion",
+    "verify": "npm run verify --workspace video/remotion"
+  }
+}

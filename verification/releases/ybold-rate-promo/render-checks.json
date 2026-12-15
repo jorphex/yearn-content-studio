@@ -1,0 +1,76 @@
+{
+  "result": "PASS",
+  "engine": "Remotion 4.0.539",
+  "composition": {
+    "id": "YBoldRatePromo",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 120
+  },
+  "samplesOnly": false,
+  "capture": {
+    "sharedMemory": false,
+    "multiProcess": true,
+    "concurrency": 1
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "seconds": 0,
+      "file": "frame-000.png"
+    },
+    {
+      "frame": 8,
+      "seconds": 0.26666666666666666,
+      "file": "frame-008.png"
+    },
+    {
+      "frame": 17,
+      "seconds": 0.5666666666666667,
+      "file": "frame-017.png"
+    },
+    {
+      "frame": 26,
+      "seconds": 0.8666666666666667,
+      "file": "frame-026.png"
+    },
+    {
+      "frame": 43,
+      "seconds": 1.4333333333333333,
+      "file": "frame-043.png"
+    },
+    {
+      "frame": 90,
+      "seconds": 3,
+      "file": "frame-090.png"
+    },
+    {
+      "frame": 119,
+      "seconds": 3.966666666666667,
+      "file": "frame-119.png"
+    }
+  ],
+  "warnings": [],
+  "video": {
+    "file": "yearn-ybold-rate-promo-v1.mp4",
+    "bytes": 348371,
+    "sha256": "97f2d23744022bc5a81ca3134f7a5869543f2fa48b3f5ca9a399c947edef6b40",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 120,
+    "duration": 4,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "completeDecode": true,
+    "fastStart": true,
+    "motionCheck": {
+      "seconds": 1,
+      "fps": 15,
+      "minimumUniqueFrames": 8,
+      "uniqueFrames": 15
+    }
+  },
+  "completedAt": "2026-11-26T06:07:39.129Z"
+}

@@ -1,0 +1,106 @@
+{
+  "result": "PASS",
+  "engine": "Remotion 4.0.539",
+  "composition": {
+    "id": "YHelperStaking",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 240
+  },
+  "samplesOnly": false,
+  "capture": {
+    "sharedMemory": false,
+    "multiProcess": true,
+    "concurrency": 1
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "seconds": 0,
+      "file": "frame-000.png"
+    },
+    {
+      "frame": 4,
+      "seconds": 0.13333333333333333,
+      "file": "frame-004.png"
+    },
+    {
+      "frame": 8,
+      "seconds": 0.26666666666666666,
+      "file": "frame-008.png"
+    },
+    {
+      "frame": 18,
+      "seconds": 0.6,
+      "file": "frame-018.png"
+    },
+    {
+      "frame": 25,
+      "seconds": 0.8333333333333334,
+      "file": "frame-025.png"
+    },
+    {
+      "frame": 42,
+      "seconds": 1.4,
+      "file": "frame-042.png"
+    },
+    {
+      "frame": 83,
+      "seconds": 2.7666666666666666,
+      "file": "frame-083.png"
+    },
+    {
+      "frame": 108,
+      "seconds": 3.6,
+      "file": "frame-108.png"
+    },
+    {
+      "frame": 143,
+      "seconds": 4.766666666666667,
+      "file": "frame-143.png"
+    },
+    {
+      "frame": 189,
+      "seconds": 6.3,
+      "file": "frame-189.png"
+    },
+    {
+      "frame": 204,
+      "seconds": 6.8,
+      "file": "frame-204.png"
+    },
+    {
+      "frame": 215,
+      "seconds": 7.166666666666667,
+      "file": "frame-215.png"
+    },
+    {
+      "frame": 239,
+      "seconds": 7.966666666666667,
+      "file": "frame-239.png"
+    }
+  ],
+  "warnings": [],
+  "video": {
+    "file": "yhelper-styfi-v11.mp4",
+    "bytes": 3366904,
+    "sha256": "8a3064beab26ea1771d136a69df5cee27fdee8e82b8db5f3a65147bfaf77acc6",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 240,
+    "duration": 8,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "completeDecode": true,
+    "fastStart": true,
+    "motionCheck": {
+      "seconds": 5,
+      "fps": 12,
+      "minimumUniqueFrames": 42,
+      "uniqueFrames": 59
+    }
+  },
+  "completedAt": "2026-11-28T12:36:06.333Z"
+}

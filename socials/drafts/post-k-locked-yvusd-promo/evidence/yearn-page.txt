@@ -1,0 +1,300 @@
+Ecosystem
+Resources
+All services operational
+Vaults
+Portfolio
+Connect wallet
+Home
+>
+Vaults
+>
+yvUSD
+yvUSD
+Ethereum
+Stablecoin
+Single Asset
+Allocator
+
+Transparent, Verifiable, Real Yield
+
+Learn more about Yearn's new cross-chain, cross-asset, delta-neutral vault.
+
+EST. APY
+10.3%
+30 DAY APY
+9.47%
+TVL
+$14.13M
+Performance
+Vault Info
+Strategies
+Risk
+More Info
+YOUR DEPOSITS
+$0.00
+Deposit
+Withdraw
+My Info
+Deposit
+Locked
+Unlocked
+Amount
+25%
+50%
+75%
+Max
+USDC
+$0.00
+Connect wallet
+
+You Will Deposit
+
+0 USDC
+
+You Will Receive
+
+0 Locked Vault Shares
+
+Vault share value
+
+0 yvUSD ($0)
+
+Est. Annual Return
+
+0 USDC
+
+Existing Approval (Yearn Zap)
+
+0 USDC
+
+14 day cooldown
+5 day withdrawal window
+Higher yield
+Connect Wallet
+Vault Shares
+
+What you'll receive
+
+You're depositing USDC into the vault. You'll receive yvUSD (Locked) shares.
+
+How vault shares work
+
+Vault shares represent your position in the vault. Their underlying asset value can rise or fall. When you withdraw, shares are exchanged for the underlying asset, subject to fees and available liquidity.
+
+Token details
+
+You'll receive: 0 yvUSD (Locked)
+Redeemable for yvUSD subject to fees and available liquidity
+Got it
+Estimated Annual Return
+
+The estimated annual return is calculated based on the vault's historical performance and current market conditions.
+
+Calculation factors:
+
+Current APR: 10.31%
+Your deposit: 0 USDC
+Expected annual yield: 0 USDC
+
+Please note that past performance does not guarantee future results. Actual returns may vary based on market volatility and vault strategy adjustments.
+
+Got it
+Vault Share Value
+
+What this value means
+
+This is the accounting value of your expected shares in yvUSD. Withdrawal fees and available liquidity can affect the amount you can redeem.
+
+In your case:
+
+0 Locked Vault Shares will be convertible to 0 yvUSD ($0)
+
+Got it
+Manage approval
+
+What is this?
+
+Token approval allows a smart contract to transfer your USDC up to a set limit. This is required before depositing.
+
+Hit Revoke to set Yearn Zap allowance to zero.
+
+Hit Set Unlimited if you don't want to approve this token again for future deposits.
+
+Revoke
+Set Unlimited
+30-Day APY
+Performance
+TVL
+Chart timeframe
+30D
+90D
+1Y
+ALL
+08/31/26
+09/07/26
+09/14/26
+09/21/26
+09/28/26
+10/05/26
+10/12/26
+10/19/26
+10/26/26
+11/02/26
+11/09/26
+11/16/26
+11/23/26
+3.0%
+6.0%
+9.0%
+12.0%
+Unlocked
+Locked
+Vault Info
+
+USD denominated, cross-chain, cross asset vault. Optionally lock shares to earn a higher yield by allowing the vault to take on longer duration positions.
+
+Additional Features:
+Additional Features
+Locked APY
+10.31%
+Unlocked APY
+7.55%
+
+Locked: Shares require a 14-day cooldown before withdrawal.
+
+Unlocked: Shares can be withdrawn without a cooldown.
+
+Addresses:
+Addresses
+Chain:
+Ethereum
+Asset Type:
+Stablecoin
+Vault Type:
+Single Asset | Allocator
+Fees:
+0% Management Fee | 0% Performance Fee
+Strategies
+allocation %
+Katana yvUSDC Compounder
+stcUSD/USDC Pawn Broker Looper
+sUSDS Pendle PT Maxi
+USD3 Pendle PT Maxi
+USDC to Grove USDS Compounder
+USDC to yvUSDS-1 Depositor
+siUSD/USDC Flex Looper
+
+Strategy
+
+Allocation %
+
+Amount
+
+APY
+
+USDC to yvUSDS-1 Depositor
+
+77.9%
+
+$11.0M
+
+7.54%
+Katana yvUSDC Compounder
+
+6.62%
+
+$936K
+
+8.40%
+stcUSD/USDC Pawn Broker Looper
+
+6.39%
+
+$904K
+
+17.4%
+sUSDS Pendle PT Maxi
+
+4.13%
+
+$584K
+
+8.49%
+USD3 Pendle PT Maxi
+
+2.94%
+
+$416K
+
+13.9%
+USDC to Grove USDS Compounder
+
+1.76%
+
+$250K
+
+7.83%
+siUSD/USDC Flex Looper
+
+0.24%
+
+$34.6K
+
+5.74%
+Show Unallocated Strategies(12)
+Risk
+
+Overall Risk Score
+
+2
+
+/ 5
+This risk score determines what strategies can be added to this vault. Only strategies with overall risk score values equal or lower to the vault risk score are allowed. The strategy risk scores are calculated based on multiple factors including the strategy's complexity, exposure to potential losses, and reliance on external protocols. A score of 1 represents the highest security, while 5 indicates the lowest.
+More Info
+
+Unlocked Vault Contract Address
+
+0x696d...6987
+
+Locked Vault Contract Address
+
+0xAaaF...9040
+
+Token Contract Address
+
+0xA0b8...eB48
+
+Unlocked Price Per Share
+
+1.041854
+
+Locked Price Per Share
+
+1.095077
+
+Deployed on
+
+January 19, 2026
+
+User Documentation
+
+View Documentation
+
+Developer Documentation
+
+View Documentation
+
+Powerglove Analytics Page
+
+View Page
+
+yvUSD API
+
+View API Data
+
+Vault Snapshot Data
+
+View API Data
+👋 Welcome to Yearn's new vaults site.
+Take a tour
+Dismiss

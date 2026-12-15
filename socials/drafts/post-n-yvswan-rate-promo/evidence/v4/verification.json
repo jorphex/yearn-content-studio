@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-11-27T15:08:58.425Z",
+  "vault": "0xcE918671E6D9e56E19c5Cbc4DC45655d80C65265",
+  "chainId": 1,
+  "ui": {
+    "url": "https://yearn.fi/vaults/1/0xcE918671E6D9e56E19c5Cbc4DC45655d80C65265",
+    "retrievedAt": "2026-11-27T15:08:58.127Z",
+    "estimatedPercent": 468,
+    "evidence": [
+      {
+        "file": "yearn.txt",
+        "sha256": "26373372f54ab10cd7300dac3cae30d9c06f820bfffe1a1d4b35ac7326deec3b"
+      },
+      {
+        "file": "yearn.png",
+        "sha256": "9ab200d2908894dffc49da3fac7456989e97035f3b085d0ed1ac0b33dbfc853a"
+      }
+    ]
+  },
+  "api": {
+    "url": "https://kong.yearn.fi/api/rest/snapshot/1/0xce918671e6d9e56e19c5cbc4dc45655d80c65265?capture=1795792135852",
+    "retrievedAt": "2026-11-27T15:08:56.260Z",
+    "estimatedApy": 4.682881292609502,
+    "weeklyHistoricalApy": 0.4260824772080398,
+    "monthlyHistoricalApy": null,
+    "block": "26507157",
+    "blockTime": "2026-11-27T14:31:35.000Z",
+    "funded": [
+      "0x30eD3282c624B25dC2193b2b434842730c2d20BE"
+    ],
+    "evidence": {
+      "file": "kong.json",
+      "sha256": "3cf3e1fb1ed0a49ea5ee7f8f7a78297895a9c5600070937f88ecac87dbf08e43"
+    }
+  },
+  "roundedApiPercent": 468,
+  "agreeAtWholePercent": true,
+  "artwork": {
+    "source": "https://www.swanusd.com/tokens/swan.svg",
+    "brandKit": "https://www.swanusd.com/brand/",
+    "projectPath": "assets/public/tokens/swan-token-official.svg",
+    "sha256": "cde8ccb325980178dce28e19ce8a2ed75fedbaeb917f222fe69425b34875b785"
+  }
+}

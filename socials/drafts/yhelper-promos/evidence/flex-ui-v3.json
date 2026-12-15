@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-11-28T08:59:00.167Z",
+  "page": "https://yhelper.app/flex?market=0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+  "sourceBlock": 26512657,
+  "checks": [
+    {
+      "rate": "5.00%",
+      "values": {
+        "Rate breakpoint": "5.00%",
+        "Idle USDC": "2.84K USDC",
+        "Lower-rate debt potentially redeemed": "0 USDC",
+        "Estimated borrowing capacity": "2.84K USDC",
+        "Debt share potentially affected": "0.00%"
+      },
+      "screenshot": "flex-ui-500.png",
+      "sha256": "4b3cf74aac82cd2db0945360e16982976321dec9b5373055e902803553be158e"
+    },
+    {
+      "rate": "5.10%",
+      "values": {
+        "Rate breakpoint": "5.10%",
+        "Idle USDC": "2.84K USDC",
+        "Lower-rate debt potentially redeemed": "117.36K USDC",
+        "Estimated borrowing capacity": "120.2K USDC",
+        "Debt share potentially affected": "26.97%"
+      },
+      "screenshot": "flex-ui-510.png",
+      "sha256": "8ae42a96bbd26651378c6cea5911d9954cae6e8cd802689c20cacbe28ec56b7a"
+    }
+  ]
+}

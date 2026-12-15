@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "topic_id": "post-k-locked-yvusd-promo",
+  "audience": "USDC holders",
+  "lesson": "Show the current estimated APY for Locked yvUSD.",
+  "status": "checked_for_render",
+  "identity": {
+    "product": "Locked yvUSD",
+    "chain_id": 1,
+    "contract_address": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "api_version": "3.0.4"
+  },
+  "claims": [
+    {
+      "id": "estimated-apy",
+      "wording": "Locked yvUSD \u00b7 10%+ est APY",
+      "evidence_status": "api_observation",
+      "raw_value": 0.10310652345366278,
+      "display_value": "10%+ est APY",
+      "units": "decimal fraction per year",
+      "metric_field": "performance.estimated.apy",
+      "observation_time_utc": null,
+      "retrieved_at_utc": "2026-11-25T05:43:41.301Z",
+      "period_start_utc": null,
+      "period_end_utc": null,
+      "canonical_url": "https://kong.yearn.fi/api/rest/snapshot/1/0xaaafea48472f77563961cdb53291dedfb46f9040",
+      "source_commit": null,
+      "local_evidence_path": "evidence/2026-11-25-v2/kong.json",
+      "snapshot_manifest_path": null,
+      "evidence_sha256": "df947f438c44388f782bbfa6f6dd1ecaa12ef8471a3212ff2513301d5e43a367",
+      "json_pointer_or_lines": "/performance/estimated/apy",
+      "formula": null,
+      "inputs": [
+        {
+          "source": "https://yearn.fi/vaults/1/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+          "display_percent": 10.03,
+          "retrieved_at_utc": "2026-11-25T05:43:44.476Z",
+          "evidence": "evidence/2026-11-25-v2/yearn-page.txt"
+        },
+        {
+          "source": "https://yvusd-api.yearn.fi/api/aprs/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+          "apy": 0.10261040669897548,
+          "computed_at_utc": "2026-11-25T05:42:33.689Z",
+          "evidence": "evidence/2026-11-25-v2/service.json"
+        }
+      ],
+      "annualization_convention": null,
+      "rounding": "Publish the whole-percent threshold only when each checked source exceeds it.",
+      "comparison_universe": null,
+      "excluded_rows": [],
+      "block_number": null,
+      "block_hash": null,
+      "transaction_hash": null,
+      "log_index": null,
+      "verification_artifact": "evidence/2026-11-25-v2/verification.json",
+      "limitations": [
+        "The estimate varies with strategy returns and market conditions.",
+        "Kong does not give a separate observation time for this field.",
+        "Yearn redirects the locked address to the shared yvUSD page with Locked selected."
+      ],
+      "unresolved_conflicts": [],
+      "refresh_due_utc": "2026-11-25T06:42:33.689000+00:00"
+    },
+    {
+      "id": "withdrawal",
+      "wording": "Start a 14-day cooldown to withdraw, then use the 5-day withdrawal window.",
+      "evidence_status": "verified",
+      "raw_value": {
+        "cooldown_seconds": 1209600,
+        "withdrawal_window_seconds": 432000
+      },
+      "display_value": "14-day cooldown, 5-day withdrawal window",
+      "units": "seconds",
+      "metric_field": "cooldownDuration(), withdrawalWindow()",
+      "observation_time_utc": "2026-11-25T05:32:59.000Z",
+      "retrieved_at_utc": "2026-11-25T05:33:15.169Z",
+      "period_start_utc": null,
+      "period_end_utc": null,
+      "canonical_url": "https://etherscan.io/address/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040#readContract",
+      "source_commit": null,
+      "local_evidence_path": "evidence/verification.json",
+      "snapshot_manifest_path": null,
+      "evidence_sha256": "860de256bb1bd1df1ab320095d96055441057997f0abf2ad11d2d30b0ec1f7c1",
+      "json_pointer_or_lines": "/onchain",
+      "formula": "seconds / 86400",
+      "inputs": [
+        {
+          "function": "cooldownDuration()",
+          "selector": "0x35269315"
+        },
+        {
+          "function": "withdrawalWindow()",
+          "selector": "0xd19bd0a7"
+        }
+      ],
+      "annualization_convention": null,
+      "rounding": null,
+      "comparison_universe": null,
+      "excluded_rows": [],
+      "block_number": 26490128,
+      "block_hash": null,
+      "transaction_hash": null,
+      "log_index": null,
+      "verification_artifact": "evidence/verification.json",
+      "limitations": [
+        "Management can change these parameters.",
+        "Missing the withdrawal window requires a new cooldown."
+      ],
+      "unresolved_conflicts": [],
+      "refresh_due_utc": null
+    }
+  ],
+  "visuals": [
+    {
+      "surface": "video",
+      "claims": [
+        "estimated-apy"
+      ],
+      "illustration": "USDC enters a blue lock and flips into the official yvUSD seal."
+    },
+    {
+      "surface": "post copy",
+      "claims": [
+        "estimated-apy",
+        "withdrawal"
+      ]
+    }
+  ],
+  "final_checked_at_utc": "2026-11-25T05:43:44.477Z",
+  "publication_status": "posted"
+}

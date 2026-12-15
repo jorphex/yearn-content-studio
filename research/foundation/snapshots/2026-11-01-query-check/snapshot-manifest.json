@@ -1,0 +1,62 @@
+{
+  "complete": true,
+  "finished_at": "2026-11-01T06:18:22.488348+00:00",
+  "sources": [
+    {
+      "id": "vault-page-0",
+      "url": "https://kong.yearn.fi/api/gql",
+      "method": "POST",
+      "request_body": {
+        "query": "query VaultPage($chainId: Int!, $limit: Int!, $offset: Int!) {\n  vaults(chainId: $chainId, origin: \"yearn\", limit: $limit, offset: $offset) {\n    chainId address name symbol apiVersion origin yearn v3\n    asset { address symbol decimals }\n    totalAssets totalSupply pricePerShare\n    apy { net weeklyNet monthlyNet }\n  }\n}\n",
+        "variables": {
+          "chainId": 1,
+          "limit": 2,
+          "offset": 0
+        }
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:18:21.571804+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300, public",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 01 Nov 2026 06:18:21 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:18:22.033164+00:00",
+      "file": "evidence/vault-page-0.json",
+      "sha256": "4f5436197925c385eaad7f051e54f3006bf771d0c9e0cba250c3bda0a7a82837",
+      "bytes": 889
+    },
+    {
+      "id": "vault-page-2",
+      "url": "https://kong.yearn.fi/api/gql",
+      "method": "POST",
+      "request_body": {
+        "query": "query VaultPage($chainId: Int!, $limit: Int!, $offset: Int!) {\n  vaults(chainId: $chainId, origin: \"yearn\", limit: $limit, offset: $offset) {\n    chainId address name symbol apiVersion origin yearn v3\n    asset { address symbol decimals }\n    totalAssets totalSupply pricePerShare\n    apy { net weeklyNet monthlyNet }\n  }\n}\n",
+        "variables": {
+          "chainId": 1,
+          "limit": 2,
+          "offset": 2
+        }
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:18:22.033407+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300, public",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 01 Nov 2026 06:18:22 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:18:22.488164+00:00",
+      "file": "evidence/vault-page-2.json",
+      "sha256": "78bc1ffddb6c15f6e0b223e76d910845f210329c1341d15bd5124927eb3e201d",
+      "bytes": 894
+    }
+  ],
+  "query_path": "research/foundation/queries/vault-page.graphql",
+  "query_sha256": "02255cc7664b05684efa48b7e567968ad7db9dbc91b1e61faff287de5e0fb2c1"
+}

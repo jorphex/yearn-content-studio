@@ -1,0 +1,6 @@
+query PriceHistory($chainId: Int!, $address: String!, $since: BigInt!) {
+  timeseries(chainId: $chainId, address: $address, label: "pps",
+             component: "raw", period: "1 day", timestamp: $since, limit: 40) {
+    chainId address component period time value
+  }
+}

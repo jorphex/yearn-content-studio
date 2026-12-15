@@ -1,0 +1,105 @@
+Ecosystem
+Resources
+Checking services
+Vaults
+Portfolio
+Connect wallet
+Home
+>
+Vaults
+>
+SWAN
+SWAN
+Ethereum
+Volatile
+Single Asset
+Allocator
+EST. APY
+468%
+30 DAY APY
+41.7%
+TVL
+$22.6K
+Performance
+Vault Info
+Strategies
+Risk
+More Info
+YOUR DEPOSITS
+$0.00
+Deposit
+Withdraw
+My Info
+Deposit
+Vault Info
+Sorry, we don't have a description for this vault right now. To learn more about how Yearn Vaults work, check out our docs, or if you want to learn more about this vault, head to our discord or telegram and ask.
+Addresses:
+Addresses
+Chain:
+Ethereum
+Asset Type:
+Volatile
+Vault Type:
+Single Asset | Allocator
+Fees:
+0% Management Fee | 10% Performance Fee
+Strategies
+allocation %
+Monolith SWAN Compounder
+
+Strategy
+
+Allocation %
+
+Amount
+
+APY
+
+Monolith SWAN Compounder
+
+100%
+
+$22.6K
+
+≥ 500%
+Risk
+
+Overall Risk Score
+
+2
+
+/ 5
+This risk score determines what strategies can be added to this vault. Only strategies with overall risk score values equal or lower to the vault risk score are allowed. The strategy risk scores are calculated based on multiple factors including the strategy's complexity, exposure to potential losses, and reliance on external protocols. A score of 1 represents the highest security, while 5 indicates the lowest.
+More Info
+
+Vault Contract Address
+
+0xcE91...5265
+
+Token Contract Address
+
+0xD0a3...93CC
+
+Current Price Per Share
+
+1.006706129302674
+
+Deployed on
+
+November 13, 2026
+
+User Documentation
+
+View Documentation
+
+Developer Documentation
+
+View Documentation
+
+Powerglove Analytics Page
+
+View Page
+
+Vault Snapshot Data
+
+View API Data

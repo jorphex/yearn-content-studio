@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-11-27T06:52:50.231Z",
+  "address": "0x182863131F9a4630fF9E27830d945B1413e347E8",
+  "chainId": 1,
+  "api": {
+    "url": "https://kong.yearn.fi/api/rest/snapshot/1/0x182863131f9a4630ff9e27830d945b1413e347e8",
+    "retrievedAt": "2026-11-27T06:52:48.117Z",
+    "estimatePercent": 7.7748949738542406,
+    "block": "26504617",
+    "blockTime": "2026-11-27T06:01:35.000Z",
+    "funded": [
+      {
+        "address": "0xc9f01b5c6048B064E6d925d1c2d7206d4fEeF8a3",
+        "debt": "18962123987432876100868949"
+      },
+      {
+        "address": "0xe060B80438771f13078048c3b0d930efECA6E622",
+        "debt": "8649105955381300942663353"
+      }
+    ],
+    "evidence": {
+      "file": "kong-vault.json",
+      "sha256": "ab3edba7d8a2f0ffe03154478053fb867c3a231c6543749998846f58f0361fd5"
+    }
+  },
+  "ui": {
+    "url": "https://yearn.fi/vaults/1/0x182863131F9a4630fF9E27830d945B1413e347E8",
+    "retrievedAt": "2026-11-27T06:52:50.058Z",
+    "estimatePercent": 7.77,
+    "historic30dPercent": 4.57,
+    "icon": "https://token-assets-one.vercel.app/api/tokens/1/0xdc035d45d973e3ec169d2276ddab16f1e407384f/logo-128.png",
+    "evidence": [
+      {
+        "file": "yearn.txt",
+        "sha256": "31a7b7e87bf9bf2666b4e91f57b4c7b7eb1f70f9f039bc141a86f01b3221a9dd"
+      },
+      {
+        "file": "yearn.png",
+        "sha256": "fd8fe31fad9a55f490315b3943fa900e402461b85286597f772c6fef78a4e0a5"
+      }
+    ]
+  },
+  "headlinePercent": "7.8",
+  "sourcesAgreeAtOneDecimal": true
+}

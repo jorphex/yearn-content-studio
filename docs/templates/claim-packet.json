@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic_id": null,
+  "audience": null,
+  "lesson": null,
+  "status": "unfilled_template",
+  "identity": {
+    "product": null,
+    "chain_id": null,
+    "contract_address": null,
+    "api_version": null
+  },
+  "claims": [
+    {
+      "id": "claim-1",
+      "wording": null,
+      "evidence_status": "blocked",
+      "raw_value": null,
+      "display_value": null,
+      "units": null,
+      "metric_field": null,
+      "observation_time_utc": null,
+      "retrieved_at_utc": null,
+      "period_start_utc": null,
+      "period_end_utc": null,
+      "canonical_url": null,
+      "source_commit": null,
+      "local_evidence_path": null,
+      "snapshot_manifest_path": null,
+      "evidence_sha256": null,
+      "json_pointer_or_lines": null,
+      "formula": null,
+      "inputs": [],
+      "annualization_convention": null,
+      "rounding": null,
+      "comparison_universe": null,
+      "excluded_rows": [],
+      "block_number": null,
+      "block_hash": null,
+      "transaction_hash": null,
+      "log_index": null,
+      "verification_artifact": null,
+      "limitations": [],
+      "unresolved_conflicts": [],
+      "refresh_due_utc": null
+    }
+  ],
+  "visuals": [],
+  "final_checked_at_utc": null,
+  "publication_status": "research_only"
+}

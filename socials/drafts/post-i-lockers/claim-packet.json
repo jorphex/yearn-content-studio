@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "post": "I",
+  "topic": "T11",
+  "composition": "lockers",
+  "collected": "2026-11-11T02:47-02:52Z first pull; re-pulled 2026-11-11T04:18Z as the render basis",
+  "identity": {
+    "yCRV": {"address": "0xFCc5c47bE19d06BF83eB04298b026F81069ff65b", "kind": "veCRV liquid locker token (Curve)", "staker": "0xE9A115b77A1057C918F997c32663FdcE24FB873f", "auto_compounder": "0x27B5739e22ad9033bcBf192059122d163b60349D (yvyCRV, v0.4.3)"},
+    "yYB": {"address": "0x22222222aEA0076fCA927a3f44dc0B4FdF9479D6", "kind": "veYB liquid locker token (Yield Basis)", "staker": "0x5D2eA33449A60a70E8FCdc5251FDd86a030fAD91", "auto_compounder": "0x1F6f16945e395593d8050d6Cc33e4328a515B648 (yvyYB, v3.0.4)"},
+    "rewards_token": "yvcrvUSD 0xBF319dDC2Edc1Eb6FDf9910E39b37Be221C8805F (claims pay Yearn V3 vault tokens)"
+  },
+  "claims": [
+    {
+      "id": "locker-design",
+      "claim": "1 yCRV represents 1 veCRV max-locked to Yearn, minted 1:1 from CRV; yCRV is not redeemable for the locked CRV but carries no transfer restrictions and can always be swapped in DEX pools. veCRV itself is locked for a fixed term and cannot be transferred. yYB is the same shape for veYB (permalocked YB).",
+      "values": ["mint 1:1", "not redeemable", "DEX-liquid", "veCRV locked up to 4 years"],
+      "time": "docs pages last_modified 2026-09-05",
+      "source": "docs.yearn.fi yCRV and yYB overview pages (evidence/docs-ylockers.md)",
+      "verification": "verbatim docs quotes captured 2026-11-11",
+      "limits": "Exit happens at market price on a DEX, not at a redemption peg. The veCRV position is held by a separate Locker contract: veCRV.balanceOf(yCRV) = 0 at block 26388807, so the 1:1 backing is a docs design claim, not verified from the token address. The film line 'no early exit' is inference from the documented fixed lock term (1 week to 4 years) and veCRV being non-transferable; no docs sentence says it verbatim."
+    },
+    {
+      "id": "markets",
+      "claim": "yCRV is the Curve market: it wraps CRV that stays max-locked in the veCRV system. yYB is the Yield Basis market: 1 yYB represents 1 veYB permalocked to Yearn. Both stake through the same YearnBoostedStaker and both pay rewards in crvUSD, so crvUSD rewards do not make yYB a Curve product.",
+      "values": ["yCRV = Curve / CRV", "yYB = Yield Basis / YB", "rewards token crvUSD for both"],
+      "time": "docs pages last_modified 2026-09-05 (yCRV) and 2025-12-28 (yYB)",
+      "source": "docs.yearn.fi yCRV overview, yYB overview and yLockers overview (evidence/docs-ylockers.md)",
+      "verification": "verbatim docs quotes: 'yCRV is a wrapped version of CRV ... forever max-locked into the veCRV system'; '1 yYB represents 1 veYB permalocked to Yearn'; 'yYB gives users access to veYB revenue sources (admin fees and vote incentives)'; 'This revenue is converted into ecosystem stablecoins (crvUSD for yCRV) and distributed to yLocker stakers ... via the YearnBoostedStaker'",
+      "limits": "The docs describe yYB revenue as veYB revenue converted to crvUSD for stakers; the exact swap path per market is not spelled out. Film columns name each market on the product card and label the earn-path row for both."
+    },
+    {
+      "id": "earn-paths",
+      "claim": "Two earn paths: stake yLockers in the YearnBoostedStaker for a weekly share of revenue converted into crvUSD, with a time boost up to 2.5x reached in under four weeks; or deposit into the auto-compounder vault, which claims weekly, swaps into more yLocker tokens, and is whitelisted for instant max boost. Staked yLockers can be unstaked any time with no lock-up or penalty.",
+      "values": ["boost cap 2.5x", "max boost under 4 weeks", "10% performance fee"],
+      "time": "docs last_modified 2026-09-05; YBS launched Spring 2024 after YIP-77",
+      "source": "docs.yearn.fi yLockers overview (evidence/docs-ylockers.md)",
+      "limits": "Rewards start only after a deposit passes 1x boost (first week ignored). Each yLocker takes a 10% performance fee on weekly revenue per the docs. Kong reports 0 bps vault fee fields for yvyYB, so no vault-fee figure is printed. Rewards depend on Curve/Yield Basis revenue and vote incentives."
+    },
+    {
+      "id": "rates",
+      "claim": "yvyCRV realized APY 16.01% (30d) and 24.33% (7d); yvyYB estimated APY 61.76% with realized 14.27% (30d) and 44.83% (7d).",
+      "values": ["yvyCRV 30d 16.01%", "yvyCRV 7d 24.33%", "yvyYB est 61.76%", "yvyYB 30d 14.27%"],
+      "time": "Kong catalog retrieved 2026-11-11T04:18:03Z; snapshot blocks 26389089 (yvyCRV) and 26389015 (yvyYB)",
+      "source": "ysupport search_vaults (evidence/kong-lockers.json)",
+      "calculation": "0.16006968927102916 -> 16.01%; 0.24331233367159832 -> 24.33%; 0.6175506941349742 -> 61.76%; 0.14267579481895254 -> 14.27%",
+      "verification": "catalog figures, units decimal_fraction; same source 90 minutes earlier gave 15.97 / 24.27 / 61.87 / 14.17",
+      "limits": "yvyCRV exposes no estimated APY, so only realized rates are quotable for it. Rates are asset-denominated share-price growth (more yCRV/yYB), not USD returns. yvyYB TVL is only $121,414, so its estimate is thin; the 61.76% figure is an oracle estimate, not a promise. Rates drift 3-12 bps per 90 minutes, so printed figures go stale within hours."
+    },
+    {
+      "id": "onchain",
+      "claim": "87.46% of yCRV supply is staked in the boosted staker (62,940,068.593490 of 71,963,003.428405); 52.35% of yYB supply is staked (3,744,106.139339 of 7,151,611.682339); 1 yvyYB share redeems 1.406752 yYB.",
+      "values": ["87.46% of yCRV staked (printed 87.5%)", "52.35% of yYB staked (printed 52.4%)", "1 yvyYB = 1.406752 yYB"],
+      "time": "block 26389241, read 2026-11-11T04:18Z; earlier read block 26388807 gave 87.42%",
+      "source": "Alchemy eth_call reads (evidence/onchain-reads.json)",
+      "integrity": {
+        "yCRV.balanceOf(staker)": "62940068593490234129482442 raw (18 dec)",
+        "yCRV.totalSupply": "71963003428405264300468927 raw (18 dec)",
+        "yYB.balanceOf(staker)": "3744106139333875160926904 raw (18 dec)",
+        "yYB.totalSupply": "7151611682338510198266535 raw (18 dec)",
+        "yvyYB pricePerShare (catalog snapshot block 26389015)": "1406752307179187428 raw (18 dec)"
+      },
+      "calculation": "62940068593490234129482442 / 71963003428405264300468927 = 0.874617; 3744106139333875160926904 / 7151611682338510198266535 = 0.523533",
+      "verification": "yCRV.balanceOf and yvyYB.convertToAssets were also re-read through alchemy_rpc read_contract at blocks 26388799 and 26388807; yYB staked balance was identical at both blocks",
+      "limits": "Staked share moves with deposits and withdrawals: yCRV moved +0.04 points in 87 minutes. yvyCRV share price is not claimed: the vault keeps only ~29,045 yCRV idle while its strategy holds the rest staked, so a balance-based price is misleading. yvyYB share value is historical compounding, not a forward rate; it is evidence only and is not printed in the film."
+    }
+  ],
+  "film": {
+    "duration_s": 10,
+    "frames": 300,
+    "fps": 30,
+    "resolution": "1080x1080",
+    "stills": [0, 60, 120, 180, 240, 299],
+    "palette_frame": "frame-299.png",
+    "sha256": "5c2ffac34bcae5fc797fcf60bad8ec57f4cdebb520958beab1ba67c88d317435"
+  },
+  "refresh": "Rates drift 3-12 bps per 90 minutes and printed figures change at the second decimal; yvyYB estimate is thin on $121k TVL. Staked shares and share prices move block to block. Re-pull both sources at the render block, as done for this render at 2026-11-11T04:18Z."
+}

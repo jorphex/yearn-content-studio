@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-12-05T07:10:09.276300+00:00",
+  "block": {
+    "number": "0x1954f4b",
+    "timestamp": "0x6b13b87f",
+    "hash": "0x78045a41324245b9070c2bd2e1168c5e20d53bfad7e3a32d491ee0842046b93f"
+  },
+  "rpc": "https://ethereum-rpc.publicnode.com",
+  "requests": [
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_call",
+      "params": [
+        {
+          "to": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+          "data": "0x35269315"
+        },
+        "0x1954f4b"
+      ]
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "eth_call",
+      "params": [
+        {
+          "to": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+          "data": "0xd19bd0a7"
+        },
+        "0x1954f4b"
+      ]
+    }
+  ],
+  "results": {
+    "1": "0x0000000000000000000000000000000000000000000000000000000000127500",
+    "2": "0x0000000000000000000000000000000000000000000000000000000000069780"
+  },
+  "cooldownSeconds": 1209600,
+  "withdrawalWindowSeconds": 432000,
+  "officialArt": {
+    "file": "assets/public/tokens/yvusd-token-official.png",
+    "sha256": "ea746163d75b6215f91cc9d9b8502e5b8b1b1ae63fb5e7be06d4d63b50b86992",
+    "source": "https://yearn.fi/yvusd-full.png"
+  },
+  "rateContext": {
+    "source": "https://yvusd-api.yearn.fi/api/aprs/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "apy": 0.08474284148958944,
+    "computedAt": "2026-12-05T06:57:41.517Z",
+    "shownInFilm": false
+  }
+}

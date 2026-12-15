@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-11-25T05:43:44.477Z",
+  "address": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+  "chainId": 1,
+  "ui": {
+    "requestedUrl": "https://yearn.fi/vaults/1/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "url": "https://yearn.fi/vaults/1/0x696d02Db93291651ED510704c9b286841d506987",
+    "retrievedAt": "2026-11-25T05:43:44.476Z",
+    "lockedApyPercent": 10.03,
+    "headline": "EST. APY\n10.0%",
+    "depositMode": "Locked",
+    "showsCooldown": true,
+    "showsWindow": true
+  },
+  "kong": {
+    "url": "https://kong.yearn.fi/api/rest/snapshot/1/0xaaafea48472f77563961cdb53291dedfb46f9040",
+    "retrievedAt": "2026-11-25T05:43:41.301Z",
+    "estimatedApy": 0.10310652345366278,
+    "accountingBlock": "26489891",
+    "accountingBlockTime": "2026-11-25T04:45:35.000Z"
+  },
+  "service": {
+    "url": "https://yvusd-api.yearn.fi/api/aprs/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "retrievedAt": "2026-11-25T05:43:42.667Z",
+    "estimatedApy": 0.10261040669897548,
+    "computedAt": "2026-11-25T05:42:33.689Z"
+  },
+  "icon": {
+    "url": "https://yearn.fi/yvusd-full.png",
+    "live_ui_reference": "https://yearn.fi/yvusd-128.png",
+    "project_path": "assets/public/tokens/yvusd-token-official.png",
+    "sha256": "ea746163d75b6215f91cc9d9b8502e5b8b1b1ae63fb5e7be06d4d63b50b86992"
+  },
+  "sha256": {
+    "kong.json": "df947f438c44388f782bbfa6f6dd1ecaa12ef8471a3212ff2513301d5e43a367",
+    "yearn-page.txt": "91458331e4845fbc749d5414dd4993724382495fa0440818feb21f4bb1b62da9",
+    "yearn-page.png": "9accf3ce9002a5d4eb3a549a9f7d3001ef9d74423fd60dde8df7a04e5ddb84f3",
+    "service.json": "30f22a0ea993d0c25b72f122ffc2d9cff74de102b1d041ec2b2b361390bafe74"
+  }
+}

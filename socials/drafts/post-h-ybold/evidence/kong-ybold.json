@@ -1,0 +1,32 @@
+{
+  "source": "ysupport MCP search_vaults (Kong catalog), retrieved_at 2026-11-10T09:37:42Z",
+  "chain": "ethereum (chain_id 1)",
+  "rows": [
+    {
+      "symbol": "yBOLD",
+      "name": "Yearn BOLD",
+      "vault_address": "0x9F4330700a36B29952869fac9b33f45EEdd8A3d8",
+      "api_version": "3.0.4",
+      "kind": "Multi Strategy",
+      "asset": {"address": "0x6440f144b7e50D6a8439336510312d2F54beB01D", "symbol": "BOLD", "decimals": 18},
+      "tvl_usd": 8067068.712304849,
+      "estimated_apy": 0.05592667779376281,
+      "estimated_apy_source": "yearn_ui.ybold_max_staked_oracle_weekly",
+      "apy_inputs": {"oracle_net_apy": 0.033571936930889335, "weekly_net_apy": 0.05592667779376281}
+    },
+    {
+      "symbol": "ysyBOLD",
+      "name": "Staked yBOLD",
+      "vault_address": "0x23346B04a7f55b8760E5860AA5A77383D63491cD",
+      "api_version": "3.0.4",
+      "kind": "Single Strategy",
+      "asset": {"address": "0x9F4330700a36B29952869fac9b33f45EEdd8A3d8", "symbol": "yBOLD", "decimals": 18},
+      "tvl_usd": 7990034.31200838,
+      "estimated_apy": 0.05592667779376281,
+      "realized_apy_7d": 0.05592667779376281,
+      "realized_apy_30d": 0.05054973177734978,
+      "realized_apy_inception": 0.07067115595928875
+    }
+  ],
+  "notes": "Both APYs are catalog figures, same source; est 5.59% equals realized 7d 5.59%; realized 30d 5.05%; inception 7.07%. Decimal fractions scaled to percent."
+}

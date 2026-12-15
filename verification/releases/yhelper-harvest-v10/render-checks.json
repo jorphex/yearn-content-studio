@@ -1,0 +1,101 @@
+{
+  "result": "PASS",
+  "engine": "Remotion 4.0.539",
+  "composition": {
+    "id": "YHelperHarvest",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 180
+  },
+  "samplesOnly": false,
+  "capture": {
+    "sharedMemory": false,
+    "multiProcess": true,
+    "concurrency": 1
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "seconds": 0,
+      "file": "frame-000.png"
+    },
+    {
+      "frame": 4,
+      "seconds": 0.13333333333333333,
+      "file": "frame-004.png"
+    },
+    {
+      "frame": 8,
+      "seconds": 0.26666666666666666,
+      "file": "frame-008.png"
+    },
+    {
+      "frame": 18,
+      "seconds": 0.6,
+      "file": "frame-018.png"
+    },
+    {
+      "frame": 29,
+      "seconds": 0.9666666666666667,
+      "file": "frame-029.png"
+    },
+    {
+      "frame": 42,
+      "seconds": 1.4,
+      "file": "frame-042.png"
+    },
+    {
+      "frame": 66,
+      "seconds": 2.2,
+      "file": "frame-066.png"
+    },
+    {
+      "frame": 90,
+      "seconds": 3,
+      "file": "frame-090.png"
+    },
+    {
+      "frame": 116,
+      "seconds": 3.8666666666666667,
+      "file": "frame-116.png"
+    },
+    {
+      "frame": 141,
+      "seconds": 4.7,
+      "file": "frame-141.png"
+    },
+    {
+      "frame": 155,
+      "seconds": 5.166666666666667,
+      "file": "frame-155.png"
+    },
+    {
+      "frame": 179,
+      "seconds": 5.966666666666667,
+      "file": "frame-179.png"
+    }
+  ],
+  "warnings": [],
+  "video": {
+    "file": "yhelper-harvest-v10.mp4",
+    "bytes": 2247398,
+    "sha256": "cf0275d66a69fdef5896ffdbffffb065c3d67af04247045760b37da24a8bde43",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 180,
+    "duration": 6,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "completeDecode": true,
+    "fastStart": true,
+    "motionCheck": {
+      "seconds": 5,
+      "fps": 12,
+      "minimumUniqueFrames": 42,
+      "uniqueFrames": 60
+    }
+  },
+  "completedAt": "2026-11-28T12:41:36.581Z"
+}

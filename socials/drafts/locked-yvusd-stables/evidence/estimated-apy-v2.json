@@ -1,0 +1,35 @@
+{
+  "ui": {
+    "url": "https://yearn.fi/vaults/1/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "redirect": "https://yearn.fi/vaults/1/0x696d02Db93291651ED510704c9b286841d506987",
+    "checkedAt": "2026-12-05T07:20:57.202Z",
+    "text": "EST. APY\n8.32%\n30 DAY APY\n10.0%\nLocked APY\n8.32%"
+  },
+  "kong": {
+    "url": "https://kong.yearn.fi/api/rest/snapshot/1/0xaaafea48472f77563961cdb53291dedfb46f9040",
+    "chainId": 1,
+    "address": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "performance": {
+      "estimated": {
+        "apr": 0.0810775840951963,
+        "apy": 0.08319914140912754,
+        "type": "yvusd-estimated-apr",
+        "grossAPR": 0.06905507153016605,
+        "components": {
+          "baseNetAPR": 0.062149564377149434,
+          "baseNetAPY": 0.06409335149221684,
+          "lockerBonusAPR": 0.018928019718046876,
+          "lockerBonusAPY": 0.019105789916910698
+        }
+      }
+    },
+    "blockNumber": "26562263",
+    "blockTime": "1796453135"
+  },
+  "vaultServiceContext": {
+    "apy": 0.08486343063501023,
+    "computedAt": "2026-12-05T07:12:41.110Z"
+  },
+  "display": "8.32%",
+  "selectedMetric": "Yearn vault page estimated APY and matching Kong performance.estimated.apy"
+}

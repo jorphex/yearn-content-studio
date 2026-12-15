@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "topic_id": "locked-yvusd-stables",
+  "audience": "Yearn stablecoin users",
+  "lesson": "Introduce Locked yvUSD and show its estimated APY.",
+  "status": "ready",
+  "identity": {
+    "product": "Locked yvUSD",
+    "chain_id": 1,
+    "contract_address": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040"
+  },
+  "claims": [
+    {
+      "id": "withdrawal-cooldown",
+      "wording": "14-day withdrawal cooldown",
+      "evidence_status": "verified",
+      "raw_value": 1209600,
+      "display_value": "14 days",
+      "units": "seconds",
+      "metric_field": "cooldownDuration()",
+      "block_number": 26562379,
+      "block_hash": "0x78045a41324245b9070c2bd2e1168c5e20d53bfad7e3a32d491ee0842046b93f",
+      "observation_time_utc": "2026-12-05T07:08:47+00:00",
+      "retrieved_at_utc": "2026-12-05T07:10:09.276300+00:00",
+      "canonical_url": "https://etherscan.io/address/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040#readContract",
+      "local_evidence_path": "evidence/verification.json",
+      "evidence_sha256": "64338296a591638b85962c450ba7000cf8b3df1478fe66936fb3989172437717",
+      "formula": "Divide seconds by 86,400.",
+      "inputs": [
+        "https://docs.yearn.fi/developers/yvusd/locked-yvusd/",
+        "https://yearn.fi/vaults/1/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040"
+      ],
+      "limitations": [
+        "Management can change this parameter. A withdrawal window follows the cooldown."
+      ]
+    },
+    {
+      "id": "estimated-apy",
+      "wording": "8.32% est APY",
+      "evidence_status": "verified",
+      "raw_value": 0.08319914140912754,
+      "display_value": "8.32%",
+      "units": "APY percent",
+      "metric_field": "performance.estimated.apy",
+      "retrieved_at_utc": "2026-12-05T07:20:57.202Z",
+      "canonical_url": "https://yearn.fi/vaults/1/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+      "local_evidence_path": "evidence/estimated-apy-v2.json",
+      "evidence_sha256": "4377f2b8efdb02f2a2caa59529db3c0920e5c85517b3f8d74916480e8fe31725",
+      "rounding": "Round percent to two decimal places.",
+      "limitations": [
+        "The estimate changes over time."
+      ],
+      "refresh_due_utc": "2026-12-05T11:20:57.202000+00:00"
+    }
+  ],
+  "visuals": [
+    {
+      "hook": "Comfortable in stables",
+      "closing": "Locked yvUSD",
+      "footnote": "14-day withdrawal cooldown",
+      "duration_seconds": 4,
+      "claims": [
+        "withdrawal-cooldown"
+      ],
+      "render_version": 1
+    },
+    {
+      "render_versions": [2, 3],
+      "hook": "Comfortable in stables",
+      "closing": "Locked yvUSD",
+      "rate": "8.32% est APY",
+      "duration_seconds": 4,
+      "claims": [
+        "estimated-apy"
+      ]
+    }
+  ],
+  "final_checked_at_utc": "2026-12-05T07:20:57.202Z",
+  "publication_status": "posted"
+}

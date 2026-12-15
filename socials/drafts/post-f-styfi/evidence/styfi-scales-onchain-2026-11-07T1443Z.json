@@ -1,0 +1,36 @@
+{
+  "description": "Fresh onchain re-read of RewardDistributor component scales at epoch 19, fetched 2026-11-07T14:43Z via Alchemy eth_call at latest (feed snapshot block 26363635, same epoch). Confirms the 08:44Z record unchanged: staking scale 4/1, Vote Boost scale 6/1, M = 2.5. Backs the film's max-estimate figure 32.52% = 13.01% x 2.5.",
+  "hub": {
+    "address": "0xd31911a33a5577Be233Dc096F6F5a7e496fF5934",
+    "role": "RewardDistributor (rewards hub, allocates each epoch across components)",
+    "epoch": 19,
+    "num_components": 4
+  },
+  "method": {
+    "source": "yearn/stYFI contracts/RewardDistributor.vy (raw.githubusercontent.com master)",
+    "accessor": "packed_components(address) selector 0xeb92a19a",
+    "unpack": "next = packed >> 96; epoch = (packed >> 80) & (2**16-1); numerator = (packed >> 40) & (2**40-1); denominator = packed & (2**40-1)",
+    "walk": "linked list from COMPONENTS_SENTINEL 0x1111111111111111111111111111111111111111"
+  },
+  "fetched_at": "2026-11-07T14:43:48Z",
+  "raw_results": [
+    "packed_components(sentinel): 0xa139250bcb3880a97c75fd4287d5bf2a6caf98a3000000000000000000000000",
+    "packed_components(0xA139250BCb3880A97C75fd4287D5bf2a6CAf98A3): 0x7efc3953bed2fc20b9f825ebffab1cc8b072a000001300000000060000000001",
+    "packed_components(0x7eFc3953Bed2fc20b9f825eBffaB1cC8B072a000): 0x2548bf65916fdabb5a5673fc4225011ff29ee884001300000000040000000001",
+    "packed_components(0x2548BF65916fdABB5A5673fC4225011FF29ee884): 0x95547ede56cf74b73dd78a37f547127dffda6113001300000000040000000001",
+    "packed_components(0x95547eDe56cF74B73dd78a37f547127dffDA6113): 0x1111111111111111111111111111111111111111001300000000040000000001"
+  ],
+  "components": [
+    {"address": "0xA139250BCb3880A97C75fd4287D5bf2a6CAf98A3", "name": "VOTE_BOOST_REWARD_DISTRIBUTOR", "numerator": 6, "denominator": 1, "epoch": 19, "next": "0x7eFc3953Bed2fc20b9f825eBffaB1cC8B072a000"},
+    {"address": "0x7eFc3953Bed2fc20b9f825eBffaB1cC8B072a000", "name": "LIQUID_LOCKER_REWARD_DISTRIBUTOR", "numerator": 4, "denominator": 1, "epoch": 19, "next": "0x2548BF65916fdABB5A5673fC4225011FF29ee884"},
+    {"address": "0x2548BF65916fdABB5A5673fC4225011FF29ee884", "name": "VEYFI_REWARD_DISTRIBUTOR", "numerator": 4, "denominator": 1, "epoch": 19, "next": "0x95547eDe56cF74B73dd78a37f547127dffDA6113"},
+    {"address": "0x95547eDe56cF74B73dd78a37f547127dffDA6113", "name": "STYFI_REWARD_DISTRIBUTOR (staking component)", "numerator": 4, "denominator": 1, "epoch": 19, "next": "0x1111111111111111111111111111111111111111 (sentinel, walk complete)"}
+  ],
+  "max_multiplier": {
+    "formula": "M = 1 + B/S with staking scale S and Vote Boost scale B",
+    "S": 4,
+    "B": 6,
+    "M": 2.5,
+    "note": "Identical scales to the 2026-11-07T08:44Z record (block 26361862): epoch 19 config unchanged. Base 13.01% x 2.5 = 32.525% ~= the site's stYFIx card estimate 32.52% and stYFI range top 32.52%."
+  }
+}

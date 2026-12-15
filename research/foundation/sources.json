@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "example_vault": {
+    "chain_id": 1,
+    "address": "0xbe53a109b494e5c9f97b9cd39fe969be68bf6204"
+  },
+  "repositories": {
+    "kong": {
+      "ref": "main",
+      "paths": [
+        "README.md",
+        "LICENSE",
+        "packages/ingest/db.ts",
+        "packages/ingest/abis/yearn/3/vault/snapshot/hook.ts",
+        "packages/web/app/api/rest/list/db.ts",
+        "packages/web/app/api/rest/list/vaults/route.ts",
+        "packages/web/app/api/rest/snapshot/[chainId]/[address]/route.ts",
+        "packages/web/app/api/rest/reports/[chainId]/[address]/route.ts",
+        "packages/web/app/api/rest/timeseries/labels.ts",
+        "packages/web/app/api/rest/timeseries/[segment]/[chainId]/[address]/route.ts",
+        "packages/web/app/api/rest/tvl/route.ts",
+        "packages/web/app/api/rest/tvl/aggregate.ts",
+        "packages/web/app/api/rest/tvl/db.ts",
+        "packages/web/app/api/gql/resolvers/guards.ts",
+        "packages/web/app/api/gql/resolvers/vaultReports.ts",
+        "packages/web/app/api/gql/resolvers/timeseries.ts",
+        "packages/ingest/abis/yearn/lib/apy.ts"
+      ],
+      "commit": "4738975b80dd6a2ed73258c86aab280dfa9d9d0c"
+    },
+    "governance-apps": {
+      "ref": "master",
+      "paths": [
+        "docs/shared/schemas/global-data-schema.md",
+        "docs/apps/styfi/vote-boost-apr.md",
+        "lib/clients/styfi/deployment.ts",
+        "lib/clients/styfi/apr-onchain.ts"
+      ],
+      "commit": "2b7f39e37364ad541941d0e387492201e79f9c3c"
+    },
+    "stYFI": {
+      "ref": "master",
+      "paths": [
+        "deployment.json",
+        "contracts/StakedYFI.vy",
+        "contracts/DelegatedStakedYFI.vy"
+      ],
+      "commit": "001dda500be30e16d0837f8e7e05a75c8fe9710f"
+    },
+    "yearn-vaults-v3": {
+      "ref": "master",
+      "paths": [
+        "README.md",
+        "LICENSE",
+        "contracts/VaultV3.vy"
+      ],
+      "commit": "f449264ff4f8bebe9a6bf72e43095304fdf101b8"
+    },
+    "tokenized-strategy": {
+      "ref": "master",
+      "paths": [
+        "README.md",
+        "LICENSE",
+        "src/TokenizedStrategy.sol"
+      ],
+      "commit": "cc39bcddfac8ff0c94cae54d7f22b983f82ff480"
+    },
+    "yearn.fi": {
+      "ref": "main",
+      "paths": [
+        "apps/yearn/src/components/pages/vaults/utils/apy.ts",
+        "apps/yearn/src/components/pages/vaults/domain/kongVaultSelectors.ts",
+        "apps/yearn/src/components/pages/vaults/hooks/useVaultApyData.ts",
+        "apps/yearn/src/components/pages/vaults/components/table/apyDisplayConfig.tsx"
+      ],
+      "commit": "5f4171c275da8005225e471d7a7c7acd2a8abb7d"
+    },
+    "yearn-yvusd-apr-service": {
+      "ref": "main",
+      "paths": [
+        "README.md",
+        "lib/apr-engine.ts"
+      ],
+      "commit": "536cc30581c96204059e4a8227ee0e1c1df13964"
+    },
+    "yearn-devdocs": {
+      "ref": "master",
+      "paths": [
+        "docs/contributing/governance/styfi.md",
+        "docs/developers/addresses/styfi-contracts.md",
+        "docs/developers/addresses/yvusd-contracts.md",
+        "docs/developers/data-services/yearn-data.md",
+        "docs/developers/data-services/metrics/lifetime-earnings.md",
+        "docs/developers/yvusd/api.md",
+        "docs/developers/yvusd/locked-yvusd.md",
+        "docs/developers/v3/yield_accrual.md"
+      ],
+      "commit": "5147c9cda6d7ace72997b51bdd4661ec8aa23c4f"
+    },
+    "yearn-metrics": {
+      "ref": "main",
+      "paths": [
+        "README.md",
+        "docs/earnings-and-fees.md",
+        "docs/earnings-pricing.md",
+        "docs/hosted-api.md"
+      ],
+      "commit": "0108ed6ec7279c917ff9f29dfac234319f5c1c29"
+    },
+    "ydaemon": {
+      "ref": "main",
+      "paths": [
+        "external/vaults/route.vaults.go"
+      ],
+      "commit": "55467cd324935139a3df111f40df55abe5c770ca"
+    },
+    "yearn-security": {
+      "ref": "master",
+      "paths": [
+        "README.md"
+      ],
+      "commit": "860ba21d9201da35a834b03bf113f5b6fcc7925a"
+    }
+  },
+  "http": [
+    {
+      "id": "docs-manifest",
+      "url": "https://docs.yearn.fi/ai/manifest.json"
+    },
+    {
+      "id": "docs-corpus",
+      "url": "https://docs.yearn.fi/ai/docs.jsonl",
+      "kind": "jsonl"
+    },
+    {
+      "id": "kong-list",
+      "url": "https://kong.yearn.fi/api/rest/list/vaults?origin=yearn"
+    },
+    {
+      "id": "kong-tvl",
+      "url": "https://kong.yearn.fi/api/rest/tvl"
+    },
+    {
+      "id": "usdc-snapshot",
+      "url": "https://kong.yearn.fi/api/rest/snapshot/1/0xbe53a109b494e5c9f97b9cd39fe969be68bf6204"
+    },
+    {
+      "id": "usdc-reports-rest",
+      "url": "https://kong.yearn.fi/api/rest/reports/1/0xbe53a109b494e5c9f97b9cd39fe969be68bf6204"
+    },
+    {
+      "id": "usdc-pps-rest",
+      "url": "https://kong.yearn.fi/api/rest/timeseries/pps/1/0xbe53a109b494e5c9f97b9cd39fe969be68bf6204?components=raw"
+    },
+    {
+      "id": "usdc-apy-rest",
+      "url": "https://kong.yearn.fi/api/rest/timeseries/apy-historical/1/0xbe53a109b494e5c9f97b9cd39fe969be68bf6204?components=weeklyNet&components=monthlyNet"
+    },
+    {
+      "id": "styfi-global",
+      "url": "https://styfi.yearn.fi/api/global-data"
+    },
+    {
+      "id": "yvusd-health",
+      "url": "https://yvusd-api.yearn.fi/api/health"
+    },
+    {
+      "id": "yvusd-aprs",
+      "url": "https://yvusd-api.yearn.fi/api/aprs"
+    },
+    {
+      "id": "ydaemon-default-page",
+      "url": "https://ydaemon.yearn.fi/1/vaults/all"
+    }
+  ],
+  "graphql": [
+    {
+      "id": "kong-schema",
+      "query": "schema.graphql"
+    },
+    {
+      "id": "usdc-graphql",
+      "query": "usdc.graphql"
+    },
+    {
+      "id": "usdc-pps-graphql",
+      "query": "pps.graphql"
+    }
+  ]
+}

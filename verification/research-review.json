@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-11-01T06:18:54.659814+00:00",
+  "local_links_checked": 84,
+  "canonical_doc_links_checked": 21,
+  "link_failures": [],
+  "graphql_pagination": {
+    "passed": true,
+    "page_size": 2,
+    "offsets": [
+      0,
+      2
+    ],
+    "distinct_identities": 4,
+    "evidence_directory": "research/foundation/snapshots/2026-11-01-query-check"
+  },
+  "example_claim_hashes_match": true,
+  "tampered_evidence_rejected": true,
+  "existing_snapshot_overwrite_rejected": true,
+  "offline_replay_command": "make research-check",
+  "project_checks_command": "make check",
+  "saved_verification_artifact": "research/foundation/data/2026-11-01-complete/verification.json"
+}

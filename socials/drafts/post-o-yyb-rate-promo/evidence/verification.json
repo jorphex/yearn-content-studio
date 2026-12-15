@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-11-28T07:37:27.179Z",
+  "vault": "0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+  "chainId": 1,
+  "ui": {
+    "url": "https://yearn.fi/vaults/1/0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+    "retrievedAt": "2026-11-28T07:37:26.467Z",
+    "estimatedPercent": 46.7,
+    "history30dPercent": 37.8,
+    "evidence": [
+      {
+        "file": "yearn.txt",
+        "sha256": "bb4c9f738d449f52d0a594c9cad19c27a33284296115ab6f7973a360b3306d1f"
+      },
+      {
+        "file": "yearn.png",
+        "sha256": "3435eb90f576bb845a336b47401448e23f590d3e49bba0f2eb536cc662f35dee"
+      }
+    ]
+  },
+  "api": {
+    "url": "https://kong.yearn.fi/api/rest/snapshot/1/0x1f6f16945e395593d8050d6cc33e4328a515b648?capture=1795851444438",
+    "retrievedAt": "2026-11-28T07:37:24.816Z",
+    "vault": "0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+    "asset": {
+      "name": "Yearn YB Token",
+      "symbol": "yYB",
+      "address": "0x22222222aEA0076fCA927a3f44dc0B4FdF9479D6",
+      "chainId": 1,
+      "decimals": "18"
+    },
+    "apiVersion": "3.0.4",
+    "estimatedApy": 0.46733726628413685,
+    "thirtyDayApy": 0.3784328727788322,
+    "thirtyDayReturn": 0.026712255567578058,
+    "startPps": "1395695038140252672",
+    "endPps": "1432977200693455616",
+    "block": "26512097",
+    "blockTime": "2026-11-28T07:01:47.000Z",
+    "evidence": {
+      "file": "kong.json",
+      "sha256": "695f37a1f011ecd0cea1ce62fa05f033713ceaccad6c829e015ef435a92f80a8"
+    }
+  },
+  "artwork": {
+    "url": "https://token-assets-one.vercel.app/api/tokens/1/0x22222222aea0076fca927a3f44dc0b4fdf9479d6/logo.svg",
+    "uiIcon": "https://token-assets-one.vercel.app/api/tokens/1/0x22222222aea0076fca927a3f44dc0b4fdf9479d6/logo-128.png",
+    "projectPath": "assets/public/tokens/yyb-token-official.svg",
+    "sha256": "579d612dafe88eada7564b4f25beaf50e58e907e64b7a539a83a832278e3927b"
+  },
+  "rateAgreesAtOneDecimal": true,
+  "historyAgreesAtOneDecimal": true,
+  "onchain": {
+    "rpc": "https://eth.drpc.org",
+    "block": "26512097",
+    "assetResult": "0x00000000000000000000000022222222aea0076fca927a3f44dc0b4fdf9479d6",
+    "ppsResult": "0x00000000000000000000000000000000000000000000000013e2f52bfa912b35",
+    "scope": "Same-block ERC-4626 asset and pricePerShare"
+  },
+  "refreshDue": "2026-11-28T08:01:47+00:00"
+}

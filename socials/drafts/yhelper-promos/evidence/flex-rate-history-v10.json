@@ -1,0 +1,156 @@
+{
+  "page": "https://yhelper.app/flex?market=0x8ee72c388aa73096338ee18cd46a39d98b8983c9&days=7",
+  "api": "https://yhelper.app/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/history?days=7&interval=day",
+  "checkedAt": "2026-11-28T11:40:08.933119+00:00",
+  "response": {
+    "scope": {
+      "chain_id": 1,
+      "network": "ethereum",
+      "source": "ethereum_archive_rpc"
+    },
+    "market_address": "0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+    "filters": {
+      "days": 7,
+      "interval": "day"
+    },
+    "freshness": {
+      "data_state": "ready",
+      "indexed_through": "2026-11-28T11:00:11+00:00",
+      "age_seconds": 2397,
+      "stale_after_seconds": 7200,
+      "block_number": 26513288,
+      "reconciliation_verdict": "ok",
+      "reconciliation_checked_at": "2026-11-28T11:39:14.535981+00:00"
+    },
+    "coverage": {
+      "requested_start": "2026-11-21T11:40:08.854601+00:00",
+      "first_point_at": "2026-11-21T00:00:00+00:00",
+      "latest_point_at": "2026-11-28T00:00:00+00:00",
+      "points": 8,
+      "expected_points": 8,
+      "coverage_ratio": 1.0
+    },
+    "points": [
+      {
+        "sampled_at": "2026-11-21T00:00:00+00:00",
+        "block_number": 26466626,
+        "block_time": "2026-11-21T23:00:11+00:00",
+        "collateral_usd": 510216.75717434695,
+        "debt_usd": 437481.0718641094,
+        "deposits_usd": 607350.3250357618,
+        "idle_liquidity_usd": 170221.88603013966,
+        "utilization": 0.7203109207825809,
+        "lender_apr": 0.03724882366194124,
+        "average_borrow_rate": 0.051712,
+        "collateral_price_in_borrow_token": 1.04111
+      },
+      {
+        "sampled_at": "2026-11-22T00:00:00+00:00",
+        "block_number": 26473806,
+        "block_time": "2026-11-22T23:00:11+00:00",
+        "collateral_usd": 510288.88151947106,
+        "debt_usd": 437534.30083319615,
+        "deposits_usd": 607338.1763284421,
+        "idle_liquidity_usd": 170218.48111573103,
+        "utilization": 0.7204129723546017,
+        "lender_apr": 0.03724882366194124,
+        "average_borrow_rate": 0.051704,
+        "collateral_price_in_borrow_token": 1.041278
+      },
+      {
+        "sampled_at": "2026-11-23T00:00:00+00:00",
+        "block_number": 26480982,
+        "block_time": "2026-11-23T23:00:11+00:00",
+        "collateral_usd": 510449.7030330888,
+        "debt_usd": 437640.0472785646,
+        "deposits_usd": 607398.9198650408,
+        "idle_liquidity_usd": 170235.50568777413,
+        "utilization": 0.7205150239249762,
+        "lender_apr": 0.03724882366194124,
+        "average_borrow_rate": 0.051697,
+        "collateral_price_in_borrow_token": 1.041502
+      },
+      {
+        "sampled_at": "2026-11-24T00:00:00+00:00",
+        "block_number": 26488169,
+        "block_time": "2026-11-24T23:00:11+00:00",
+        "collateral_usd": 510538.7516017967,
+        "debt_usd": 437660.3090329112,
+        "deposits_usd": 437369.9543688033,
+        "idle_liquidity_usd": 1.99968936e-06,
+        "utilization": 1.0,
+        "lender_apr": 0.051724491584555006,
+        "average_borrow_rate": 0.05169,
+        "collateral_price_in_borrow_token": 1.041783
+      },
+      {
+        "sampled_at": "2026-11-25T00:00:00+00:00",
+        "block_number": 26495343,
+        "block_time": "2026-11-25T23:00:11+00:00",
+        "collateral_usd": 510706.3825151157,
+        "debt_usd": 437736.1758455608,
+        "deposits_usd": 437383.82989890326,
+        "idle_liquidity_usd": 1.9997528e-06,
+        "utilization": 1.0,
+        "lender_apr": 0.051724491584555006,
+        "average_borrow_rate": 0.051682,
+        "collateral_price_in_borrow_token": 1.042092
+      },
+      {
+        "sampled_at": "2026-11-26T00:00:00+00:00",
+        "block_number": 26502519,
+        "block_time": "2026-11-26T23:00:11+00:00",
+        "collateral_usd": 507844.5594126516,
+        "debt_usd": 435091.26794134505,
+        "deposits_usd": 437381.0477938769,
+        "idle_liquidity_usd": 2703.9018572408722,
+        "utilization": 0.9947647940758262,
+        "lender_apr": 0.05140896991883353,
+        "average_borrow_rate": 0.051679,
+        "collateral_price_in_borrow_token": 1.042393
+      },
+      {
+        "sampled_at": "2026-11-27T00:00:00+00:00",
+        "block_number": 26509697,
+        "block_time": "2026-11-27T23:00:11+00:00",
+        "collateral_usd": 507189.1070466936,
+        "debt_usd": 435037.3869512482,
+        "deposits_usd": 437400.32568200753,
+        "idle_liquidity_usd": 2838.8894858375133,
+        "utilization": 0.9945977664120964,
+        "lender_apr": 0.05137382313073697,
+        "average_borrow_rate": 0.051652,
+        "collateral_price_in_borrow_token": 1.04269
+      },
+      {
+        "sampled_at": "2026-11-28T00:00:00+00:00",
+        "block_number": 26513288,
+        "block_time": "2026-11-28T11:00:11+00:00",
+        "collateral_usd": 507253.3149734011,
+        "debt_usd": 435068.16904214735,
+        "deposits_usd": 437649.31038987404,
+        "idle_liquidity_usd": 2838.8894858375133,
+        "utilization": 0.9941022611336293,
+        "lender_apr": 0.05134459585666039,
+        "average_borrow_rate": 0.051649,
+        "collateral_price_in_borrow_token": 1.042822
+      }
+    ]
+  },
+  "display": {
+    "points": [
+      0.03724882366194124,
+      0.03724882366194124,
+      0.03724882366194124,
+      0.051724491584555006,
+      0.051724491584555006,
+      0.05140896991883353,
+      0.05137382313073697,
+      0.05134459585666039
+    ],
+    "firstDate": "Nov 21",
+    "lastDate": "Nov 28",
+    "lastApr": "5.13%"
+  },
+  "scope": "Daily expected lender APR samples. The final date uses the latest indexed snapshot for that UTC day."
+}

@@ -1,0 +1,46 @@
+{
+  "page": "https://yhelper.app/styfi",
+  "api": "https://yhelper.app/api/styfi",
+  "checkedAt": "2026-11-28T11:40:08.933119+00:00",
+  "summary": {
+    "observed_at": "2026-11-28T11:38:34.925037+00:00",
+    "reward_epoch": 21,
+    "yfi_total_supply": 36666.0,
+    "styfi_staked": 1479.8067931128453,
+    "styfi_supply": 1479.8067931128453,
+    "styfix_staked": 416.1530004657737,
+    "styfix_supply": 416.1530004657737,
+    "liquid_lockers_staked": 518.9577226297505,
+    "migrated_yfi": 924.8970451114109,
+    "combined_staked": 2923.6615608540064,
+    "staked_share_supply": 0.07973767416282132,
+    "net_flow_24h": 3.324726686955662,
+    "net_flow_7d": 3.55895202323355,
+    "snapshots_count": 2852,
+    "first_snapshot_at": "2026-10-29T11:21:26.880615+00:00",
+    "latest_snapshot_at": "2026-11-28T11:38:34.925037+00:00"
+  },
+  "latestSnapshot": {
+    "observed_at": "2026-11-28T11:38:34.925037+00:00",
+    "reward_epoch": 21,
+    "styfi_staked": 1479.8067931128453,
+    "styfix_staked": 416.1530004657737,
+    "liquid_lockers_staked": 518.9577226297505,
+    "migrated_yfi": 924.8970451114109,
+    "combined_staked": 2923.6615608540064,
+    "staked_share_supply": 0.07973767416282132
+  },
+  "freshness": {
+    "latest_snapshot_at": "2026-11-28T11:38:34.925037+00:00",
+    "latest_snapshot_age_seconds": 93,
+    "snapshots_count": 2852,
+    "first_snapshot_at": "2026-10-29T11:21:26.880615+00:00"
+  },
+  "display": {
+    "tracked": "2,923.66",
+    "share": "7.97%",
+    "shareRatio": 0.07973767416282132,
+    "observedAt": "Nov 28, 2026 \u00b7 11:38 UTC"
+  },
+  "scope": "Tracked total equals stYFI stake plus liquid locker capacity plus migrated veYFI. stYFIx is included within stYFI."
+}

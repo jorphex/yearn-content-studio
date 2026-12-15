@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "movie": "video/output/yyb-rate-promo-v2/yearn-yyb-rate-promo-v2.mp4",
+  "sha256": "053accab37c8526da387fad8914d40f03be932fe5b77c0c33e05b077e7d43d14",
+  "rateLabelVisibleFrames": 120,
+  "brandMarkVisibleFrames": 120,
+  "minimumBrightLogoPixels": 3656,
+  "minimumBrightRateLabelPixels": 1252,
+  "closingTokenTealPixels": 14608,
+  "coinMovingTransitions": 97,
+  "lastDetectedCoinMotionFrame": 97,
+  "motionThreshold": "16 or more pixels change by 12 grayscale levels in the 376 pixel coin region from y=564 scaled to 270 × 94",
+  "closingHoldSeconds": 0.6666666666666666,
+  "openingCaption": "Auto-compound yYB",
+  "captionFlipFrames": [
+    86,
+    100
+  ],
+  "closingCaption": "Only on Yearn",
+  "referenceFrameCropsMatched": 7,
+  "rateRecheck": {
+    "checkedAt": "2026-11-28T07:43:53.634181+00:00",
+    "estimatedPercent": 46.7,
+    "block": 26512097,
+    "source": "https://kong.yearn.fi/api/rest/snapshot/1/0x1f6f16945e395593d8050d6cc33e4328a515b648?capture=1795851833634"
+  },
+  "releaseHashesVerified": 182
+}

@@ -1,0 +1,134 @@
+Ecosystem
+Resources
+All services operational
+Vaults
+Portfolio
+Connect wallet
+Home
+>
+Vaults
+>
+USDS-1
+USDS-1
+Ethereum
+Stablecoin
+Single Asset
+Allocator
+EST. APY
+7.77%
+30 DAY APY
+4.57%
+TVL
+$27.6M
+Performance
+Vault Info
+Strategies
+Risk
+More Info
+YOUR DEPOSITS
+$0.00
+Deposit
+Withdraw
+My Info
+Deposit
+30-Day APY
+Performance
+TVL
+Chart timeframe
+30D
+90D
+1Y
+ALL
+
+LOADING CHARTS
+
+Vault Info
+
+Multi strategy USDS vault. Multi strategy vaults are (wait for it) vaults that contain multiple strategies. Multi strategy vaults give the vault creator flexibility to balance risk and opportunity across multiple different strategies.
+
+Addresses:
+Addresses
+Chain:
+Ethereum
+Asset Type:
+Stablecoin
+Vault Type:
+Single Asset | Allocator
+Fees:
+0% Management Fee | 10% Performance Fee
+Strategies
+allocation %
+Spark USDS Compounder
+Grove USDS Compounder
+
+Strategy
+
+Allocation %
+
+Amount
+
+APY
+
+Spark USDS Compounder
+
+68.7%
+
+$19.0M
+
+8.98%
+Grove USDS Compounder
+
+31.3%
+
+$8.65M
+
+8.01%
+Show Unallocated Strategies(2)
+Risk
+
+Overall Risk Score
+
+1
+
+/ 5
+This risk score determines what strategies can be added to this vault. Only strategies with overall risk score values equal or lower to the vault risk score are allowed. The strategy risk scores are calculated based on multiple factors including the strategy's complexity, exposure to potential losses, and reliance on external protocols. A score of 1 represents the highest security, while 5 indicates the lowest.
+More Info
+
+Vault Contract Address
+
+0x1828...47E8
+
+Token Contract Address
+
+0xdC03...384F
+
+Staking Contract Address
+
+0xd57a...7B15
+
+Current Price Per Share
+
+1.1195994347089435
+
+Deployed on
+
+October 8, 2024
+
+User Documentation
+
+View Documentation
+
+Developer Documentation
+
+View Documentation
+
+Powerglove Analytics Page
+
+View Page
+
+Vault Snapshot Data
+
+View API Data
+👋 Welcome to Yearn's new vaults site.
+Take a tour
+Dismiss

@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "composition": "YHelperStaking",
+  "checks": [
+    {
+      "name": "Render report PASS with sample stills",
+      "result": "PASS"
+    },
+    {
+      "name": "Frame-driven sources, single brand symbol, unmodified presskit mark",
+      "result": "PASS"
+    },
+    {
+      "name": "Native MP4 playback and seeking",
+      "result": "PASS",
+      "metadata": {
+        "width": 1080,
+        "height": 1080,
+        "duration": 8
+      },
+      "played": {
+        "time": 0.744869,
+        "frames": 27,
+        "error": null
+      }
+    },
+    {
+      "name": "Dark canvas, official blue elements, cream text and white symbol present",
+      "result": "PASS",
+      "pixels": {
+        "background": 1066366,
+        "blue": 18244,
+        "cream": 23827,
+        "white": 1834
+      }
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "completedAt": "2026-11-28T12:36:16.011Z"
+}

@@ -1,0 +1,96 @@
+/* ============================================================
+   yearn brand tokens · Twitter thread images
+   Same canvas/pipeline as localllm: 1600x900 CSS px @2x.
+   Brand: warm near-black, cream text, Yearn blue accent,
+   Aeonik display + AeonikMono for numbers, grain + soft glow.
+   ============================================================ */
+
+@font-face {
+  font-family: "Aeonik";
+  src: url("assets/Aeonik-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Aeonik";
+  src: url("assets/Aeonik-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "AeonikMono";
+  src: url("assets/AeonikMono-Bold.woff2") format("woff2");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "AeonikMono";
+  src: url("assets/AeonikMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+}
+
+:root {
+  /* color */
+  --bg: #0A0D13;
+  --ink: #F5F1E8;         /* cream */
+  --ink-dim: #8B94A4;     /* muted */
+  --steel: #606876;       /* dim / losing series */
+  --line: #23262E;
+  --accent: #3E8BFF;      /* Yearn blue: primary accent + winning series */
+  --drop: #C26052;        /* reserved: regressions / worse-than; max two hues per image */
+
+  /* type */
+  --font-display: "Aeonik", sans-serif;      /* 700 headlines, 400 subline/labels */
+  --font-mono: "AeonikMono", monospace;      /* numbers, strip, labels, footers */
+
+  /* geometry */
+  --gutter: 88px;
+  --rule: 1px solid var(--line);
+}
+
+/* base */
+* { margin: 0; box-sizing: border-box; }
+body {
+  width: 1600px; height: 900px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-display);
+  overflow: hidden;
+  position: relative;
+}
+/* soft blue glow, bottom center — Yearn signature */
+.glow {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 55% 45% at 50% 108%,
+    rgba(18, 46, 94, 0.55), transparent 70%);
+}
+/* film grain — SVG turbulence tile, very low alpha */
+.grain {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0.05;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* logo mark, top right */
+.mark {
+  position: absolute; top: 56px; right: 64px; width: 54px;
+  opacity: 0.85;
+}
+/* content layer */
+.layer {
+  position: relative; z-index: 2;
+  height: 900px; padding: 40px var(--gutter);
+  display: flex; flex-direction: column;
+}
+.context {
+  font-family: var(--font-mono); font-size: 38px; font-weight: 400;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-dim);
+}
+.headline { margin-top: 16px; font-weight: 700; font-size: 88px; line-height: 1.08; }
+.headline .num { color: var(--accent); }
+.subline { margin-top: 12px; font-weight: 400; font-size: 38px; color: var(--ink-dim); }
+.footer {
+  margin-top: auto;
+  font-family: var(--font-mono); font-size: 34px; color: var(--steel);
+}
+/* chart text (used by chart.js SVG) */
+.group-label { font-family: var(--font-mono); font-size: 34px; font-weight: 700; letter-spacing: 0.05em; fill: var(--ink-dim); text-transform: uppercase; }
+.bar-label { font-family: var(--font-mono); font-size: 38px; font-weight: 400; fill: var(--ink); }
+.value { font-family: var(--font-mono); font-size: 40px; font-weight: 700; fill: var(--ink-dim); }
+.value.best { fill: var(--accent); }
+.delta { font-family: var(--font-mono); font-size: 38px; font-weight: 700; fill: var(--accent); }

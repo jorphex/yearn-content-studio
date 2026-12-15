@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "composition": "YybRatePromo",
+  "checks": [
+    {
+      "name": "Render report PASS with sample stills",
+      "result": "PASS"
+    },
+    {
+      "name": "Frame-driven sources, single brand symbol, unmodified presskit mark",
+      "result": "PASS"
+    },
+    {
+      "name": "Native MP4 playback and seeking",
+      "result": "PASS",
+      "metadata": {
+        "width": 1080,
+        "height": 1080,
+        "duration": 4.011
+      },
+      "played": {
+        "time": 0.760065,
+        "frames": 28,
+        "error": null
+      }
+    },
+    {
+      "name": "Dark canvas, official blue elements, cream text and white symbol present",
+      "result": "PASS",
+      "pixels": {
+        "background": 849181,
+        "blue": 37712,
+        "cream": 13436,
+        "white": 3577
+      }
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "completedAt": "2026-11-28T07:44:22.789Z"
+}

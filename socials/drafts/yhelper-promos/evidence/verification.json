@@ -1,0 +1,344 @@
+{
+  "checkedAt": "2026-11-28T08:32:15.046790+00:00",
+  "captureManifest": "assets/references/yhelper-2026-11-28/manifest.json",
+  "artwork": [
+    {
+      "capture": "assets/references/yhelper-2026-11-28/05-vault-reports.png",
+      "sha256": "033e3795394342c7f6e18d4e275f300127f3b0a031c603b24f35ae0526e34924",
+      "renderAsset": "assets/public/yhelper/harvest-feed.jpg",
+      "renderAssetSha256": "3503b447bec91881e9fdd612b5d8cb66e0584c1b3e06b27158888b7e9846bd9f"
+    },
+    {
+      "capture": "assets/references/yhelper-2026-11-28/02-flex-markets.png",
+      "sha256": "5f0254c8a70b569a7e9ceaad96f8ee3db9eadf673a261ac72be0c55959c1aade",
+      "renderAsset": "assets/public/yhelper/flex-markets.jpg",
+      "renderAssetSha256": "838bca5fb7dba31ff720f07a22c43bdb06570c2ca09a14632a5bbed92974df1a"
+    },
+    {
+      "capture": "assets/references/yhelper-2026-11-28/09-styfi-activity.png",
+      "sha256": "392ed21ce59e3b89b72329c269f433098cf33f9f0cba627871f3075b4e7a121c",
+      "renderAsset": "assets/public/yhelper/styfi-activity.jpg",
+      "renderAssetSha256": "73cfd0c857ac541dcbb5ce0327fd93ffba3ab6f83a8f3cc12baad4d5b204152d"
+    }
+  ],
+  "harvest": {
+    "page": "https://yhelper.app/reports",
+    "api": "https://yhelper.app/api/reports?days=90&limit=10&meaningful_only=true&vault_address=0x696d02db93291651ed510704c9b286841d506987",
+    "row": {
+      "chain_id": 1,
+      "chain_label": "Ethereum",
+      "block_time": "2026-11-28T06:46:59+00:00",
+      "tx_hash": "0xb42314db3e02e8179ebe52cf57a1592fc194202732382a25cf245e8e09a4095e",
+      "log_index": 101,
+      "vault_address": "0x696d02db93291651ed510704c9b286841d506987",
+      "vault_symbol": "yvUSD",
+      "token_symbol": "USDC",
+      "token_decimals": 6,
+      "vault_version": "3.0.4",
+      "strategy_address": "0xd362efc75ef1879f37a900823495f402cfdb0986",
+      "strategy_name": null,
+      "gain": "156388165",
+      "loss": "0",
+      "debt_after": "904344286109",
+      "fee_assets": "15638816",
+      "refund_assets": "0",
+      "report_type": "realized_result"
+    },
+    "receiptUrl": "https://etherscan.io/tx/0xb42314db3e02e8179ebe52cf57a1592fc194202732382a25cf245e8e09a4095e",
+    "rpc": "https://eth.drpc.org",
+    "matchedLog": {
+      "address": "0x696d02db93291651ed510704c9b286841d506987",
+      "topics": [
+        "0x7f2ad1d3ba35276f35ef140f83e3e0f17b23064fd710113d3f7a5ab30d267811",
+        "0x000000000000000000000000d362efc75ef1879f37a900823495f402cfdb0986"
+      ],
+      "data": "0x0000000000000000000000000000000000000000000000000000000009524b450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000d28f1eb39d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000eea1200000000000000000000000000000000000000000000000000000000000000000",
+      "blockNumber": "0x1948a97",
+      "transactionHash": "0xb42314db3e02e8179ebe52cf57a1592fc194202732382a25cf245e8e09a4095e",
+      "transactionIndex": "0x39",
+      "blockHash": "0x1b91f851c52822f0b712ce7a066b5d8a8855a825c8c875607c2b08fe53b18514",
+      "blockTimestamp": "0x6b0a78e3",
+      "logIndex": "0x65",
+      "removed": false
+    },
+    "blockNumber": 26512023,
+    "metricScope": "One strategy result in vault asset units.",
+    "display": {
+      "gain": "156.39",
+      "loss": "0.00",
+      "fee_assets": "15.64"
+    },
+    "reportHistory": [
+      {
+        "row": {
+          "chain_id": 1,
+          "chain_label": "Ethereum",
+          "block_time": "2026-11-28T06:46:59+00:00",
+          "tx_hash": "0xb42314db3e02e8179ebe52cf57a1592fc194202732382a25cf245e8e09a4095e",
+          "log_index": 101,
+          "vault_address": "0x696d02db93291651ed510704c9b286841d506987",
+          "vault_symbol": "yvUSD",
+          "token_symbol": "USDC",
+          "token_decimals": 6,
+          "vault_version": "3.0.4",
+          "strategy_address": "0xd362efc75ef1879f37a900823495f402cfdb0986",
+          "strategy_name": null,
+          "gain": "156388165",
+          "loss": "0",
+          "debt_after": "904344286109",
+          "fee_assets": "15638816",
+          "refund_assets": "0",
+          "report_type": "realized_result"
+        },
+        "matchedLog": {
+          "address": "0x696d02db93291651ed510704c9b286841d506987",
+          "topics": [
+            "0x7f2ad1d3ba35276f35ef140f83e3e0f17b23064fd710113d3f7a5ab30d267811",
+            "0x000000000000000000000000d362efc75ef1879f37a900823495f402cfdb0986"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000000000009524b450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000d28f1eb39d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000eea1200000000000000000000000000000000000000000000000000000000000000000",
+          "blockNumber": "0x1948a97",
+          "transactionHash": "0xb42314db3e02e8179ebe52cf57a1592fc194202732382a25cf245e8e09a4095e",
+          "transactionIndex": "0x39",
+          "blockHash": "0x1b91f851c52822f0b712ce7a066b5d8a8855a825c8c875607c2b08fe53b18514",
+          "blockTimestamp": "0x6b0a78e3",
+          "logIndex": "0x65",
+          "removed": false
+        },
+        "receiptUrl": "https://etherscan.io/tx/0xb42314db3e02e8179ebe52cf57a1592fc194202732382a25cf245e8e09a4095e"
+      },
+      {
+        "row": {
+          "chain_id": 1,
+          "chain_label": "Ethereum",
+          "block_time": "2026-11-26T19:02:11+00:00",
+          "tx_hash": "0x967666456c3f4349603fa9cc160271eba5d0c1cce9cc2176b95c2b325048c5b6",
+          "log_index": 487,
+          "vault_address": "0x696d02db93291651ed510704c9b286841d506987",
+          "vault_symbol": "yvUSD",
+          "token_symbol": "USDC",
+          "token_decimals": 6,
+          "vault_version": "3.0.4",
+          "strategy_address": "0x2df6c1602528de8b8a5c72baf6e70295b3a64142",
+          "strategy_name": null,
+          "gain": "18132247",
+          "loss": "0",
+          "debt_after": "584633816008",
+          "fee_assets": "1813224",
+          "refund_assets": "0",
+          "report_type": "realized_result"
+        },
+        "matchedLog": {
+          "address": "0x696d02db93291651ed510704c9b286841d506987",
+          "topics": [
+            "0x7f2ad1d3ba35276f35ef140f83e3e0f17b23064fd710113d3f7a5ab30d267811",
+            "0x0000000000000000000000002df6c1602528de8b8a5c72baf6e70295b3a64142"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000000000000000114ad170000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000881ee413c8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001baae80000000000000000000000000000000000000000000000000000000000000000",
+          "blockNumber": "0x19460d3",
+          "transactionHash": "0x967666456c3f4349603fa9cc160271eba5d0c1cce9cc2176b95c2b325048c5b6",
+          "transactionIndex": "0x30",
+          "blockHash": "0xef71d9f54562adaed0e1bd930c35568ea82394d64ee9f83adf785cb318849556",
+          "blockTimestamp": "0x6b088233",
+          "logIndex": "0x1e7",
+          "removed": false
+        },
+        "receiptUrl": "https://etherscan.io/tx/0x967666456c3f4349603fa9cc160271eba5d0c1cce9cc2176b95c2b325048c5b6"
+      },
+      {
+        "row": {
+          "chain_id": 1,
+          "chain_label": "Ethereum",
+          "block_time": "2026-11-26T03:47:23+00:00",
+          "tx_hash": "0xefd63794bd7b42f81d58ec26563869bb4849e51acb779cc2dd5606f7ad4a0057",
+          "log_index": 23,
+          "vault_address": "0x696d02db93291651ed510704c9b286841d506987",
+          "vault_symbol": "yvUSD",
+          "token_symbol": "USDC",
+          "token_decimals": 6,
+          "vault_version": "3.0.4",
+          "strategy_address": "0x62ebe2ca290db3b649c390847f8204196771b438",
+          "strategy_name": null,
+          "gain": "1142438309",
+          "loss": "0",
+          "debt_after": "417404728720",
+          "fee_assets": "114243830",
+          "refund_assets": "0",
+          "report_type": "realized_result"
+        },
+        "matchedLog": {
+          "address": "0x696d02db93291651ed510704c9b286841d506987",
+          "topics": [
+            "0x7f2ad1d3ba35276f35ef140f83e3e0f17b23064fd710113d3f7a5ab30d267811",
+            "0x00000000000000000000000062ebe2ca290db3b649c390847f8204196771b438"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000000000000000441839a50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000612f42b59000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006cf38f60000000000000000000000000000000000000000000000000000000000000000",
+          "blockNumber": "0x1944f09",
+          "transactionHash": "0xefd63794bd7b42f81d58ec26563869bb4849e51acb779cc2dd5606f7ad4a0057",
+          "transactionIndex": "0x9",
+          "blockHash": "0xfec283bb247ab112717bbbdc675e6190c8c56e7d50348793f7ed847f9331c318",
+          "blockTimestamp": "0x6b07abcb",
+          "logIndex": "0x17",
+          "removed": false
+        },
+        "receiptUrl": "https://etherscan.io/tx/0xefd63794bd7b42f81d58ec26563869bb4849e51acb779cc2dd5606f7ad4a0057"
+      }
+    ],
+    "reportHistoryScope": "Three dated reports filtered to yvUSD. Reported result is gain minus loss before any separate fee presentation."
+  },
+  "flex": {
+    "page": "https://yhelper.app/flex?market=0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+    "troveApi": "https://yhelper.app/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/trove-health",
+    "capacityApi": "https://yhelper.app/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/redemption-priority",
+    "troveHealth": {
+      "scope": {
+        "chain_id": 1,
+        "network": "ethereum",
+        "source": "flex_ui_api"
+      },
+      "market_address": "0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+      "collateral_token": {
+        "address": "0x696d02db93291651ed510704c9b286841d506987",
+        "symbol": "yvUSD",
+        "decimals": 6
+      },
+      "borrow_token": {
+        "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "symbol": "USDC",
+        "decimals": 6
+      },
+      "metrics": {
+        "active_troves": 9,
+        "total_collateral_raw": "485490769857",
+        "total_collateral": 485490.769857,
+        "total_debt_raw": "435098861577",
+        "total_debt": 435098.861577,
+        "median_ltv": 0.8986516134273277,
+        "maximum_position_ltv": 0.9062703413162199,
+        "minimum_buffer_to_max_ltv": 0.002819658683780099,
+        "near_max_threshold": 0.01,
+        "near_max_troves": 3,
+        "debt_near_max_raw": "104954609122",
+        "debt_near_max": 104954.609122,
+        "debt_near_max_share": 0.24122014188130908,
+        "largest_debt_share": 0.265470490564726
+      },
+      "freshness": {
+        "data_state": "ready",
+        "source_block_number": 26512507,
+        "source_block_time": "2026-11-28T08:23:47+00:00",
+        "source_age_seconds": 507,
+        "fetched_at": "2026-11-28T08:24:01.753450+00:00",
+        "fetched_age_seconds": 492,
+        "stale_after_seconds": 7200,
+        "last_attempted_at": "2026-11-28T08:24:01.753450+00:00",
+        "last_error": null
+      }
+    },
+    "capacity": {
+      "scope": {
+        "chain_id": 1,
+        "network": "ethereum",
+        "source": "flex_ui_api"
+      },
+      "market_address": "0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+      "borrow_token": {
+        "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "symbol": "USDC",
+        "decimals": 6
+      },
+      "rate_scale": {
+        "one_pct_raw": "10000",
+        "unit": "annual_decimal_ratio"
+      },
+      "total_debt_raw": "435095731898",
+      "total_debt": 435095.731898,
+      "idle_liquidity_raw": "2839133339",
+      "idle_liquidity": 2839.133339,
+      "points": [
+        {
+          "annual_interest_rate_raw": "32000",
+          "annual_interest_rate": 0.032,
+          "redeemable_before_raw": "0",
+          "redeemable_before": 0.0
+        },
+        {
+          "annual_interest_rate_raw": "50000",
+          "annual_interest_rate": 0.05,
+          "redeemable_before_raw": "0",
+          "redeemable_before": 0.0
+        },
+        {
+          "annual_interest_rate_raw": "51000",
+          "annual_interest_rate": 0.051,
+          "redeemable_before_raw": "117357400551",
+          "redeemable_before": 117357.400551
+        },
+        {
+          "annual_interest_rate_raw": "52000",
+          "annual_interest_rate": 0.052,
+          "redeemable_before_raw": "328054099802",
+          "redeemable_before": 328054.099802
+        },
+        {
+          "annual_interest_rate_raw": "53000",
+          "annual_interest_rate": 0.053,
+          "redeemable_before_raw": "429354999743",
+          "redeemable_before": 429354.999743
+        },
+        {
+          "annual_interest_rate_raw": "54000",
+          "annual_interest_rate": 0.054,
+          "redeemable_before_raw": "432357889726",
+          "redeemable_before": 432357.889726
+        }
+      ],
+      "source_url": "https://api.flexmeow.com/v1/ui/borrow?chain_id=1&trove_manager=0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+      "freshness": {
+        "data_state": "ready",
+        "source_block_number": 26512507,
+        "source_block_time": "2026-11-28T08:23:47+00:00",
+        "source_age_seconds": 507,
+        "fetched_at": "2026-11-28T08:23:56.131404+00:00",
+        "fetched_age_seconds": 498,
+        "stale_after_seconds": 7200,
+        "last_attempted_at": "2026-11-28T08:23:56.131404+00:00",
+        "last_error": null
+      }
+    },
+    "metricScope": "A dated yvUSD/USDC market example. Capacity is estimated from idle liquidity and redeemable lower-rate debt."
+  },
+  "styfi": {
+    "page": "https://yhelper.app/styfi",
+    "api": "https://yhelper.app/api/styfi",
+    "publicClaimSummary": {
+      "block_time": "2026-11-28T05:27:59+00:00",
+      "product_label": "stYFIx",
+      "action_label": "Claim",
+      "amount_symbol": "yvUSDC-1"
+    },
+    "epoch": {
+      "epoch": 20,
+      "epoch_start": "2026-11-12T00:00:00+00:00",
+      "reward_total": 62762.503237,
+      "reward_styfi": 11560.907849,
+      "reward_styfix": null,
+      "reward_vote_boost": 31495.094191,
+      "is_finalized": true,
+      "reward_veyfi": 12353.309189,
+      "reward_liquid_lockers": 7353.192006
+    },
+    "rewardToken": "yvUSDC-1",
+    "totalMinusComponents": "0.000002",
+    "metricScope": "One public event and historical finalized epoch allocations. The event and epoch are separate views."
+  },
+  "texture": {
+    "repository": "/home/j/projects/yhelper",
+    "commit": "a03721836bd8325bedcec6f19e56bed21871ebc0",
+    "asset": "web/public/social/yhelper-preview-bg-v2.png",
+    "generator": "web/app/lib/ylocker-cycle-image.tsx",
+    "frame": "web/app/lib/social-image-frame.tsx",
+    "renderAsset": "assets/public/yhelper/og-texture.png",
+    "sha256": "f2cf9ee0f34b287289e6889505c98830fc79188ede4a670b84efdaf6abe07e55"
+  }
+}

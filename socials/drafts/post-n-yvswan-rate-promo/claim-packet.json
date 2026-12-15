@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "post-n-yvswan-rate-promo",
+  "audience": "SWAN holders",
+  "lesson": "Show the estimated APY for the SWAN auto-compounding vault.",
+  "status": "checked_for_render",
+  "identity": {
+    "product": "yvSWAN",
+    "chain_id": 1,
+    "contract_address": "0xcE918671E6D9e56E19c5Cbc4DC45655d80C65265",
+    "api_version": "3.1.1"
+  },
+  "claims": [
+    {
+      "id": "estimated-apy",
+      "wording": "468% est. APY",
+      "evidence_status": "api_observation",
+      "raw_value": 4.682881292609502,
+      "display_value": "468%",
+      "units": "decimal annual estimate",
+      "metric_field": "performance.oracle.netAPY",
+      "retrieved_at_utc": "2026-11-27T15:08:56.260Z",
+      "block_number": 26507157,
+      "canonical_url": "https://kong.yearn.fi/api/rest/snapshot/1/0xce918671e6d9e56e19c5cbc4dc45655d80c65265?capture=1795792135852",
+      "local_evidence_path": "evidence/v4/kong.json",
+      "evidence_sha256": "3cf3e1fb1ed0a49ea5ee7f8f7a78297895a9c5600070937f88ecac87dbf08e43",
+      "inputs": [
+        {
+          "source": "https://yearn.fi/vaults/1/0xcE918671E6D9e56E19c5Cbc4DC45655d80C65265",
+          "display_percent": 468,
+          "retrieved_at_utc": "2026-11-27T15:08:58.127Z",
+          "evidence": "evidence/v4/yearn.txt"
+        }
+      ],
+      "rounding": "Use the whole percent shown by Yearn when Kong rounds to the same number.",
+      "verification_artifact": "evidence/v4/verification.json",
+      "limitations": [
+        "The forecast is in SWAN units and can change with strategy conditions. SWAN is a volatile governance token.",
+        "Kong has no 30-day observation. The UI value under 30 Day APY matches the seven-day APY."
+      ],
+      "refresh_due_utc": "2026-11-27T15:31:35+00:00"
+    },
+    {
+      "id": "compounder",
+      "wording": "Auto-compound SWAN on Yearn through the Monolith SWAN Compounder.",
+      "evidence_status": "api_observation",
+      "metric_field": "debts[].currentDebt",
+      "retrieved_at_utc": "2026-11-27T14:53:53.880Z",
+      "observation_time_utc": "2026-11-27T14:01:35.000Z",
+      "block_number": 26507008,
+      "canonical_url": "https://yearn.fi/vaults/1/0xcE918671E6D9e56E19c5Cbc4DC45655d80C65265",
+      "local_evidence_path": "evidence/kong.json",
+      "evidence_sha256": "fbd41ab52be3fa0f29a36fef45be91df49180e5b8a2882784baff72652f1696d",
+      "inputs": [
+        {
+          "name": "Monolith SWAN Compounder",
+          "address": "0x30eD3282c624B25dC2193b2b434842730c2d20BE",
+          "evidence": "evidence/strategy.json"
+        }
+      ],
+      "verification_artifact": "evidence/verification.json"
+    }
+  ],
+  "visuals": [
+    {
+      "surface": "video",
+      "claims": [
+        "estimated-apy",
+        "compounder"
+      ],
+      "icon": {
+        "source": "https://www.swanusd.com/tokens/swan.svg",
+        "brandKit": "https://www.swanusd.com/brand/",
+        "projectPath": "assets/public/tokens/swan-token-official.svg",
+        "sha256": "cde8ccb325980178dce28e19ce8a2ed75fedbaeb917f222fe69425b34875b785"
+      },
+      "animation": "Tilt and bank a lit three-dimensional coin with the official token mark on its face.",
+      "closing_line": {
+        "wording": "Only on Yearn",
+        "refers_to": "The featured yvSWAN vault"
+      }
+    }
+  ],
+  "final_checked_at_utc": "2026-11-27T15:08:58.425Z",
+  "publication_status": "posted",
+  "preview_refresh_evidence": "evidence/v4/verification.json"
+}

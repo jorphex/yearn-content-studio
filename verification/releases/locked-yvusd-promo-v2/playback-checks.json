@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "composition": "LockedYvUsdPromo",
+  "checks": [
+    {
+      "name": "Render report PASS with sample stills",
+      "result": "PASS"
+    },
+    {
+      "name": "Frame-driven sources, single brand symbol, unmodified presskit mark",
+      "result": "PASS"
+    },
+    {
+      "name": "Native MP4 playback and seeking",
+      "result": "PASS",
+      "metadata": {
+        "width": 1080,
+        "height": 1080,
+        "duration": 4.011
+      },
+      "played": {
+        "time": 0.766764,
+        "frames": 28,
+        "error": null
+      }
+    },
+    {
+      "name": "Dark canvas, official blue elements, cream text and white symbol present",
+      "result": "PASS",
+      "pixels": {
+        "background": 831965,
+        "blue": 45736,
+        "cream": 7830,
+        "white": 3550
+      }
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "completedAt": "2026-11-25T05:44:35.945Z"
+}

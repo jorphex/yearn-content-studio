@@ -1,0 +1,98 @@
+{
+  "result": "PASS",
+  "engine": "Remotion 4.0.539",
+  "composition": {
+    "id": "YybRatePromo",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 120
+  },
+  "samplesOnly": false,
+  "capture": {
+    "sharedMemory": false,
+    "multiProcess": true,
+    "concurrency": 1
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "seconds": 0,
+      "file": "frame-000.png"
+    },
+    {
+      "frame": 12,
+      "seconds": 0.4,
+      "file": "frame-012.png"
+    },
+    {
+      "frame": 23,
+      "seconds": 0.7666666666666667,
+      "file": "frame-023.png"
+    },
+    {
+      "frame": 36,
+      "seconds": 1.2,
+      "file": "frame-036.png"
+    },
+    {
+      "frame": 53,
+      "seconds": 1.7666666666666666,
+      "file": "frame-053.png"
+    },
+    {
+      "frame": 71,
+      "seconds": 2.3666666666666667,
+      "file": "frame-071.png"
+    },
+    {
+      "frame": 86,
+      "seconds": 2.8666666666666667,
+      "file": "frame-086.png"
+    },
+    {
+      "frame": 93,
+      "seconds": 3.1,
+      "file": "frame-093.png"
+    },
+    {
+      "frame": 100,
+      "seconds": 3.3333333333333335,
+      "file": "frame-100.png"
+    },
+    {
+      "frame": 119,
+      "seconds": 3.966666666666667,
+      "file": "frame-119.png"
+    }
+  ],
+  "warnings": [
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "[]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.",
+    "[.WebGL-0x1a6c00426e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x198400407600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x379c0041ea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x20b40041fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "video": {
+    "file": "yearn-yyb-rate-promo-v2.mp4",
+    "bytes": 553227,
+    "sha256": "053accab37c8526da387fad8914d40f03be932fe5b77c0c33e05b077e7d43d14",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "frames": 120,
+    "duration": 4,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "completeDecode": true,
+    "fastStart": true,
+    "motionCheck": {
+      "seconds": 1,
+      "fps": 15,
+      "minimumUniqueFrames": 8,
+      "uniqueFrames": 15
+    }
+  },
+  "completedAt": "2026-11-28T07:44:20.776Z"
+}

@@ -1,0 +1,13 @@
+{
+  "analysis_version": 2,
+  "files": {
+    "pps.csv": "4dd53551c6d56146e6f0840ce8c87cf6fc787417952c206003e89a36601b62e1",
+    "provenance/analyze.py": "c62d54784c05358dbd794d40f3b60bf25c1f5855a8e0f67d35e6c53a849a799f",
+    "reports.csv": "8620e18c3fe53db25f1c5d368b9ceb1cde8dafd18460769e65b0e0a1ba325af7",
+    "summary.json": "f0618c689e08ee144395db0623a23e0371544160a05a66f7f74347c1ab3fcc49",
+    "vaults.csv": "07915be4a18f474b7734457bcc910cb843317a72370c494d9a5bef1f85d14ccd",
+    "verification.json": "a9668f1e9a562336b8ba673390d19d73771598f0a6840089bd57acbb610d5230"
+  },
+  "snapshot": "research/foundation/snapshots/2026-11-01-complete",
+  "snapshot_manifest_sha256": "f2ea1a5ecc736b5a7484c4be7ee28cb8071c59e7a8689869b9fdc986c923e22b"
+}

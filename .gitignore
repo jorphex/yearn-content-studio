@@ -1,0 +1,43 @@
+# Dependencies, caches, and generated output.
+node_modules/
+__pycache__/
+.ruff_cache/
+.cache/
+/video/output/
+/video/remotion/build/
+/verification/work/
+
+# Local credentials and private inputs.
+.env
+.env.*
+.netrc
+.npmrc
+.pypirc
+.ssh/
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+*.key
+*.pem
+*.p12
+*.pfx
+/assets/private/
+
+# Commercial fonts and material held for internal review.
+/assets/public/fonts/
+/assets/public/yearn-wrapped/
+/socials/drafts/yearn-wrapped-release/
+/socials/drafts/yhelper-promos/claim-packet.json
+/socials/drafts/yhelper-promos/evidence/action-cut-v1*.json
+/research/foundation/snapshots/*/evidence/docs-corpus.jsonl
+
+# Local agent guidance and working notes.
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+NOTES.md
+PLAN.md
+.codex/
+.claude/
+.cursor/

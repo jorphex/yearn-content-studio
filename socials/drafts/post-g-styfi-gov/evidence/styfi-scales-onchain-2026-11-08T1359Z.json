@@ -1,0 +1,12 @@
+{
+  "description": "Fresh onchain re-read of RewardDistributor component scales at epoch 19, fetched 2026-11-08T13:58-13:59Z via alchemy eth_call at latest block (~26370600). Identical values to the 2026-11-08T12:56Z and Post F walks.",
+  "contract": {"name": "RewardDistributor", "address": "0xd31911a33a5577Be233Dc096F6F5a7e496fF5934", "selector": "components(address) 0xeb92a19a"},
+  "calls": [
+    {"index": 0, "address": "0x1111111111111111111111111111111111111111", "result": "sentinel"},
+    {"index": 1, "address": "0xA139250BCb3880A97C75fd4287D5bf2a6CAf98A3", "name": "VoteBoostRewardDistributor", "result": "0xa139250bcb3880a97c75fd4287d5bf2a6caf98a300001300000000060000000001", "decoded": "epoch 19, scale B=6, denominator 1"},
+    {"index": 2, "address": "0x7EFC3953Bed2fc20b9f825eBffaB1cC8B072a000", "name": "LiquidLockerRewardDistributor", "result": "0x7efc3953bed2fc20b9f825ebffab1cc8b072a000001300000000040000000001", "decoded": "epoch 19, scale 4, denominator 1"},
+    {"index": 3, "address": "0x2548BF65916fdABB5A5673fC4225011FF29ee884", "name": "VeYFIRewardDistributor", "result": "0x2548bf65916fdabb5a5673fc4225011ff29ee884001300000000040000000001", "decoded": "epoch 19, scale 4, denominator 1"},
+    {"index": 4, "address": "0x95547eDe56cF74B73dd78a37f547127dffDA6113", "name": "StYFIRewardDistributor", "result": "0x95547ede56cf74b73dd78a37f547127dffda6113001300000000040000000001", "decoded": "epoch 19, scale 4, denominator 1"}
+  ],
+  "conclusion": "staking scale S=4/1, Vote Boost scale B=6/1 unchanged; M = 1 + B/S = 2.5x max multiplier at full voting participation; the film and tweet quote the site's own displayed range endpoint (32.84%) rather than naive base x 2.5 (32.85%)"
+}

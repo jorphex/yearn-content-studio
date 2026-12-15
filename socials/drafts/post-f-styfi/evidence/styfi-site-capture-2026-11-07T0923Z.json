@@ -1,0 +1,27 @@
+{
+  "description": "Headless capture (playwright, chromium 1248, Cloudflare challenge passed) of the stYFI dashboard's displayed rates, backing the film's rate rows. Fetched 2026-11-07T09:23Z.",
+  "url": "https://styfi.yearn.fi",
+  "epoch_displayed": "Epoch 19 (4d 14h left)",
+  "header": {
+    "total_supply": "36,666 YFI",
+    "staked": "2,821 YFI (7.7%)",
+    "styfix_apr_headline": "32.66%"
+  },
+  "tabs": {
+    "styfix": {
+      "estimated_apr": "32.88%",
+      "helper": "Manage stYFIx with voting delegated to YBC.",
+      "yield_panel": "stYFIx APR 32.66% (Connect wallet to view rewards)"
+    },
+    "styfi": {
+      "estimated_apr": "13.15%–32.88%",
+      "helper": "Manage stYFI and vote to boost your rewards."
+    }
+  },
+  "screenshots": ["styfi-site-styfix-2026-11-07T092333Z.png", "styfi-site-styfi-2026-11-07T092333Z.png"],
+  "notes": [
+    "The displayed stYFIx headline 32.66% is the actual delegated-pool rate (pool backing 7.7% of active supply dilutes the full-participation 32.88% estimate).",
+    "The stYFI range 13.15%–32.88% matches the feed base aprBps 1315 and the onchain max multiplier 2.5x (13.15 x 2.5 = 32.875).",
+    "Rates are the site's own client-side reader output, not the old feed's aprBps fields."
+  ]
+}

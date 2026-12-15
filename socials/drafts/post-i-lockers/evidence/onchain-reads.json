@@ -1,0 +1,73 @@
+{
+  "source": "Alchemy eth-mainnet JSON-RPC eth_call, pinned at block 26389241; fetched 2026-11-11T04:18Z (render basis)",
+  "block_number_decimal": 26389241,
+  "method": "raw eth_call selectors (totalSupply 0x18160ddd, balanceOf 0x70a08231); ratio math in Python Decimal",
+  "reads": [
+    {
+      "what": "yCRV.totalSupply()",
+      "contract": "0xFCc5c47bE19d06BF83eB04298b026F81069ff65b",
+      "raw_wei": "71963003428405264300468927",
+      "human": "71,963,003.428405 yCRV (18 decimals)"
+    },
+    {
+      "what": "yCRV.balanceOf(yCRV Boosted Staker 0xE9A115b77A1057C918F997c32663FdcE24FB873f)",
+      "contract": "0xFCc5c47bE19d06BF83eB04298b026F81069ff65b",
+      "raw_wei": "62940068593490234129482442",
+      "human": "62,940,068.593490 yCRV staked"
+    },
+    {
+      "what": "yYB.totalSupply()",
+      "contract": "0x22222222aEA0076fCA927a3f44dc0B4FdF9479D6",
+      "raw_wei": "7151611682338510198266535",
+      "human": "7,151,611.682339 yYB (18 decimals)"
+    },
+    {
+      "what": "yYB.balanceOf(yYB Boosted Staker 0x5D2eA33449A60a70E8FCdc5251FDd86a030fAD91)",
+      "contract": "0x22222222aEA0076fCA927a3f44dc0B4FdF9479D6",
+      "raw_wei": "3744106139333875160926904",
+      "human": "3,744,106.139339 yYB staked",
+      "note": "identical at blocks 26388807 and 26389241"
+    },
+    {
+      "what": "yvyYB price per share (catalog detail snapshot, not printed in the film)",
+      "contract": "0x1F6f16945e395593d8050d6Cc33e4328a515B648",
+      "raw_wei": "1406752307179187428",
+      "human": "1.406752 yYB per yvyYB share",
+      "note": "Kong snapshot block 26389015; direct convertToAssets read at block 26388807 gave 1.406701"
+    },
+    {
+      "what": "yvyCRV price per share (catalog detail snapshot, not printed in the film)",
+      "contract": "0x27B5739e22ad9033bcBf192059122d163b60349D",
+      "raw_wei": "2663344993054126632",
+      "human": "2.663345 yCRV per yvyCRV share",
+      "note": "Kong snapshot block 26389089; a balance-derived price is misleading because the strategy holds nearly all vault yCRV staked"
+    },
+    {
+      "what": "veCRV.totalSupply() (Curve escrow, context only)",
+      "contract": "0x5f3b5DfEb7B28CDbD7FAba78963EE202a494e2A2",
+      "human": "773,076,542.885430 veCRV",
+      "note": "read at block 26388807"
+    }
+  ],
+  "derived": [
+    "yCRV staked share = 62,940,068.593490 / 71,963,003.428405 = 87.4617% -> printed as 87.5%",
+    "yYB staked share = 3,744,106.139339 / 7,151,611.682339 = 52.3533% -> printed as 52.4%"
+  ],
+  "previous_pull": {
+    "block_number_decimal": 26388807,
+    "fetched": "2026-11-11T02:51Z",
+    "yCRV_staked_raw": "62911024007251086818440864",
+    "yCRV_staked_pct": "87.42",
+    "yYB_staked_raw": "3744106139333875160926904",
+    "yYB_staked_pct": "52.35",
+    "yvyYB_convertToAssets_raw": "1406701008395051411",
+    "cross_check": "yCRV.balanceOf and yvyYB.convertToAssets were re-read through alchemy_rpc read_contract at blocks 26388799 and 26388807 with identical values",
+    "drift_note": "yCRV staked share moved +0.04 points in 87 minutes; supply was unchanged"
+  },
+  "limits": [
+    "Curve veCRV.balanceOf(yCRV token) returned 0 at block 26388807: the veCRV position is held by a separate Yearn Locker contract, so the 1 yCRV = 1 veCRV mapping is a docs design claim, not verified from the token address.",
+    "yvyCRV balance-derived share price is misleading (the vault keeps only ~29,045 yCRV idle; the strategy holds the rest staked), so no yvyCRV onchain price is claimed here.",
+    "yCRV/yYB/yvyYB decimals(), getPricePerFullShare() and locker() calls reverted; decimals 18 taken from the Kong catalog asset metadata.",
+    "Staked shares move block to block with deposits and withdrawals; printed percentages are as of the block above."
+  ]
+}

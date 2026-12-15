@@ -1,0 +1,101 @@
+{
+  "description": "Kong catalog snapshot backing T09 claim-5 (Locked yvUSD est APY headline). Retrieved through the ysupport MCP search_vaults tool call.",
+  "source": {
+    "provider": "kong",
+    "catalog_url": "https://kong.yearn.fi/api/rest/list/vaults",
+    "retrieved_at": "2026-11-05T06:51:50.376065+00:00",
+    "cache_age_seconds": 0.138,
+    "cache_ttl_seconds": 300.0
+  },
+  "filters": {
+    "query": "0x696d02db93291651ed510704c9b286841d506987",
+    "chain_id": 1,
+    "sort_by": "tvl",
+    "recommended_only": false
+  },
+  "units": {
+    "apy": "decimal_fraction",
+    "tvl_usd": "USD",
+    "fees": "basis_points",
+    "raw_amounts": "base_units"
+  },
+  "sort_source": "cached_catalog; detail snapshots may be newer; missing metrics sort last among active peers",
+  "pagination": {
+    "total": 2,
+    "offset": 0,
+    "limit": 5,
+    "returned": 2,
+    "next_offset": null
+  },
+  "rows": [
+    {
+      "vault_address": "0x696d02Db93291651ED510704c9b286841d506987",
+      "chain_id": 1,
+      "name": "USD yVault",
+      "symbol": "yvUSD",
+      "yearn_url": "https://yearn.fi/vaults/1/0x696d02Db93291651ED510704c9b286841d506987",
+      "api_version": "3.0.4",
+      "kind": "Multi Strategy",
+      "asset": {
+        "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "decimals": "6"
+      },
+      "tvl_usd": 16452714.762313863,
+      "estimated_apy": 0.06646506538443431,
+      "estimated_apy_source": "performance.estimated.apy",
+      "realized_apy": 0.06173338243524662,
+      "realized_apy_7d": 0.06024601421756248,
+      "realized_apy_30d": 0.06173338243524662,
+      "realized_apy_inception": 0.04921974655771222,
+      "risk_level": 2,
+      "is_retired": false,
+      "is_hidden": false,
+      "is_highlighted": true,
+      "is_boosted": false,
+      "strategy_count": 17,
+      "detail_status": "available",
+      "data_source": "snapshot",
+      "block_time": "1793859359",
+      "block_number": "26346776"
+    },
+    {
+      "vault_address": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+      "chain_id": 1,
+      "name": "Locked yvUSD",
+      "symbol": "Locked yvUSD",
+      "yearn_url": "https://yearn.fi/vaults/1/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+      "api_version": "3.0.4",
+      "kind": "None",
+      "asset": {
+        "address": "0x696d02Db93291651ED510704c9b286841d506987",
+        "name": "USD yVault",
+        "symbol": "yvUSD",
+        "decimals": "6"
+      },
+      "tvl_usd": 4613791.096563873,
+      "estimated_apy": 0.09229249975505827,
+      "estimated_apy_source": "performance.estimated.apy",
+      "realized_apy": 0.08137663525985195,
+      "realized_apy_7d": 0.08333774318394616,
+      "realized_apy_30d": 0.08137663525985195,
+      "realized_apy_inception": 0.11911350369364082,
+      "risk_level": null,
+      "is_retired": false,
+      "is_hidden": false,
+      "is_highlighted": false,
+      "is_boosted": false,
+      "strategy_count": 0,
+      "detail_status": "available",
+      "data_source": "snapshot",
+      "block_time": "1793859359",
+      "block_number": "26346776"
+    }
+  ],
+  "notes": [
+    "The full retrieval also returned per-strategy detail rows for the base yvUSD vault (17 strategies, debts consistent with the 2026-11-03 yvusd-api capture within rounding); compact rows are recorded here.",
+    "Locked yvUSD realized_apy at the same snapshot was 0.08137663525985195 (8.14%).",
+    "Estimated APY figures are projections, not realized returns."
+  ]
+}

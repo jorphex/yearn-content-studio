@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-11-25T05:33:15.169Z",
+  "address": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+  "chainId": 1,
+  "ui": {
+    "requestedUrl": "https://yearn.fi/vaults/1/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "url": "https://yearn.fi/vaults/1/0x696d02Db93291651ED510704c9b286841d506987",
+    "retrievedAt": "2026-11-25T05:33:15.015Z",
+    "lockedApyPercent": 10.31,
+    "headline": "EST. APY\n10.3%",
+    "depositMode": "Locked",
+    "showsCooldown": true,
+    "showsWindow": true
+  },
+  "onchain": {
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "address": "0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "chainId": 1,
+    "block": 26490128,
+    "blockTime": "2026-11-25T05:32:59.000Z",
+    "cooldownSeconds": 1209600,
+    "windowSeconds": 432000
+  },
+  "kong": {
+    "url": "https://kong.yearn.fi/api/rest/snapshot/1/0xaaafea48472f77563961cdb53291dedfb46f9040",
+    "retrievedAt": "2026-11-25T05:33:10.879Z",
+    "estimatedApy": 0.10310652345366278,
+    "accountingBlock": "26489891",
+    "accountingBlockTime": "2026-11-25T04:45:35.000Z"
+  },
+  "service": {
+    "url": "https://yvusd-api.yearn.fi/api/aprs/0xAaaFEa48472f77563961Cdb53291DEDfB46F9040",
+    "retrievedAt": "2026-11-25T05:33:12.184Z",
+    "estimatedApy": 0.10268262569026998,
+    "computedAt": "2026-11-25T05:27:41.937Z"
+  },
+  "sha256": {
+    "kong.json": "df947f438c44388f782bbfa6f6dd1ecaa12ef8471a3212ff2513301d5e43a367",
+    "yearn-page.txt": "3f82eda75772bc28c3376cb46e55d23230f5db75f8a9cef0e9fb9692c5f261fb",
+    "yearn-page.png": "8b3b81f4b157c6300998355ff4163c0ed34e0c39705b0255e0bf86d09a42e853",
+    "service.json": "0bb078e1f0c3cab213ddc8255ef9abab418e1adaa1611974c206412c319861d9"
+  }
+}

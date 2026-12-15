@@ -1,0 +1,215 @@
+{
+  "checkedAt": "2026-11-28T09:07:48.846Z",
+  "page": "https://yhelper.app/flex",
+  "marketPage": "https://yhelper.app/flex?market=0x8ee72c388aa73096338ee18cd46a39d98b8983c9#flex-detail-title",
+  "marketApi": "https://yhelper.app/api/flex/markets",
+  "troveApi": "https://yhelper.app/api/flex/markets/0x8ee72c388aa73096338ee18cd46a39d98b8983c9/trove-health",
+  "marketFreshness": {
+    "data_state": "ready",
+    "indexed_through": "2026-11-28T08:00:11+00:00",
+    "age_seconds": 4057,
+    "stale_after_seconds": 7200,
+    "block_number": 26512389,
+    "reconciliation_verdict": "ok",
+    "reconciliation_checked_at": "2026-11-28T08:54:18.780384+00:00"
+  },
+  "records": [
+    {
+      "label": "siUSD/USDC",
+      "data": {
+        "chain_id": 1,
+        "label": "siUSD/USDC",
+        "status": "active",
+        "endorsement_status": "endorsed",
+        "contract_version": "1.1.0",
+        "deployment_block": 26291477,
+        "deployment_time": "2026-10-28T13:18:11+00:00",
+        "collateral_token": {
+          "address": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
+          "symbol": "siUSD",
+          "decimals": 18
+        },
+        "borrow_token": {
+          "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "decimals": 6
+        },
+        "addresses": {
+          "market": "0x0d50e97b521d62e1509ca408ade621658c367bed",
+          "lender": "0xd3e15f39a381620c1400cebd06cf92ad100e0071",
+          "collateral_token": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
+          "borrow_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "price_oracle": "0xb11a3d2f05fc9424325acbcb38eec59e7745c297",
+          "auction": "0xd583c7ca949e8a2e177c1802d75f7899e9be90d5"
+        },
+        "metrics": {
+          "collateral_raw": "273334494221754317588563",
+          "collateral": 273334.4942217543,
+          "collateral_usd": 301492.51219779823,
+          "debt_raw": "259536954427",
+          "debt": 259536.954427,
+          "debt_usd": 259514.66279798426,
+          "deposits_raw": "260087417622",
+          "deposits": 260087.417622,
+          "deposits_usd": 260065.07871370044,
+          "idle_liquidity_raw": "712940455",
+          "idle_liquidity": 712.940455,
+          "idle_liquidity_usd": 712.8792205443201,
+          "utilization": 0.9978835454631642,
+          "lender_apr": 0.06178308033206745,
+          "average_borrow_rate": 0.061914
+        },
+        "collateral_yield": null,
+        "has_market_peg": false,
+        "latest_block_number": 26512389,
+        "latest_block_time": "2026-11-28T08:00:11+00:00"
+      },
+      "lenderApr": "6.18%",
+      "idle": "712.9405 USDC"
+    },
+    {
+      "label": "yvUSD/USDC",
+      "data": {
+        "chain_id": 1,
+        "label": "yvUSD/USDC",
+        "status": "active",
+        "endorsement_status": "endorsed",
+        "contract_version": "1.1.0",
+        "deployment_block": 25690643,
+        "deployment_time": "2026-08-05T18:53:23+00:00",
+        "collateral_token": {
+          "address": "0x696d02db93291651ed510704c9b286841d506987",
+          "symbol": "yvUSD",
+          "decimals": 6
+        },
+        "borrow_token": {
+          "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "decimals": 6
+        },
+        "addresses": {
+          "market": "0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+          "lender": "0xd93dade7ac8b5d1687da5d074835cb4404dee8ba",
+          "collateral_token": "0x696d02db93291651ed510704c9b286841d506987",
+          "borrow_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "price_oracle": "0xdb8dbb6c0548341aea85ebaafa681b4a8c077d2e",
+          "auction": "0x9bf027d92dafd0aa8176edc174922e22d1e67d56"
+        },
+        "metrics": {
+          "collateral_raw": "486465462661",
+          "collateral": 486465.462661,
+          "collateral_usd": 507240.66795774654,
+          "debt_raw": "435097844073",
+          "debt": 435097.844073,
+          "debt_usd": 435060.4735191726,
+          "deposits_raw": "437686903318",
+          "deposits": 437686.903318,
+          "deposits_usd": 437649.31038987404,
+          "idle_liquidity_raw": "2839133339",
+          "idle_liquidity": 2839.133339,
+          "idle_liquidity_usd": 2838.8894858375133,
+          "utilization": 0.9940846773678331,
+          "lender_apr": 0.05134459585666039,
+          "average_borrow_rate": 0.05165
+        },
+        "collateral_yield": {
+          "apr": 0.08444090063159256,
+          "asset_symbol": "USDC",
+          "observed_at": "2026-11-28T00:00:00+00:00"
+        },
+        "has_market_peg": false,
+        "latest_block_number": 26512389,
+        "latest_block_time": "2026-11-28T08:00:11+00:00"
+      },
+      "lenderApr": "5.13%",
+      "idle": "2,839.133 USDC"
+    }
+  ],
+  "troveHealth": {
+    "scope": {
+      "chain_id": 1,
+      "network": "ethereum",
+      "source": "flex_ui_api"
+    },
+    "market_address": "0x8ee72c388aa73096338ee18cd46a39d98b8983c9",
+    "collateral_token": {
+      "address": "0x696d02db93291651ed510704c9b286841d506987",
+      "symbol": "yvUSD",
+      "decimals": 6
+    },
+    "borrow_token": {
+      "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    "metrics": {
+      "active_troves": 9,
+      "total_collateral_raw": "485490769857",
+      "total_collateral": 485490.769857,
+      "total_debt_raw": "435100144273",
+      "total_debt": 435100.144273,
+      "median_ltv": 0.8986499538520354,
+      "maximum_position_ltv": 0.9062687193144494,
+      "minimum_buffer_to_max_ltv": 0.002821280685550633,
+      "near_max_threshold": 0.01,
+      "near_max_troves": 3,
+      "debt_near_max_raw": "104954924248",
+      "debt_near_max": 104954.924248,
+      "debt_near_max_share": 0.24122015501366256,
+      "largest_debt_share": 0.2654704905602756
+    },
+    "freshness": {
+      "data_state": "ready",
+      "source_block_number": 26512657,
+      "source_block_time": "2026-11-28T08:53:59+00:00",
+      "source_age_seconds": 829,
+      "fetched_at": "2026-11-28T08:54:10.743945+00:00",
+      "fetched_age_seconds": 817,
+      "stale_after_seconds": 7200,
+      "last_attempted_at": "2026-11-28T08:54:10.743945+00:00",
+      "last_error": null
+    }
+  },
+  "shownTroveMetrics": {
+    "Active troves": "9",
+    "Median LTV": "89.86%",
+    "Smallest max-LTV buffer": "0.28 pp",
+    "Debt share near max LTV": "24.12%",
+    "Largest single-trove debt share": "26.55%"
+  },
+  "screenshots": [
+    {
+      "file": "flex-v4-market-table.png",
+      "sha256": "c13579212696654a817a486a9aca6f6b99de20d6babb19c8439cff8e04051693"
+    },
+    {
+      "file": "flex-v4-trove-health.png",
+      "sha256": "109eb293e74bb2f0a389d9c20216185556612b2d0cb285d6e75f998b82e85095"
+    }
+  ],
+  "display": {
+    "marketDate": "28 Nov 2026 \u00b7 08:00 UTC",
+    "healthDate": "28 Nov 2026 \u00b7 08:53 UTC",
+    "rows": [
+      {
+        "market": "siUSD/USDC",
+        "apr": "6.18%",
+        "idle": "713"
+      },
+      {
+        "market": "yvUSD/USDC",
+        "apr": "5.13%",
+        "idle": "2,839"
+      }
+    ],
+    "market": "yvUSD/USDC",
+    "activeTroves": "9",
+    "medianLtv": "89.86%"
+  },
+  "scope": "Two dated active USDC markets and the selected market\u2019s aggregate trove health. Each view has its own observation time.",
+  "renderAsset": {
+    "file": "assets/public/yhelper/flex-research-table.jpg",
+    "sha256": "9ce8132c2f6b7b5d5069eb6024584298aae1f7c03302d06165629ac1ac638299",
+    "derivedFrom": "flex-v4-market-table.png"
+  }
+}

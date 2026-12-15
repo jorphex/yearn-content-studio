@@ -1,0 +1,1807 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-11-01T06:12:22.697480+00:00",
+  "inputs": [
+    {
+      "file": "provenance/sources.json",
+      "sha256": "3d9b283bfac26264c139c967706826486d9a596d1d00461e318060a21522f250"
+    },
+    {
+      "file": "provenance/collect.py",
+      "sha256": "36728d2a3db6a702403b59f0bba8d7141f6d6beda5dad59ad1f34f649102d150"
+    },
+    {
+      "file": "provenance/analyze.py",
+      "sha256": "c498dcbfa195ebc1074e817af35eefd872b395dddc033f56b2ab37cf1d813269"
+    },
+    {
+      "file": "provenance/queries/pps.graphql",
+      "sha256": "11563bd656b8ad9a4f6cc589cf7c8406f4c8d1a640e91bbc54e239c627dd59cc"
+    },
+    {
+      "file": "provenance/queries/schema.graphql",
+      "sha256": "5fc0ba267be9acb66fdb1ddf5db8f2d52cd4d7fa4bcfc5d11a789798e2ccdb93"
+    },
+    {
+      "file": "provenance/queries/usdc.graphql",
+      "sha256": "7068a0d877bb4a25459fee82336a2ff6d38873ed8d4dde814c9cb9123a94dff2"
+    },
+    {
+      "file": "provenance/queries/vault-page.graphql",
+      "sha256": "02255cc7664b05684efa48b7e567968ad7db9dbc91b1e61faff287de5e0fb2c1"
+    }
+  ],
+  "sources": [
+    {
+      "id": "repos/kong/head",
+      "url": "https://api.github.com/repos/yearn/kong/commits/main",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:22.698746+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"c9dac2324bc1af25bf4c80c4785c0563ddc6dc6f6e633237381cc8c5ba4e4a8b\"",
+        "last-modified": "Sun, 01 Nov 2026 01:19:14 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:23.196774+00:00",
+      "file": "evidence/repos/kong/head.json",
+      "sha256": "6ed31d05216804bc00ed7993e2cc0e3faab6488752bdad7a9c84f12de51b4752",
+      "bytes": 58695
+    },
+    {
+      "id": "repos/kong/README.md",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/README.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:23.197520+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"03b29707ea304c82fb0163db3aab8e9e866e52b2be6c9a90c7c52594a0db4bcd\"",
+        "date": "Sun, 01 Nov 2026 06:12:23 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:23.311466+00:00",
+      "file": "evidence/repos/kong/README.md.txt",
+      "sha256": "1fc6ef1ba93cc4093d1c8753fd48f760eaf59b6183ba1beb4dcb05a91a37b38d",
+      "bytes": 22108
+    },
+    {
+      "id": "repos/kong/LICENSE",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/LICENSE",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:23.311636+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"f977486e733c4f909797d9bb3d94c2a7909eb11a67cefcf3d5983b99084b651c\"",
+        "date": "Sun, 01 Nov 2026 06:12:23 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:23.411487+00:00",
+      "file": "evidence/repos/kong/LICENSE.txt",
+      "sha256": "d2ba31b33882d52e814588de09f5e6383f34fd7fe1bbddcba4b823411a982f72",
+      "bytes": 1068
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/list/db.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/list/db.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:23.411674+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"932854fd8fab4ba09cff59a26a7778f9346f8e85dae0b8694b1daf13f8046af4\"",
+        "date": "Sun, 01 Nov 2026 06:12:23 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:23.522993+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/list/db.ts.txt",
+      "sha256": "dfb7b997e40de45947fcdbed72cb5f2bf4e9c44aa8d1c30975aedbb5f144e621",
+      "bytes": 7857
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/list/vaults/route.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/list/vaults/route.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:23.523349+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"d093e3a8da32acddfc794a4d0b0cd05062bdbf2832bf0fce8ad9e18660a67a6f\"",
+        "date": "Sun, 01 Nov 2026 06:12:23 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:23.619952+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/list/vaults/route.ts.txt",
+      "sha256": "c847de247367f03fb5678a9917ae902a89c3344bd55f245e5417ba7d0adf0614",
+      "bytes": 1330
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/snapshot/[chainId]/[address]/route.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/snapshot/%5BchainId%5D/%5Baddress%5D/route.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:23.620117+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"ce1eeab299f364ed0ea1389a1df2dff0a0dd1b4102753f74cdbe3d0c104e2e96\"",
+        "date": "Sun, 01 Nov 2026 06:12:23 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:23.731276+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/snapshot/[chainId]/[address]/route.ts.txt",
+      "sha256": "9a18ddd2d404567ad7fa31ee745376c73946e59424555c3930dd78ed38879aea",
+      "bytes": 1733
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/reports/[chainId]/[address]/route.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/reports/%5BchainId%5D/%5Baddress%5D/route.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:23.731483+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"9dbd2ac0889104f11cabfc7ee9f0d21cda3931afa581ae0ff029db7f8d24cf59\"",
+        "date": "Sun, 01 Nov 2026 06:12:23 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:23.835932+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/reports/[chainId]/[address]/route.ts.txt",
+      "sha256": "738e2215a7b4e1c3bb03e634e9edfb822e873ef78a6fa7719a54d8b09894ab07",
+      "bytes": 2021
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/timeseries/labels.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/timeseries/labels.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:23.836207+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"f21725efe9359150e6c40f9617d6e36db5d41b77bb196f5bb9d61facaee1b410\"",
+        "date": "Sun, 01 Nov 2026 06:12:23 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:23.933221+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/timeseries/labels.ts.txt",
+      "sha256": "7380b2790a4caa26638d37b41c8f05354a8c1166795e7a2d0aa1c5995e476b14",
+      "bytes": 1334
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/timeseries/[segment]/[chainId]/[address]/route.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/timeseries/%5Bsegment%5D/%5BchainId%5D/%5Baddress%5D/route.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:23.933362+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"12541dffb16377a50e8dd80aea3184a347b95843c89fd01b0b824ae367670c51\"",
+        "date": "Sun, 01 Nov 2026 06:12:24 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:24.027269+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/timeseries/[segment]/[chainId]/[address]/route.ts.txt",
+      "sha256": "c31bce858468155eeb0e62389b07276dd8dac328ec6a95d6cbada53026b4d28c",
+      "bytes": 3147
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/tvl/route.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/tvl/route.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:24.027508+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"4fcc2c4b21335f678a8d5b54e12229ec2817d5acb706dc60a7bc2430b91d30eb\"",
+        "date": "Sun, 01 Nov 2026 06:12:24 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:24.122593+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/tvl/route.ts.txt",
+      "sha256": "1d2078c51c4113761dd44eabff9878292dbb6b19738236bef148274751f56ccb",
+      "bytes": 2540
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/tvl/aggregate.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/tvl/aggregate.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:24.122781+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"a43ce54e4736948a9802821e201d9fc917a2d1f270a36835032a1da3c1a3b321\"",
+        "date": "Sun, 01 Nov 2026 06:12:24 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:24.237236+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/tvl/aggregate.ts.txt",
+      "sha256": "5cf6d00cdeab05a5e10b35d8dcdc70d47e62f08fcdd85b2ecf2bf828003b09b6",
+      "bytes": 13429
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/rest/tvl/db.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/rest/tvl/db.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:24.237399+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"03263f94ab5d0fbf8b19680c57738d26c440905a0cf3420188bb2f0cc1d60ad4\"",
+        "date": "Sun, 01 Nov 2026 06:12:24 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:24.587110+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/rest/tvl/db.ts.txt",
+      "sha256": "a27a1fa34ce7e0bdd0bc4d1ee2e5bff05cb22de254131f62d4b6d228a15f82d7",
+      "bytes": 5422
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/gql/resolvers/guards.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/gql/resolvers/guards.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:24.587284+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"5ee4e6816d6ee4c38beaaf77579ee6b13fae05a9ffac17f66f50118651941b18\"",
+        "date": "Sun, 01 Nov 2026 06:12:24 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:24.907671+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/gql/resolvers/guards.ts.txt",
+      "sha256": "49ee815708ae24660907d140e5550c23b520db5c82b53e17b5a1a78c799f52c1",
+      "bytes": 947
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/gql/resolvers/vaultReports.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/gql/resolvers/vaultReports.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:24.907908+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"03a245ea0887d877ddf9bbab469fb8d33f67a029afe3aaaf219078741299c153\"",
+        "date": "Sun, 01 Nov 2026 06:12:25 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:25.229148+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/gql/resolvers/vaultReports.ts.txt",
+      "sha256": "3fc867f42a8cf708b1c327faf65dab00977798eef9b2c4b51bc0e656dc610239",
+      "bytes": 2243
+    },
+    {
+      "id": "repos/kong/packages/web/app/api/gql/resolvers/timeseries.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/web/app/api/gql/resolvers/timeseries.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:25.229279+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"9c09c7d66999e3aaeed135ec89802e7b0c6082d2a61e44b5700d476fe3fc4a4b\"",
+        "date": "Sun, 01 Nov 2026 06:12:25 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:25.328354+00:00",
+      "file": "evidence/repos/kong/packages/web/app/api/gql/resolvers/timeseries.ts.txt",
+      "sha256": "64874bcdc989ae656c01235dd5fe6deedd560f5e01523f4e950dc27ad919761f",
+      "bytes": 3159
+    },
+    {
+      "id": "repos/kong/packages/ingest/abis/yearn/lib/apy.ts",
+      "url": "https://raw.githubusercontent.com/yearn/kong/4738975b80dd6a2ed73258c86aab280dfa9d9d0c/packages/ingest/abis/yearn/lib/apy.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:25.328524+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"98a1d039c7ea0988efa7a579feacc07c3a411112554b3b2346d66f9844454e06\"",
+        "date": "Sun, 01 Nov 2026 06:12:25 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:25.441743+00:00",
+      "file": "evidence/repos/kong/packages/ingest/abis/yearn/lib/apy.ts.txt",
+      "sha256": "cd63cd937bed00a794edaf6954c313ec8b5b923faa1cb83759ec272e3a6c18d0",
+      "bytes": 20407
+    },
+    {
+      "id": "repos/governance-apps/head",
+      "url": "https://api.github.com/repos/yearn/governance-apps/commits/master",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:25.442061+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"e9ca52386af325b83e02fcdffb2723e9248b172786db59544729ee2c90c1e980\"",
+        "last-modified": "Fri, 30 Oct 2026 13:13:22 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:25.902988+00:00",
+      "file": "evidence/repos/governance-apps/head.json",
+      "sha256": "f5bd278ca79b0e00b4d6b8612976776da49d2ac6a63a5e9ae3d939d2e9a93f75",
+      "bytes": 31536
+    },
+    {
+      "id": "repos/governance-apps/docs/shared/schemas/global-data-schema.md",
+      "url": "https://raw.githubusercontent.com/yearn/governance-apps/2b7f39e37364ad541941d0e387492201e79f9c3c/docs/shared/schemas/global-data-schema.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:25.903346+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"ea82d7dfd03f8268b29d580d9ab306940c0102e8e69444b90c93c0f337f608d8\"",
+        "date": "Sun, 01 Nov 2026 06:12:26 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:26.228614+00:00",
+      "file": "evidence/repos/governance-apps/docs/shared/schemas/global-data-schema.md.txt",
+      "sha256": "61f3cfe07a57a524084c288c9d803b240e1687e8b59a6ff524a6b9973d528e0b",
+      "bytes": 6099
+    },
+    {
+      "id": "repos/governance-apps/docs/apps/styfi/vote-boost-apr.md",
+      "url": "https://raw.githubusercontent.com/yearn/governance-apps/2b7f39e37364ad541941d0e387492201e79f9c3c/docs/apps/styfi/vote-boost-apr.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:26.228899+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"ba1f85676b96721f600d41e1db4fdcfe37857f8917b125d0946a632d2e7584b6\"",
+        "date": "Sun, 01 Nov 2026 06:12:26 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:26.552417+00:00",
+      "file": "evidence/repos/governance-apps/docs/apps/styfi/vote-boost-apr.md.txt",
+      "sha256": "08a30260d573b9a1b7dc87c9b2582ea85ed3591dba328bd9ac5251f96f0978d5",
+      "bytes": 10498
+    },
+    {
+      "id": "repos/governance-apps/lib/clients/styfi/deployment.ts",
+      "url": "https://raw.githubusercontent.com/yearn/governance-apps/2b7f39e37364ad541941d0e387492201e79f9c3c/lib/clients/styfi/deployment.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:26.552658+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"0d33e165a41eb473142cf3cf2b3a8f16271c266ffee44ba46529cfbc24aaee11\"",
+        "date": "Sun, 01 Nov 2026 06:12:26 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:26.649064+00:00",
+      "file": "evidence/repos/governance-apps/lib/clients/styfi/deployment.ts.txt",
+      "sha256": "7e56c4a269b7e37f0a12e026514b5e9e7ab34ee88d59fcdeaa4cf9245efd1866",
+      "bytes": 694
+    },
+    {
+      "id": "repos/governance-apps/lib/clients/styfi/apr-onchain.ts",
+      "url": "https://raw.githubusercontent.com/yearn/governance-apps/2b7f39e37364ad541941d0e387492201e79f9c3c/lib/clients/styfi/apr-onchain.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:26.649330+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"f080a68dbe170d5ed85d5a8a41d982d9e173a5c6998b43bf4fb794cd456eb813\"",
+        "date": "Sun, 01 Nov 2026 06:12:26 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:26.984543+00:00",
+      "file": "evidence/repos/governance-apps/lib/clients/styfi/apr-onchain.ts.txt",
+      "sha256": "10db77b41c76eaa4ba3a281d692f294915ded41c28370cd90cfdf17588114e5b",
+      "bytes": 15385
+    },
+    {
+      "id": "repos/stYFI/head",
+      "url": "https://api.github.com/repos/yearn/stYFI/commits/master",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:26.984715+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:27 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"cee2cee5bcf59d80b5bd3b79397a4f10989f85e6aff159ad7325616e12503769\"",
+        "last-modified": "Mon, 19 Oct 2026 12:37:44 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:27.415933+00:00",
+      "file": "evidence/repos/stYFI/head.json",
+      "sha256": "8c1bf661b2b19e4d17abe2460ccfe42402bee41be5d1f345e532ee7c900b3738",
+      "bytes": 6914
+    },
+    {
+      "id": "repos/stYFI/deployment.json",
+      "url": "https://raw.githubusercontent.com/yearn/stYFI/001dda500be30e16d0837f8e7e05a75c8fe9710f/deployment.json",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:27.416149+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"4ad92fb4db2b6b4f20a78e375ad81cbb4c22b181078d6e77656960537cb62e4e\"",
+        "date": "Sun, 01 Nov 2026 06:12:27 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:27.738122+00:00",
+      "file": "evidence/repos/stYFI/deployment.json.txt",
+      "sha256": "d647dcba839eb6453b610a60692c2db77c270c432a62ef2f8434e4722188441f",
+      "bytes": 3696
+    },
+    {
+      "id": "repos/stYFI/contracts/StakedYFI.vy",
+      "url": "https://raw.githubusercontent.com/yearn/stYFI/001dda500be30e16d0837f8e7e05a75c8fe9710f/contracts/StakedYFI.vy",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:27.738234+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"f7b152089160b6781e54e107aece76f9538b0566b29676f82d8552b8dd25234c\"",
+        "date": "Sun, 01 Nov 2026 06:12:27 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:27.837270+00:00",
+      "file": "evidence/repos/stYFI/contracts/StakedYFI.vy.txt",
+      "sha256": "6cbce3f339207de503aeb5395c066a953c7d69c8827025850f65f76b780d9b8d",
+      "bytes": 16120
+    },
+    {
+      "id": "repos/stYFI/contracts/DelegatedStakedYFI.vy",
+      "url": "https://raw.githubusercontent.com/yearn/stYFI/001dda500be30e16d0837f8e7e05a75c8fe9710f/contracts/DelegatedStakedYFI.vy",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:27.837478+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"c17a75c467e42de350ee87ae178aa0ad792a2617d6dc50445f039bb658a1c79f\"",
+        "date": "Sun, 01 Nov 2026 06:12:27 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:27.934881+00:00",
+      "file": "evidence/repos/stYFI/contracts/DelegatedStakedYFI.vy.txt",
+      "sha256": "91cafca3159982e0a57132c6cca7f604cc74c2afe16ef8ca84dcf1d2368c1f58",
+      "bytes": 15510
+    },
+    {
+      "id": "repos/yearn-vaults-v3/head",
+      "url": "https://api.github.com/repos/yearn/yearn-vaults-v3/commits/master",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:27.935024+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"4e2e757ad7009091bad056a5e19c042e120b7b3a9ba1dd13dd9dcdf2e13d3cbe\"",
+        "last-modified": "Thu, 22 Oct 2026 14:15:56 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:28.347422+00:00",
+      "file": "evidence/repos/yearn-vaults-v3/head.json",
+      "sha256": "f28ef8622f02772222852841d913f4aa600a232b1cd84a41b64ed84fdb8cf2c7",
+      "bytes": 5803
+    },
+    {
+      "id": "repos/yearn-vaults-v3/README.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-vaults-v3/f449264ff4f8bebe9a6bf72e43095304fdf101b8/README.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:28.347667+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"3e69224bdbd3ad55b6588b4945a91959500fdaa51b85d6f86d864850287d105d\"",
+        "date": "Sun, 01 Nov 2026 06:12:28 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:28.443380+00:00",
+      "file": "evidence/repos/yearn-vaults-v3/README.md.txt",
+      "sha256": "bad1bdf85aeebbef3b3190157895ed5e56c20bcc5236ab53ba0e460526f5a1b0",
+      "bytes": 3006
+    },
+    {
+      "id": "repos/yearn-vaults-v3/LICENSE",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-vaults-v3/f449264ff4f8bebe9a6bf72e43095304fdf101b8/LICENSE",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:28.443531+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"cee22be8ccd66fe5e76b76c963caa947dc24851954fd4ceb3cbcbae32d8c3933\"",
+        "date": "Sun, 01 Nov 2026 06:12:28 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:28.550626+00:00",
+      "file": "evidence/repos/yearn-vaults-v3/LICENSE.txt",
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+      "bytes": 34523
+    },
+    {
+      "id": "repos/yearn-vaults-v3/contracts/VaultV3.vy",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-vaults-v3/f449264ff4f8bebe9a6bf72e43095304fdf101b8/contracts/VaultV3.vy",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:28.550813+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"d65beeb57db59cc82bcc1179a23567a1f40a261987f899de4a4e89563fd72c5a\"",
+        "date": "Sun, 01 Nov 2026 06:12:28 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:28.685837+00:00",
+      "file": "evidence/repos/yearn-vaults-v3/contracts/VaultV3.vy.txt",
+      "sha256": "997806bdc213500dcdb3b92d442cdccaa4f02b311e09b04429f3411a18d69a72",
+      "bytes": 82543
+    },
+    {
+      "id": "repos/tokenized-strategy/head",
+      "url": "https://api.github.com/repos/yearn/tokenized-strategy/commits/master",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:28.686062+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:29 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"46b56beaf8bf7ce04d6ec2eff4f2a42f5d8644689f5881169e2221640012491b\"",
+        "last-modified": "Thu, 22 Oct 2026 14:15:31 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:29.097505+00:00",
+      "file": "evidence/repos/tokenized-strategy/head.json",
+      "sha256": "a189314f23053ed6c0b6a8f0f0093964ac45076b4ee41186e970856c35f3f66d",
+      "bytes": 5842
+    },
+    {
+      "id": "repos/tokenized-strategy/README.md",
+      "url": "https://raw.githubusercontent.com/yearn/tokenized-strategy/cc39bcddfac8ff0c94cae54d7f22b983f82ff480/README.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:29.097731+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"ab27306f5023eebe9d64bdeddf26e54475b61d1ff719508e89f750ccb9ef3242\"",
+        "date": "Sun, 01 Nov 2026 06:12:29 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:29.192828+00:00",
+      "file": "evidence/repos/tokenized-strategy/README.md.txt",
+      "sha256": "f41c4d7b439c0300ad31a70be6624b4a06d1e137b18b1e992ac8a1aa2cba0307",
+      "bytes": 5469
+    },
+    {
+      "id": "repos/tokenized-strategy/LICENSE",
+      "url": "https://raw.githubusercontent.com/yearn/tokenized-strategy/cc39bcddfac8ff0c94cae54d7f22b983f82ff480/LICENSE",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:29.192955+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"cee22be8ccd66fe5e76b76c963caa947dc24851954fd4ceb3cbcbae32d8c3933\"",
+        "date": "Sun, 01 Nov 2026 06:12:29 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:29.316226+00:00",
+      "file": "evidence/repos/tokenized-strategy/LICENSE.txt",
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+      "bytes": 34523
+    },
+    {
+      "id": "repos/tokenized-strategy/src/TokenizedStrategy.sol",
+      "url": "https://raw.githubusercontent.com/yearn/tokenized-strategy/cc39bcddfac8ff0c94cae54d7f22b983f82ff480/src/TokenizedStrategy.sol",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:29.316409+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"17fa730ce12958b3a4256297fba5a8c30e8d4a193dd561ff8edfcafdf1ce61a1\"",
+        "date": "Sun, 01 Nov 2026 06:12:29 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:29.459819+00:00",
+      "file": "evidence/repos/tokenized-strategy/src/TokenizedStrategy.sol.txt",
+      "sha256": "1023633f187e02b286c1d82a2c9ff1921395ec5109c7fec983ebb4294b759924",
+      "bytes": 88001
+    },
+    {
+      "id": "repos/yearn.fi/head",
+      "url": "https://api.github.com/repos/yearn/yearn.fi/commits/main",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:29.460124+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:29 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"7d0a96bd074e1daaac67170c83aa4063fde3d223876514b8ad56974b581ce0da\"",
+        "last-modified": "Fri, 30 Oct 2026 14:23:23 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:29.944320+00:00",
+      "file": "evidence/repos/yearn.fi/head.json",
+      "sha256": "142c87f8dabc1f0db162a44e3a67a9c88f55d5c3c8b9010c5820d33d0bafc59d",
+      "bytes": 24298
+    },
+    {
+      "id": "repos/yearn.fi/apps/yearn/src/components/pages/vaults/utils/apy.ts",
+      "url": "https://raw.githubusercontent.com/yearn/yearn.fi/5f4171c275da8005225e471d7a7c7acd2a8abb7d/apps/yearn/src/components/pages/vaults/utils/apy.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:29.944700+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"bc840f9e4f748499c2a9344f66c17ffd9fa33a8b5170ef3c91b3f79d8a2ab4b3\"",
+        "date": "Sun, 01 Nov 2026 06:12:30 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:30.277515+00:00",
+      "file": "evidence/repos/yearn.fi/apps/yearn/src/components/pages/vaults/utils/apy.ts.txt",
+      "sha256": "bc9ffcd75ec542b3b66b147db8dce8dd76527a3614522b595ed7c3f5d230ea96",
+      "bytes": 1306
+    },
+    {
+      "id": "repos/yearn.fi/apps/yearn/src/components/pages/vaults/hooks/useVaultApyData.ts",
+      "url": "https://raw.githubusercontent.com/yearn/yearn.fi/5f4171c275da8005225e471d7a7c7acd2a8abb7d/apps/yearn/src/components/pages/vaults/hooks/useVaultApyData.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:30.277903+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"b0e616984dc395762c7bf9dd1d1c1b0ce88364f7b6781ef1a0ec11725d2d2009\"",
+        "date": "Sun, 01 Nov 2026 06:12:30 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:30.378679+00:00",
+      "file": "evidence/repos/yearn.fi/apps/yearn/src/components/pages/vaults/hooks/useVaultApyData.ts.txt",
+      "sha256": "a52d70615c15d9d07a39e9e519b14517e074b21f0ebee045f085b9fff9bad55b",
+      "bytes": 4310
+    },
+    {
+      "id": "repos/yearn.fi/apps/yearn/src/components/pages/vaults/components/table/apyDisplayConfig.tsx",
+      "url": "https://raw.githubusercontent.com/yearn/yearn.fi/5f4171c275da8005225e471d7a7c7acd2a8abb7d/apps/yearn/src/components/pages/vaults/components/table/apyDisplayConfig.tsx",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:30.378894+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"d98c0664349803e0645e7460a84c8ccf4756282ae443880cf00286f1ab528356\"",
+        "date": "Sun, 01 Nov 2026 06:12:30 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:30.710848+00:00",
+      "file": "evidence/repos/yearn.fi/apps/yearn/src/components/pages/vaults/components/table/apyDisplayConfig.tsx.txt",
+      "sha256": "f0cb369365b188c91ba9f5f58466ecfb7d7ec1ce4e3ab2fcc9aa4409dac39088",
+      "bytes": 23775
+    },
+    {
+      "id": "repos/yearn-yvusd-apr-service/head",
+      "url": "https://api.github.com/repos/yearn/yearn-yvusd-apr-service/commits/main",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:30.711101+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:31 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"d6e00d7475c9a66353bb887f2d0c7c7f07414f8a3d4af9f199c2af5b8d0c1cf5\"",
+        "last-modified": "Wed, 28 Oct 2026 13:11:27 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:31.128837+00:00",
+      "file": "evidence/repos/yearn-yvusd-apr-service/head.json",
+      "sha256": "0b28b459735a35cfbb0ea678725fbe3c9c30cdb41d49756ee427437435896700",
+      "bytes": 6602
+    },
+    {
+      "id": "repos/yearn-yvusd-apr-service/README.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-yvusd-apr-service/536cc30581c96204059e4a8227ee0e1c1df13964/README.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:31.129083+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"ec9a6cd48a54c44a49a779cd6de3beffccf541fa7f953db889e45393f0254754\"",
+        "date": "Sun, 01 Nov 2026 06:12:31 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:31.462068+00:00",
+      "file": "evidence/repos/yearn-yvusd-apr-service/README.md.txt",
+      "sha256": "3f0a545f2f3f82a0e12fa8bfd44e00b1789ec9aa3a290f255d7e67b3aee46562",
+      "bytes": 10258
+    },
+    {
+      "id": "repos/yearn-yvusd-apr-service/lib/apr-engine.ts",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-yvusd-apr-service/536cc30581c96204059e4a8227ee0e1c1df13964/lib/apr-engine.ts",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:31.462236+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"c37170304d5199e391b0749967734efe1558a66312242ca43c14e1ec4aaec45d\"",
+        "date": "Sun, 01 Nov 2026 06:12:31 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:31.804244+00:00",
+      "file": "evidence/repos/yearn-yvusd-apr-service/lib/apr-engine.ts.txt",
+      "sha256": "26ce1ac2023cce43ee9f413a3b4e339c761af43e5adee4891b0aca54273e971d",
+      "bytes": 29855
+    },
+    {
+      "id": "repos/yearn-devdocs/head",
+      "url": "https://api.github.com/repos/yearn/yearn-devdocs/commits/master",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:31.804464+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"8b78461cbc2e23d51b484132e2acaadb6ed89ff80f36a86dd67f8c616812fd74\"",
+        "last-modified": "Wed, 28 Oct 2026 13:09:39 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:32.206491+00:00",
+      "file": "evidence/repos/yearn-devdocs/head.json",
+      "sha256": "5f93215306211f36fb1cad531b1d4f82f6e46c411c21b59fb8482fa92c84dbc3",
+      "bytes": 5521
+    },
+    {
+      "id": "repos/yearn-devdocs/docs/contributing/governance/styfi.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-devdocs/5147c9cda6d7ace72997b51bdd4661ec8aa23c4f/docs/contributing/governance/styfi.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:32.206703+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"e165a885a0c06a198e0f33f2795a329dfa5f534d5bb43e0b25e42079e21ad7f6\"",
+        "date": "Sun, 01 Nov 2026 06:12:32 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:32.302136+00:00",
+      "file": "evidence/repos/yearn-devdocs/docs/contributing/governance/styfi.md.txt",
+      "sha256": "04dd372e705430a24ef8d46fdf5f317b15c05c1934344ccb3d3fec16c9f74c55",
+      "bytes": 1851
+    },
+    {
+      "id": "repos/yearn-devdocs/docs/developers/addresses/styfi-contracts.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-devdocs/5147c9cda6d7ace72997b51bdd4661ec8aa23c4f/docs/developers/addresses/styfi-contracts.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:32.302351+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"7c6917b7cf2fec2f695b3f40f97d7b305cfe97a1bd53fb43730f0cc28fc7926e\"",
+        "date": "Sun, 01 Nov 2026 06:12:32 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:32.407121+00:00",
+      "file": "evidence/repos/yearn-devdocs/docs/developers/addresses/styfi-contracts.md.txt",
+      "sha256": "965e87ee1880dc7b8fb62c8fa22e5bfe42e1adeda7b81e4238b20813e88826cc",
+      "bytes": 3238
+    },
+    {
+      "id": "repos/yearn-devdocs/docs/developers/addresses/yvusd-contracts.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-devdocs/5147c9cda6d7ace72997b51bdd4661ec8aa23c4f/docs/developers/addresses/yvusd-contracts.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:32.407338+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"a0063b9096f08f77f9f14ffed5847d1e8ea468fa3caabeffa0396f3c496d1d69\"",
+        "date": "Sun, 01 Nov 2026 06:12:32 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:32.518627+00:00",
+      "file": "evidence/repos/yearn-devdocs/docs/developers/addresses/yvusd-contracts.md.txt",
+      "sha256": "58d592cdf33af7be7f8d2ca67a025c6024fe23a5f2abef37f88d798237506082",
+      "bytes": 558
+    },
+    {
+      "id": "repos/yearn-devdocs/docs/developers/data-services/yearn-data.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-devdocs/5147c9cda6d7ace72997b51bdd4661ec8aa23c4f/docs/developers/data-services/yearn-data.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:32.518771+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"0b9d56daff51d6c6ef1a396b57a795b796efa833dc1bc4e31d00d28e3d047a1b\"",
+        "date": "Sun, 01 Nov 2026 06:12:32 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:32.613838+00:00",
+      "file": "evidence/repos/yearn-devdocs/docs/developers/data-services/yearn-data.md.txt",
+      "sha256": "6f19100f498a742c49ac6d93bb2736b074d34a25296cc991011fc5ce7c288ca0",
+      "bytes": 2673
+    },
+    {
+      "id": "repos/yearn-devdocs/docs/developers/data-services/metrics/lifetime-earnings.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-devdocs/5147c9cda6d7ace72997b51bdd4661ec8aa23c4f/docs/developers/data-services/metrics/lifetime-earnings.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:32.613983+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"2fa87b661a520cc0a04bb9460667016a628f6e1d0a0b9839444bd75700587649\"",
+        "date": "Sun, 01 Nov 2026 06:12:32 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:32.710067+00:00",
+      "file": "evidence/repos/yearn-devdocs/docs/developers/data-services/metrics/lifetime-earnings.md.txt",
+      "sha256": "9ee95a0413452be024a72b5f941a6dbe5e57aa13581b439febb754b5b339aacf",
+      "bytes": 2329
+    },
+    {
+      "id": "repos/yearn-devdocs/docs/developers/yvusd/api.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-devdocs/5147c9cda6d7ace72997b51bdd4661ec8aa23c4f/docs/developers/yvusd/api.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:32.710253+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"4b2a641ca74683ce9af72d919cb6c6b806e2877385e00edc9c6e816624688394\"",
+        "date": "Sun, 01 Nov 2026 06:12:32 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:32.806006+00:00",
+      "file": "evidence/repos/yearn-devdocs/docs/developers/yvusd/api.md.txt",
+      "sha256": "5d2b1d9d53c7d4e7e9fe4cf5f926a8d92c6057aa3437a7167e38501213a56778",
+      "bytes": 2150
+    },
+    {
+      "id": "repos/yearn-devdocs/docs/developers/yvusd/locked-yvusd.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-devdocs/5147c9cda6d7ace72997b51bdd4661ec8aa23c4f/docs/developers/yvusd/locked-yvusd.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:32.806231+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"b772b94a473ad83a910a01cb9b91c9725fca1cae7f1e2bbdb64bff71872dfbc1\"",
+        "date": "Sun, 01 Nov 2026 06:12:32 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:32.903498+00:00",
+      "file": "evidence/repos/yearn-devdocs/docs/developers/yvusd/locked-yvusd.md.txt",
+      "sha256": "6c099fb09437ecf8de0c440160aad9a17ab29d056170eef4abe8bbc82b993f0d",
+      "bytes": 2492
+    },
+    {
+      "id": "repos/yearn-devdocs/docs/developers/v3/yield_accrual.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-devdocs/5147c9cda6d7ace72997b51bdd4661ec8aa23c4f/docs/developers/v3/yield_accrual.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:32.903665+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"cfaba13e38e6aa13990e180e10f4aca98a9ad3e15a745b0060438ffe8576abb0\"",
+        "date": "Sun, 01 Nov 2026 06:12:33 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:33.009405+00:00",
+      "file": "evidence/repos/yearn-devdocs/docs/developers/v3/yield_accrual.md.txt",
+      "sha256": "507d7b58de487a12affe7f961accc696c23ebb6af0f9b03bc9c1431aa6adf0e6",
+      "bytes": 4648
+    },
+    {
+      "id": "repos/yearn-metrics/head",
+      "url": "https://api.github.com/repos/yearn/yearn-metrics/commits/main",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:33.009574+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:33 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "cache-control": "public, max-age=60, s-maxage=60",
+        "etag": "W/\"705c9f5f68d49fc36d0516dc57a2072801142f14e062ae58e7873293341064e6\"",
+        "last-modified": "Fri, 30 Oct 2026 18:38:43 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:33.410364+00:00",
+      "file": "evidence/repos/yearn-metrics/head.json",
+      "sha256": "16c23bf14dd436c611fc68fc5cc54175b38e4bcd30812c83d5179423ac82ea31",
+      "bytes": 9003
+    },
+    {
+      "id": "repos/yearn-metrics/README.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-metrics/0108ed6ec7279c917ff9f29dfac234319f5c1c29/README.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:33.410620+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"5a059a900fb7c1b1c4934cef927e94a10969b074ab33a2d75e6fc134c319a269\"",
+        "date": "Sun, 01 Nov 2026 06:12:33 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:33.737372+00:00",
+      "file": "evidence/repos/yearn-metrics/README.md.txt",
+      "sha256": "5674412e0afd853bde7b0ffd45f7a56b2346e3652027cb23f606c40059bdbec7",
+      "bytes": 11648
+    },
+    {
+      "id": "repos/yearn-metrics/docs/earnings-and-fees.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-metrics/0108ed6ec7279c917ff9f29dfac234319f5c1c29/docs/earnings-and-fees.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:33.737567+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"eb7740368adebf49a71f8011203da4c70f0aca56c7ba23f5639ebd4b769258b6\"",
+        "date": "Sun, 01 Nov 2026 06:12:34 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:34.072233+00:00",
+      "file": "evidence/repos/yearn-metrics/docs/earnings-and-fees.md.txt",
+      "sha256": "d1d41849b57e645a68ba5e89e35dbd331de4e7234e7b372e98b98a87badbcadf",
+      "bytes": 7191
+    },
+    {
+      "id": "repos/yearn-metrics/docs/earnings-pricing.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-metrics/0108ed6ec7279c917ff9f29dfac234319f5c1c29/docs/earnings-pricing.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:34.072426+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"e22bb9c676b629308f80862616ff056fb73be6b344013652ce466084741b2945\"",
+        "date": "Sun, 01 Nov 2026 06:12:34 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:34.403217+00:00",
+      "file": "evidence/repos/yearn-metrics/docs/earnings-pricing.md.txt",
+      "sha256": "edc850334914146535b91f1fcd47fd1fbc32f4ff7949ed8059badf1783a1ed15",
+      "bytes": 6843
+    },
+    {
+      "id": "repos/yearn-metrics/docs/hosted-api.md",
+      "url": "https://raw.githubusercontent.com/yearn/yearn-metrics/0108ed6ec7279c917ff9f29dfac234319f5c1c29/docs/hosted-api.md",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:34.403349+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300",
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"001301ee024a1044dfdb5adbf722a1cf805ab8e56d03bf84a0abecc0d81fd142\"",
+        "date": "Sun, 01 Nov 2026 06:12:34 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:34.767671+00:00",
+      "file": "evidence/repos/yearn-metrics/docs/hosted-api.md.txt",
+      "sha256": "7830181824b3166c50bc284158ca54f5d9e2e241cb5178dd65898a03c9c787ea",
+      "bytes": 24244
+    },
+    {
+      "id": "repos/ydaemon/head",
+      "url": "https://api.github.com/repos/yearn/ydaemon/commits/main",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:34.767956+00:00",
+      "ok": false,
+      "error": "HTTP Error 403: rate limit exceeded",
+      "http_status": 403,
+      "attempts": 2,
+      "finished_at": "2026-11-01T06:12:36.027468+00:00",
+      "file": "evidence/repos/ydaemon/head.json",
+      "sha256": "7f180dfbdcd48e658d5120afa4f277ba0845d469ed7f5fc32b7eb9fbd52dd8b5",
+      "bytes": 279
+    },
+    {
+      "id": "repos/yearn-security/head",
+      "url": "https://api.github.com/repos/yearn/yearn-security/commits/master",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:36.027638+00:00",
+      "ok": false,
+      "error": "HTTP Error 403: rate limit exceeded",
+      "http_status": 403,
+      "attempts": 2,
+      "finished_at": "2026-11-01T06:12:37.289723+00:00",
+      "file": "evidence/repos/yearn-security/head.json",
+      "sha256": "7f180dfbdcd48e658d5120afa4f277ba0845d469ed7f5fc32b7eb9fbd52dd8b5",
+      "bytes": 279
+    },
+    {
+      "id": "docs-manifest",
+      "url": "https://docs.yearn.fi/ai/manifest.json",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:37.290016+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "513",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 01 Nov 2026 06:12:37 GMT",
+        "etag": "\"92c8fcea91ba95425d0bc0fb846fa7ec\"",
+        "last-modified": "Sun, 01 Nov 2026 06:04:03 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:37.410689+00:00",
+      "file": "evidence/docs-manifest.json",
+      "sha256": "e063130007a908f507b01c7b63877cfe17cd2aea487e71608bc6269a5f4d5a20",
+      "bytes": 196
+    },
+    {
+      "id": "docs-corpus",
+      "url": "https://docs.yearn.fi/ai/docs.jsonl",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:37.410852+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "135081",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-type": "application/octet-stream",
+        "date": "Sun, 01 Nov 2026 06:12:37 GMT",
+        "etag": "\"a1dba77a8961a43dfe639afc856556c4\"",
+        "last-modified": "Fri, 30 Oct 2026 16:41:16 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:37.674292+00:00",
+      "file": "evidence/docs-corpus.jsonl",
+      "sha256": "e9cc45555d040af5c40800161fd686673978639917c31656cc85bc6c20382300",
+      "bytes": 2830440
+    },
+    {
+      "id": "kong-list",
+      "url": "https://kong.yearn.fi/api/rest/list/vaults?origin=yearn",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:37.677418+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "263",
+        "cache-control": "public, max-age=900",
+        "content-type": "application/json",
+        "date": "Sun, 01 Nov 2026 06:08:13 GMT",
+        "x-last-refresh": "2026-11-01T06:00:18.264Z"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:37.913864+00:00",
+      "file": "evidence/kong-list.json",
+      "sha256": "98773a63d196dea30d4cb9d6118e527f5d9f069e73e2e56502c5f77a1b64f4d2",
+      "bytes": 1044492
+    },
+    {
+      "id": "kong-tvl",
+      "url": "https://kong.yearn.fi/api/rest/tvl",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:37.929502+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "534",
+        "cache-control": "public, max-age=900",
+        "content-type": "application/json",
+        "date": "Sun, 01 Nov 2026 06:03:44 GMT",
+        "x-last-refresh": "2026-11-01T06:00:51.159Z"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:38.040617+00:00",
+      "file": "evidence/kong-tvl.json",
+      "sha256": "b42a03cab84ad85ee9cf3aec740de313d6921d3821724fea9cb61f3ac2484f9d",
+      "bytes": 472
+    },
+    {
+      "id": "usdc-snapshot",
+      "url": "https://kong.yearn.fi/api/rest/snapshot/1/0xbe53a109b494e5c9f97b9cd39fe969be68bf6204",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:38.040796+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "106",
+        "cache-control": "public, max-age=900",
+        "content-type": "application/json",
+        "date": "Sun, 01 Nov 2026 06:10:52 GMT",
+        "x-last-refresh": "2026-11-01T06:00:18.264Z"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:38.172302+00:00",
+      "file": "evidence/usdc-snapshot.json",
+      "sha256": "948726e1617c8e8066eb424de9c794644d424016740e1867ab6999b0478a98d9",
+      "bytes": 11258
+    },
+    {
+      "id": "usdc-reports-rest",
+      "url": "https://kong.yearn.fi/api/rest/reports/1/0xbe53a109b494e5c9f97b9cd39fe969be68bf6204",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:38.172590+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "476",
+        "cache-control": "public, max-age=900",
+        "content-type": "application/json",
+        "date": "Sun, 01 Nov 2026 06:04:42 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:38.328033+00:00",
+      "file": "evidence/usdc-reports-rest.json",
+      "sha256": "d699f08dc7b20e60cbcad9d934ed480eec3ab85d7197dca7631f25bcd3b038ce",
+      "bytes": 296480
+    },
+    {
+      "id": "usdc-pps-rest",
+      "url": "https://kong.yearn.fi/api/rest/timeseries/pps/1/0xbe53a109b494e5c9f97b9cd39fe969be68bf6204?components=raw",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:38.330603+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "476",
+        "cache-control": "public, max-age=900",
+        "content-type": "application/json",
+        "date": "Sun, 01 Nov 2026 06:04:42 GMT",
+        "x-last-refresh": "2026-11-01T06:01:36.503Z"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:38.455319+00:00",
+      "file": "evidence/usdc-pps-rest.json",
+      "sha256": "ba37e11463d9aee3d0a91024e5dbc76b46a19fdc1e0cef7e4ddc7398625e019d",
+      "bytes": 66586
+    },
+    {
+      "id": "usdc-apy-rest",
+      "url": "https://kong.yearn.fi/api/rest/timeseries/apy-historical/1/0xbe53a109b494e5c9f97b9cd39fe969be68bf6204?components=weeklyNet&components=monthlyNet",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:38.456740+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "476",
+        "cache-control": "public, max-age=900",
+        "content-type": "application/json",
+        "date": "Sun, 01 Nov 2026 06:04:42 GMT",
+        "x-last-refresh": "2026-11-01T06:01:36.503Z"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:38.635814+00:00",
+      "file": "evidence/usdc-apy-rest.json",
+      "sha256": "647676a40424f73d30758864bffd0d1c37060590390f26bf32c8b4eeb53fa847",
+      "bytes": 144294
+    },
+    {
+      "id": "styfi-global",
+      "url": "https://styfi.yearn.fi/api/global-data",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:38.637243+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:39 GMT",
+        "content-type": "application/json",
+        "cache-control": "max-age=60"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:39.371700+00:00",
+      "file": "evidence/styfi-global.json",
+      "sha256": "6ed1be221121a827f5d756ba028cabac68c5a60eeb97754e34aacf527cfe270a",
+      "bytes": 2727
+    },
+    {
+      "id": "yvusd-health",
+      "url": "https://yvusd-api.yearn.fi/api/health",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:39.371969+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "0",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-type": "application/json",
+        "date": "Sun, 01 Nov 2026 06:12:39 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:39.734149+00:00",
+      "file": "evidence/yvusd-health.json",
+      "sha256": "6986f8d5fcb74bb54d3a2373ba3c58220b565c737d111a70d856704f588e08bc",
+      "bytes": 144
+    },
+    {
+      "id": "yvusd-aprs",
+      "url": "https://yvusd-api.yearn.fi/api/aprs",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:39.734307+00:00",
+      "http_status": 200,
+      "headers": {
+        "age": "516",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-type": "application/json",
+        "date": "Sun, 01 Nov 2026 06:04:03 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:39.878685+00:00",
+      "file": "evidence/yvusd-aprs.json",
+      "sha256": "79f1612cf2e2425fd271a1000fe3652bcc97f8ff752bedfee23bfc9a39e5318c",
+      "bytes": 8632
+    },
+    {
+      "id": "ydaemon-default-page",
+      "url": "https://ydaemon.yearn.fi/1/vaults/all",
+      "method": "GET",
+      "request_body": null,
+      "required": true,
+      "started_at": "2026-11-01T06:12:39.878937+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:40 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:41.547095+00:00",
+      "file": "evidence/ydaemon-default-page.json",
+      "sha256": "f40f4df07a463fe51f3fb490a8577f06544a5ef45bc5c379f3ef1316553d316b",
+      "bytes": 570912
+    },
+    {
+      "id": "kong-schema",
+      "url": "https://kong.yearn.fi/api/gql",
+      "method": "POST",
+      "request_body": {
+        "query": "query ResearchSchema {\n  __schema {\n    queryType { name }\n    types {\n      kind name\n      fields {\n        name\n        args { name type { kind name ofType { kind name ofType { kind name } } } }\n        type { kind name ofType { kind name ofType { kind name } } }\n      }\n    }\n  }\n}\n",
+        "variables": {
+          "chainId": 1,
+          "address": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+          "since": "1790489561"
+        }
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:41.552674+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "no-store",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 01 Nov 2026 06:12:41 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:41.907450+00:00",
+      "file": "evidence/kong-schema.json",
+      "sha256": "19cd4bb0c348241e3c96d25bc7e8a9925efcab77873687497576e338fa47d58b",
+      "bytes": 71472
+    },
+    {
+      "id": "usdc-graphql",
+      "url": "https://kong.yearn.fi/api/gql",
+      "method": "POST",
+      "request_body": {
+        "query": "query VaultEvidence($chainId: Int!, $address: String!) {\n  latestBlocks(chainId: $chainId) { chainId blockNumber blockTime }\n  vault(chainId: $chainId, address: $address) {\n    chainId address name symbol apiVersion decimals origin yearn v3\n    asset { address symbol decimals }\n    totalAssets totalDebt totalIdle totalSupply pricePerShare isShutdown\n    apy { net weeklyNet monthlyNet }\n  }\n  vaultReports(chainId: $chainId, address: $address) {\n    chainId address eventName strategy gain loss currentDebt\n    protocolFees totalFees totalRefunds gainUsd lossUsd priceUsd priceSource\n    blockNumber blockTime logIndex transactionHash\n  }\n}\n",
+        "variables": {
+          "chainId": 1,
+          "address": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+          "since": "1790489561"
+        }
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:41.908843+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=2, public",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 01 Nov 2026 06:12:42 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:42.519598+00:00",
+      "file": "evidence/usdc-graphql.json",
+      "sha256": "6283d8c2a3c09a7bfeff11bd020c643f176a43c7c689961bb40762774a3943f9",
+      "bytes": 203598
+    },
+    {
+      "id": "usdc-pps-graphql",
+      "url": "https://kong.yearn.fi/api/gql",
+      "method": "POST",
+      "request_body": {
+        "query": "query PriceHistory($chainId: Int!, $address: String!, $since: BigInt!) {\n  timeseries(chainId: $chainId, address: $address, label: \"pps\",\n             component: \"raw\", period: \"1 day\", timestamp: $since, limit: 40) {\n    chainId address component period time value\n  }\n}\n",
+        "variables": {
+          "chainId": 1,
+          "address": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+          "since": "1790489561"
+        }
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:42.521446+00:00",
+      "http_status": 200,
+      "headers": {
+        "cache-control": "max-age=300, public",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 01 Nov 2026 06:12:42 GMT"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:42.918593+00:00",
+      "file": "evidence/usdc-pps-graphql.json",
+      "sha256": "820885692ebacd3fc708fde12e240cd37b12850439b77fc7c53557269f718165",
+      "bytes": 5066
+    },
+    {
+      "id": "rpc/chain-id",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_chainId",
+        "params": []
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:42.918765+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:43 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:43.317819+00:00",
+      "file": "evidence/rpc/chain-id.json",
+      "sha256": "1b4c9948350921489f387c8ac3eddf70c737d393b182e71eba1ff4c83a96dc9e",
+      "bytes": 39
+    },
+    {
+      "id": "rpc/finalized",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "finalized",
+          false
+        ]
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:43.317970+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:43 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:44.035074+00:00",
+      "file": "evidence/rpc/finalized.json",
+      "sha256": "95d246da159d0745425791e9fa02f2da2afc5f2604fefdfa00d17f2b01fde656",
+      "bytes": 13253
+    },
+    {
+      "id": "rpc/usdc-block",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x191945c",
+          false
+        ]
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:44.035269+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:44 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:44.400481+00:00",
+      "file": "evidence/rpc/usdc-block.json",
+      "sha256": "65e4da69977bc68c588fbe5522cef7d982789d5daa9db106e48532db1fd293ce",
+      "bytes": 15189
+    },
+    {
+      "id": "rpc/usdc-decimals",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+            "data": "0x313ce567"
+          },
+          "0x191945c"
+        ]
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:44.400714+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:44 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:44.787168+00:00",
+      "file": "evidence/rpc/usdc-decimals.json",
+      "sha256": "0665affd45e46e65eca43e938fe63e22a8ceece0894abfa49d43d468655f681e",
+      "bytes": 102
+    },
+    {
+      "id": "rpc/usdc-asset",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+            "data": "0x38d52e0f"
+          },
+          "0x191945c"
+        ]
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:44.787317+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:45 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:45.155907+00:00",
+      "file": "evidence/rpc/usdc-asset.json",
+      "sha256": "8456406e42999bdbe2a08a244dc30c18d2ef9331031a2008f113fbc3beec9eca",
+      "bytes": 102
+    },
+    {
+      "id": "rpc/usdc-totalAssets",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+            "data": "0x01e1d114"
+          },
+          "0x191945c"
+        ]
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:45.156065+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:45 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:45.535205+00:00",
+      "file": "evidence/rpc/usdc-totalAssets.json",
+      "sha256": "7d79dd934ecdd9bff823a04d9fc472cce095aae2079634d47d0db61dd811c4ef",
+      "bytes": 102
+    },
+    {
+      "id": "rpc/usdc-totalSupply",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+            "data": "0x18160ddd"
+          },
+          "0x191945c"
+        ]
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:45.535377+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:45 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:45.922766+00:00",
+      "file": "evidence/rpc/usdc-totalSupply.json",
+      "sha256": "529df9c6575ca46f34e18fb549c31bf3eade72564851dc26e97ed42bed37f5ce",
+      "bytes": 102
+    },
+    {
+      "id": "rpc/usdc-pricePerShare",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+            "data": "0x99530b06"
+          },
+          "0x191945c"
+        ]
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:45.922951+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:46 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:46.287242+00:00",
+      "file": "evidence/rpc/usdc-pricePerShare.json",
+      "sha256": "19b7dd32d67c7e2ccd4df8e8ff8b45b2d8b9b13aaa436117772511643763451a",
+      "bytes": 102
+    },
+    {
+      "id": "rpc/report-receipt",
+      "url": "https://eth-pokt.nodies.app",
+      "method": "POST",
+      "request_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xfde0f2b559ee55ef20d9f0fd0df67e3f2f535b4d8e71532df7581f875a5493b2"
+        ]
+      },
+      "required": true,
+      "started_at": "2026-11-01T06:12:46.287418+00:00",
+      "http_status": 200,
+      "headers": {
+        "date": "Sun, 01 Nov 2026 06:12:46 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "ok": true,
+      "attempts": 1,
+      "finished_at": "2026-11-01T06:12:46.680926+00:00",
+      "file": "evidence/rpc/report-receipt.json",
+      "sha256": "27020255b3c8c9d2656b3bcee7511e4bc70e548c80cdc3e1c9d180487160bd8d",
+      "bytes": 30638
+    }
+  ],
+  "scope": "Public source capture; example vault is Ethereum USDC-1; discovery list is not protocol TVL",
+  "finished_at": "2026-11-01T06:12:46.681285+00:00",
+  "complete": false
+}

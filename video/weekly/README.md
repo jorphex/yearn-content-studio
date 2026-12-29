@@ -36,12 +36,15 @@ Archive confirmed posts with their exact copy, URLs, and selected videos in `soc
 
 ## Evidence and replay
 
-Each run saves all six yHelper responses, Kong PPS, the baseline, page source, and video checks.
+Each run saves seven yHelper responses, Kong PPS, the baseline, page source, and video checks.
 The board ranks tracked Ethereum vaults by mean 7-day realized yield over 30 calendar days.
 It shows the min–max range. Vaults need recent PPS and at least 20 complete windows.
 Locked yvUSD combines the parent yield and extra locker yield.
 Use the pulse API's `change_7d`. Pair stYFIx current APR with its own base APR.
-Verify trove units against the market before using amounts in copy.
+The brief matches each Flex event to its market by chain and address.
+It uses token decimals from `/api/flex/markets` to format collateral, debt, and annual rates.
+One percentage point is `10 ** (borrow token decimals - 2)` raw.
+Older captures without market metadata replay with trove details omitted.
 
 Use `--replay` with the saved run and the same date. Supply an output root for the replay.
 Seed that root with the same preceding reviewed baseline to reproduce week-over-week labels.

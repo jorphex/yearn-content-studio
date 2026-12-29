@@ -29,6 +29,7 @@ FEEDS = {
     "styfi": "/api/styfi",
     "flex": "/api/flex/protocol",
     "flexact": "/api/flex/activity",
+    "flexmarkets": "/api/flex/markets",
 }
 RENDER = [
     "uv", "run", "--no-project", "--python", "3.12", "--with", "playwright==1.64.0",
@@ -68,7 +69,11 @@ def load_feeds(api, replay, sources, force):
     documents, status = {}, {}
     for name, route in FEEDS.items():
         if replay:
-            document = read_json(replay / "sources" / f"{name}.json")
+            saved = replay / "sources" / f"{name}.json"
+            if name == "flexmarkets" and not saved.is_file():
+                document = {"rows": []}  # pre-flexmarkets runs: no trove detail
+            else:
+                document = read_json(saved)
         else:
             request = Request(api.rstrip("/") + route, headers={"User-Agent": "Mozilla/5.0"})
             with urlopen(request, timeout=30) as response:
@@ -229,17 +234,32 @@ def make_brief(data, prior, feeds, status, warnings):
         f"Lender APR {data['flex_lend']:.2f}%. Borrow rate {data['flex_borrow']:.2f}%.",
         f"{markets['total']} markets, {markets['active']} active, {markets['unendorsed']} unendorsed.",
     ]
-    # Leave collateral denomination to the market metadata instead of assuming 18 decimals.
+    # Multiple deployments of the same pair can have the same label.
+    market_tokens = {
+        (row["chain_id"], row["addresses"]["market"].lower()): (row["collateral_token"], row["borrow_token"])
+        for row in feeds.get("flexmarkets", {}).get("rows", [])
+    }
     events = []
     for row in feeds["flexact"]["rows"]:
         if row["event"] != "open_trove":
             continue
-        debt = Decimal(row["amounts"]["debt_raw"]) / 10**6
-        rate = Decimal(row["amounts"]["annual_interest_rate_raw"]) / 10000
-        if 1 <= debt <= 10_000_000 and 0 <= rate <= 50:
-            events.append((row["block_time"], row["market_label"], rate, row["tx_hash"]))
-    for timestamp, market, rate, tx_hash in sorted(events)[-3:]:
-        lines.append(f"- Open trove {timestamp} · {market} · {rate:.2f}% annual · {tx_hash}")
+        tokens = market_tokens.get((row["chain_id"], row["market_address"].lower()))
+        if tokens is None:
+            continue
+        collateral_token, borrow_token = tokens
+        amounts = row["amounts"]
+        collateral = Decimal(amounts["collateral_raw"]).scaleb(-collateral_token["decimals"])
+        debt = Decimal(amounts["debt_raw"]).scaleb(-borrow_token["decimals"])
+        # One percentage point is 10 ** (borrow decimals - 2) raw on Flex.
+        rate = Decimal(amounts["annual_interest_rate_raw"]).scaleb(2 - borrow_token["decimals"])
+        if 1 <= debt <= 10_000_000 and 0 <= rate <= 250 and collateral > 0:
+            events.append((
+                row["block_time"],
+                f"- Open trove {row['block_time']} · {row['market_label']} · "
+                f"{collateral:,.2f} {collateral_token['symbol']} vs {debt:,.2f} {borrow_token['symbol']} · "
+                f"{rate:.2f}% annual · {row['tx_hash']}",
+            ))
+    lines.extend(entry for _, entry in sorted(events)[-3:])
     if prior:
         lines.extend(("", "## Changes since the reviewed baseline"))
         for key, old in prior.items():
@@ -304,7 +324,7 @@ def main():
     parser.add_argument("--date", default=today, type=date_arg)
     parser.add_argument("--api", default=os.getenv("YEARN_WEEKLY_API", "http://127.0.0.1:8000"))
     parser.add_argument("--output-root", type=Path, default=OUTPUT)
-    parser.add_argument("--replay", type=Path, help="Use the six feeds and the Kong PPS capture from a saved run.")
+    parser.add_argument("--replay", type=Path, help="Use the yHelper feeds and the Kong PPS capture from a saved run.")
     parser.add_argument("--force", action="store_true", help="Allow a stale source with an explicit warning.")
     parser.add_argument("--refresh", action="store_true", help="Refresh an unreviewed draft and retain the prior attempt.")
     parser.add_argument("--reviewed", action="store_true", help="Select the completed run as eligible for future comparisons.")

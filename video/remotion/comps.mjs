@@ -272,6 +272,22 @@ export const COMPS = {
     paletteFrame: 'frame-360.png',
     sources: ['compositions/harvest/Film.tsx', 'compositions/harvest/data.ts', 'shared/assets.ts', 'shared/theme.ts', 'Root.tsx', 'compositions/harvest/timeline.ts'],
   },
+  'new-year-bunting': {
+    id: 'NewYearBunting',
+    dir: 'new-year-bunting',
+    mp4: 'yearn-happy-new-year-we-yearn-v1.mp4',
+    frames: 270,
+    duration: 9,
+    crf: 14,
+    title: 'Yearn — Happy 2027, we yearn',
+    comment: 'New Year greeting film, 9 s, silent. HAPPY NEW YEAR bunting on a draped cord; the HAPPY pennants fold away and the seven letters of NEW YEAR (an exact anagram of WE YEARN) detach and rearrange into WE YEARN. HAPPY returns quietly as the HAPPY 2027 sign-off. Official Yearn blue pennants, white symbol, cream ink, Aeonik and Aeonik Mono. No claims, no audio.',
+    stills: [0, 18, 44, 66, 84, 96, 104, 118, 132, 156, 186, 269],
+    paletteFrame: 'frame-269.png',
+    backgroundPalette: {rgb: [10, 13, 19], tolerance: 24},
+    motionCheck: {seconds: 6, fps: 12, minimumUniqueFrames: 45},
+    audio: false,
+    sources: ['compositions/new-year-bunting/Film.tsx', 'compositions/new-year-bunting/timeline.ts', 'shared/assets.ts', 'shared/theme.ts', 'Root.tsx'],
+  },
 };
 
 export const compArg = () => {

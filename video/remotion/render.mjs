@@ -38,7 +38,7 @@ try {
   if (!samplesOnly) {
     let printed = -1;
     const destination = path.join(out, comp.mp4);
-    await renderMedia({...common, composition, codec: 'h264', pixelFormat: 'yuv420p', crf: comp.crf ?? 17, imageFormat: 'png', enforceAudioTrack: true, audioCodec: 'aac', concurrency: 1, disableSharedMemoryCapture: true, disallowParallelEncoding: true,
+    await renderMedia({...common, composition, codec: 'h264', pixelFormat: 'yuv420p', crf: comp.crf ?? 17, imageFormat: 'png', enforceAudioTrack: comp.audio !== false, audioCodec: 'aac', concurrency: 1, disableSharedMemoryCapture: true, disallowParallelEncoding: true,
       outputLocation: destination,
       metadata: {title: comp.title, comment: comp.comment},
       onProgress: ({progress}) => {const step = Math.floor(progress * 10); if (step !== printed) {printed = step; console.log(`RENDER ${Math.round(progress * 100)}%`);}},
@@ -58,7 +58,7 @@ try {
     report.video = {file: path.basename(destination), bytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex'), width: 1080, height: 1080, fps: 30, frames: totalFrames, duration, codec: 'h264', pixelFormat: 'yuv420p', completeDecode: true, fastStart: true};
     if (motion) report.video.motionCheck = {...motion, uniqueFrames};
     else report.video.uniqueHalfSecondFrames = uniqueFrames;
-    await run('ffmpeg', ['-y', '-v', 'error', '-ss', String(duration - 2), '-i', destination, '-frames:v', '1', '-update', '1', path.join(out, 'poster.png')]);
+    await run('ffmpeg', ['-y', '-v', 'error', '-ss', String(Math.max(0, duration - 0.5)), '-i', destination, '-frames:v', '1', '-update', '1', path.join(out, 'poster.png')]);
   }
   report.warnings = [...new Set(report.warnings)];
   assert(!report.warnings.some((message) => /context lost|failed to load|cannot read/i.test(message)));

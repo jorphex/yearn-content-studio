@@ -43,6 +43,8 @@ import {YHelperFlex} from './compositions/yhelper-promo/Flex';
 import {YHelperFlexShowcase, SHOWCASE_FRAMES} from './compositions/yhelper-promo/FlexShowcase';
 import {YHelperStaking} from './compositions/yhelper-promo/Staking';
 import {YearnWrappedRelease, FRAMES as WRAPPED_FRAMES} from './compositions/yearn-wrapped-release/Film';
+import {Film as NewYearBunting} from './compositions/new-year-bunting/Film';
+import {FRAMES as BUNTING_FRAMES, FPS as BUNTING_FPS} from './compositions/new-year-bunting/timeline';
 import {FRAMES as YHELPER_FRAMES, EXTENDED_FRAMES as YHELPER_EXTENDED_FRAMES} from './compositions/yhelper-promo/Stage';
 
 export const Root: React.FC = () => (
@@ -70,5 +72,6 @@ export const Root: React.FC = () => (
     <Composition id="YHelperFlexShowcase" component={YHelperFlexShowcase} width={1080} height={1080} fps={FPS} durationInFrames={SHOWCASE_FRAMES}/>
     <Composition id="YHelperStaking" component={YHelperStaking} width={1080} height={1080} fps={FPS} durationInFrames={YHELPER_EXTENDED_FRAMES}/>
     <Composition id="YearnWrappedRelease" component={YearnWrappedRelease} width={1080} height={1080} fps={FPS} durationInFrames={WRAPPED_FRAMES}/>
+    <Composition id="NewYearBunting" component={NewYearBunting} width={1080} height={1080} fps={BUNTING_FPS} durationInFrames={BUNTING_FRAMES}/>
   </>
 );
